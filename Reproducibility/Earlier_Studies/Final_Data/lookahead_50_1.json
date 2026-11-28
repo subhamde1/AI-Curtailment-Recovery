@@ -1,0 +1,5647 @@
+{
+  "base_jobs": 50,
+  "H": 24,
+  "T": 18,
+  "K": 1,
+  "paths_requested": 32,
+  "paths_completed": 32,
+  "complete": true,
+  "lower": 8.107991199147927,
+  "B": 44.15334461623425,
+  "delta": 0.004166666666666667,
+  "lp_time_limit": 1.0,
+  "wall_budget": 0.05,
+  "online_calls": 769,
+  "solver_budget_failures": 0,
+  "errors": [],
+  "wall_budget_overshoots": 1,
+  "peak_rss_mib": 86.84765625,
+  "root_wall_ms": 29.90839199992479,
+  "root_solve_ms": 10.324375998607138,
+  "root_variables": 1656,
+  "max_variables": 1656,
+  "max_matrix_mib": 0.061183929443359375,
+  "wall_p50_ms": 9.475357999690459,
+  "wall_p95_ms": 27.714653599832666,
+  "wall_max_ms": 64.8034040004859,
+  "solve_p95_ms": 8.757779800362185,
+  "elapsed_seconds": 8.806733023000561,
+  "records": [
+    {
+      "path": 0,
+      "events": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 7.767870678314781,
+      "failures": 0
+    },
+    {
+      "path": 1,
+      "events": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 7.678049984010702,
+      "failures": 0
+    },
+    {
+      "path": 2,
+      "events": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "cost": 8.104382562494699,
+      "failures": 0
+    },
+    {
+      "path": 3,
+      "events": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 14.451018799368065,
+      "failures": 0
+    },
+    {
+      "path": 4,
+      "events": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 9.905321355532696,
+      "failures": 0
+    },
+    {
+      "path": 5,
+      "events": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 6.47343632227506,
+      "failures": 0
+    },
+    {
+      "path": 6,
+      "events": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 6.834893950156744,
+      "failures": 0
+    },
+    {
+      "path": 7,
+      "events": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 5.559251344163025,
+      "failures": 0
+    },
+    {
+      "path": 8,
+      "events": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "cost": 5.60930099455515,
+      "failures": 0
+    },
+    {
+      "path": 9,
+      "events": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 10.102204411889721,
+      "failures": 0
+    },
+    {
+      "path": 10,
+      "events": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 16.63594177521218,
+      "failures": 0
+    },
+    {
+      "path": 11,
+      "events": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 5.559251344163025,
+      "failures": 0
+    },
+    {
+      "path": 12,
+      "events": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "cost": 7.20238434400385,
+      "failures": 0
+    },
+    {
+      "path": 13,
+      "events": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "cost": 6.26332204822647,
+      "failures": 0
+    },
+    {
+      "path": 14,
+      "events": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "cost": 7.060203870892431,
+      "failures": 0
+    },
+    {
+      "path": 15,
+      "events": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 6.128909600664288,
+      "failures": 0
+    },
+    {
+      "path": 16,
+      "events": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 15.427030054349887,
+      "failures": 0
+    },
+    {
+      "path": 17,
+      "events": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "cost": 5.555611399975871,
+      "failures": 0
+    },
+    {
+      "path": 18,
+      "events": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 7.831255655031897,
+      "failures": 0
+    },
+    {
+      "path": 19,
+      "events": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 5.559251344163025,
+      "failures": 0
+    },
+    {
+      "path": 20,
+      "events": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 7.527406655959898,
+      "failures": 0
+    },
+    {
+      "path": 21,
+      "events": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "cost": 16.44785747176745,
+      "failures": 0
+    },
+    {
+      "path": 22,
+      "events": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 9.009214431654886,
+      "failures": 0
+    },
+    {
+      "path": 23,
+      "events": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 6.0680300171331805,
+      "failures": 0
+    },
+    {
+      "path": 24,
+      "events": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "cost": 7.010034653149736,
+      "failures": 0
+    },
+    {
+      "path": 25,
+      "events": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 5.950570720126175,
+      "failures": 0
+    },
+    {
+      "path": 26,
+      "events": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 24.02152532890769,
+      "failures": 0
+    },
+    {
+      "path": 27,
+      "events": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 9.741713188933945,
+      "failures": 0
+    },
+    {
+      "path": 28,
+      "events": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 5.559251344163025,
+      "failures": 0
+    },
+    {
+      "path": 29,
+      "events": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 8.503885406456627,
+      "failures": 0
+    },
+    {
+      "path": 30,
+      "events": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "cost": 9.836287425237833,
+      "failures": 0
+    },
+    {
+      "path": 31,
+      "events": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cost": 5.559251344163025,
+      "failures": 0
+    }
+  ],
+  "calls": [
+    {
+      "wall_seconds": 0.029908391999924788,
+      "solve_seconds": 0.010324375998607138,
+      "variables": 1656,
+      "matrix_bytes": 64156
+    },
+    {
+      "wall_seconds": 0.02766464900014398,
+      "solve_seconds": 0.008474807000311557,
+      "variables": 1656,
+      "matrix_bytes": 64156
+    },
+    {
+      "wall_seconds": 0.025287385000410723,
+      "solve_seconds": 0.008419364001383656,
+      "variables": 1584,
+      "matrix_bytes": 61392
+    },
+    {
+      "wall_seconds": 0.026644691000910825,
+      "solve_seconds": 0.0076444049991550855,
+      "variables": 1518,
+      "matrix_bytes": 58888
+    },
+    {
+      "wall_seconds": 0.021813588000441086,
+      "solve_seconds": 0.006856566998976632,
+      "variables": 1458,
+      "matrix_bytes": 56672
+    },
+    {
+      "wall_seconds": 0.02065942800072662,
+      "solve_seconds": 0.006666371000392246,
+      "variables": 1364,
+      "matrix_bytes": 53152
+    },
+    {
+      "wall_seconds": 0.01774201899934269,
+      "solve_seconds": 0.006054939000023296,
+      "variables": 1222,
+      "matrix_bytes": 47644
+    },
+    {
+      "wall_seconds": 0.017904574999192846,
+      "solve_seconds": 0.0064913570004137,
+      "variables": 1098,
+      "matrix_bytes": 42804
+    },
+    {
+      "wall_seconds": 0.0158188200002769,
+      "solve_seconds": 0.005548374001591583,
+      "variables": 1000,
+      "matrix_bytes": 39076
+    },
+    {
+      "wall_seconds": 0.013804632999381283,
+      "solve_seconds": 0.00499574200148345,
+      "variables": 892,
+      "matrix_bytes": 34804
+    },
+    {
+      "wall_seconds": 0.011778448000768549,
+      "solve_seconds": 0.004431741999724181,
+      "variables": 766,
+      "matrix_bytes": 29840
+    },
+    {
+      "wall_seconds": 0.011740711001039017,
+      "solve_seconds": 0.0044994340005359845,
+      "variables": 726,
+      "matrix_bytes": 28280
+    },
+    {
+      "wall_seconds": 0.010294772000634111,
+      "solve_seconds": 0.004107183000087389,
+      "variables": 694,
+      "matrix_bytes": 27192
+    },
+    {
+      "wall_seconds": 0.008881650999683188,
+      "solve_seconds": 0.0037130370001250412,
+      "variables": 644,
+      "matrix_bytes": 25292
+    },
+    {
+      "wall_seconds": 0.0076081010010966565,
+      "solve_seconds": 0.0035543590001907432,
+      "variables": 532,
+      "matrix_bytes": 21076
+    },
+    {
+      "wall_seconds": 0.005782367999927374,
+      "solve_seconds": 0.0028815240002586506,
+      "variables": 402,
+      "matrix_bytes": 15976
+    },
+    {
+      "wall_seconds": 0.003980310999395442,
+      "solve_seconds": 0.0021867870000278344,
+      "variables": 236,
+      "matrix_bytes": 9484
+    },
+    {
+      "wall_seconds": 0.0024881910012481967,
+      "solve_seconds": 0.0016145339996000985,
+      "variables": 86,
+      "matrix_bytes": 3448
+    },
+    {
+      "wall_seconds": 0.0020783529998880113,
+      "solve_seconds": 0.001581164000526769,
+      "variables": 40,
+      "matrix_bytes": 1680
+    },
+    {
+      "wall_seconds": 0.0019900900006177835,
+      "solve_seconds": 0.0016537329993298044,
+      "variables": 14,
+      "matrix_bytes": 628
+    },
+    {
+      "wall_seconds": 0.0018552270012150984,
+      "solve_seconds": 0.0015615839984093327,
+      "variables": 10,
+      "matrix_bytes": 460
+    },
+    {
+      "wall_seconds": 0.0015445089993590955,
+      "solve_seconds": 0.0013054889986960916,
+      "variables": 6,
+      "matrix_bytes": 292
+    },
+    {
+      "wall_seconds": 1.5364001228590496e-05,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 7.832000846974552e-06,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 4.277000698493794e-06,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 0.0271496629993635,
+      "solve_seconds": 0.008815901001071325,
+      "variables": 1656,
+      "matrix_bytes": 64156
+    },
+    {
+      "wall_seconds": 0.025585965000573196,
+      "solve_seconds": 0.00803714700123237,
+      "variables": 1584,
+      "matrix_bytes": 61392
+    },
+    {
+      "wall_seconds": 0.023631207999642356,
+      "solve_seconds": 0.0073724260000744835,
+      "variables": 1518,
+      "matrix_bytes": 58888
+    },
+    {
+      "wall_seconds": 0.021633535998262232,
+      "solve_seconds": 0.007021015000646003,
+      "variables": 1410,
+      "matrix_bytes": 54824
+    },
+    {
+      "wall_seconds": 0.01922541500061925,
+      "solve_seconds": 0.006243313000595663,
+      "variables": 1292,
+      "matrix_bytes": 50148
+    },
+    {
+      "wall_seconds": 0.01999106000039319,
+      "solve_seconds": 0.006881454999529524,
+      "variables": 1260,
+      "matrix_bytes": 49080
+    },
+    {
+      "wall_seconds": 0.017291289999775472,
+      "solve_seconds": 0.006436223999116919,
+      "variables": 1154,
+      "matrix_bytes": 45068
+    },
+    {
+      "wall_seconds": 0.014995427998655941,
+      "solve_seconds": 0.005285379000270041,
+      "variables": 988,
+      "matrix_bytes": 38564
+    },
+    {
+      "wall_seconds": 0.013796700999591849,
+      "solve_seconds": 0.005011815999750979,
+      "variables": 892,
+      "matrix_bytes": 34804
+    },
+    {
+      "wall_seconds": 0.011861132999911206,
+      "solve_seconds": 0.0043849510002473835,
+      "variables": 766,
+      "matrix_bytes": 29840
+    },
+    {
+      "wall_seconds": 0.010443785999086685,
+      "solve_seconds": 0.004016204999061301,
+      "variables": 678,
+      "matrix_bytes": 26432
+    },
+    {
+      "wall_seconds": 0.00948723399960727,
+      "solve_seconds": 0.00361520099977497,
+      "variables": 562,
+      "matrix_bytes": 21960
+    },
+    {
+      "wall_seconds": 0.010002159999203286,
+      "solve_seconds": 0.003443142000833177,
+      "variables": 446,
+      "matrix_bytes": 17384
+    },
+    {
+      "wall_seconds": 0.007158882999647176,
+      "solve_seconds": 0.0037303339995560236,
+      "variables": 388,
+      "matrix_bytes": 15184
+    },
+    {
+      "wall_seconds": 0.005415154000729672,
+      "solve_seconds": 0.0026960750001308043,
+      "variables": 322,
+      "matrix_bytes": 12680
+    },
+    {
+      "wall_seconds": 0.0047090900006878655,
+      "solve_seconds": 0.0025400300000910647,
+      "variables": 264,
+      "matrix_bytes": 10508
+    },
+    {
+      "wall_seconds": 0.003489460999844596,
+      "solve_seconds": 0.0021970319994579768,
+      "variables": 178,
+      "matrix_bytes": 7180
+    },
+    {
+      "wall_seconds": 0.002816897000229801,
+      "solve_seconds": 0.0016444490011053858,
+      "variables": 72,
+      "matrix_bytes": 2960
+    },
+    {
+      "wall_seconds": 0.0021082880011817906,
+      "solve_seconds": 0.0017422870005248114,
+      "variables": 14,
+      "matrix_bytes": 628
+    },
+    {
+      "wall_seconds": 0.0016625869993731612,
+      "solve_seconds": 0.0013172359995223815,
+      "variables": 10,
+      "matrix_bytes": 460
+    },
+    {
+      "wall_seconds": 0.0015194299994618632,
+      "solve_seconds": 0.0013041160000284435,
+      "variables": 6,
+      "matrix_bytes": 292
+    },
+    {
+      "wall_seconds": 1.513299866928719e-05,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 7.571001333417371e-06,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 4.8080000851769e-06,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 0.026711452001109137,
+      "solve_seconds": 0.008486505999826477,
+      "variables": 1656,
+      "matrix_bytes": 64156
+    },
+    {
+      "wall_seconds": 0.025028625001141336,
+      "solve_seconds": 0.007752178000373533,
+      "variables": 1584,
+      "matrix_bytes": 61392
+    },
+    {
+      "wall_seconds": 0.02441924599952472,
+      "solve_seconds": 0.007932919999802834,
+      "variables": 1518,
+      "matrix_bytes": 58888
+    },
+    {
+      "wall_seconds": 0.02188187100000505,
+      "solve_seconds": 0.007246094000947778,
+      "variables": 1410,
+      "matrix_bytes": 54824
+    },
+    {
+      "wall_seconds": 0.019129601001623087,
+      "solve_seconds": 0.006082391000745702,
+      "variables": 1244,
+      "matrix_bytes": 48300
+    },
+    {
+      "wall_seconds": 0.01825505299893848,
+      "solve_seconds": 0.0060647639984381385,
+      "variables": 1154,
+      "matrix_bytes": 44868
+    },
+    {
+      "wall_seconds": 0.016146824000315974,
+      "solve_seconds": 0.005410527001004084,
+      "variables": 1068,
+      "matrix_bytes": 41568
+    },
+    {
+      "wall_seconds": 0.02307410899993556,
+      "solve_seconds": 0.012737603999994462,
+      "variables": 984,
+      "matrix_bytes": 38404
+    },
+    {
+      "wall_seconds": 0.01784396299990476,
+      "solve_seconds": 0.006354590999762877,
+      "variables": 892,
+      "matrix_bytes": 34804
+    },
+    {
+      "wall_seconds": 0.013676860000487068,
+      "solve_seconds": 0.004924713999571395,
+      "variables": 814,
+      "matrix_bytes": 31688
+    },
+    {
+      "wall_seconds": 0.012699187000180245,
+      "solve_seconds": 0.0056494470009056386,
+      "variables": 782,
+      "matrix_bytes": 30572
+    },
+    {
+      "wall_seconds": 0.01123397700030182,
+      "solve_seconds": 0.004636641000615782,
+      "variables": 680,
+      "matrix_bytes": 26712
+    },
+    {
+      "wall_seconds": 0.008564742998714792,
+      "solve_seconds": 0.003789473999859183,
+      "variables": 546,
+      "matrix_bytes": 21440
+    },
+    {
+      "wall_seconds": 0.007088226000632858,
+      "solve_seconds": 0.0032150669994734926,
+      "variables": 432,
+      "matrix_bytes": 17012
+    },
+    {
+      "wall_seconds": 0.005534635000003618,
+      "solve_seconds": 0.002816645999700995,
+      "variables": 346,
+      "matrix_bytes": 13692
+    },
+    {
+      "wall_seconds": 0.004251160000421805,
+      "solve_seconds": 0.002395853000052739,
+      "variables": 216,
+      "matrix_bytes": 8660
+    },
+    {
+      "wall_seconds": 0.0031700689996796427,
+      "solve_seconds": 0.0019163990000379272,
+      "variables": 134,
+      "matrix_bytes": 5296
+    },
+    {
+      "wall_seconds": 0.0031134439996094443,
+      "solve_seconds": 0.0020362800005386816,
+      "variables": 144,
+      "matrix_bytes": 5800
+    },
+    {
+      "wall_seconds": 0.0037620120001520263,
+      "solve_seconds": 0.0022046739995857934,
+      "variables": 114,
+      "matrix_bytes": 4688
+    },
+    {
+      "wall_seconds": 0.002988585998537019,
+      "solve_seconds": 0.0020988739997847006,
+      "variables": 80,
+      "matrix_bytes": 3348
+    },
+    {
+      "wall_seconds": 0.002161518999855616,
+      "solve_seconds": 0.0016515099996468052,
+      "variables": 50,
+      "matrix_bytes": 2132
+    },
+    {
+      "wall_seconds": 0.0027528809987416025,
+      "solve_seconds": 0.0020695909988717176,
+      "variables": 24,
+      "matrix_bytes": 1060
+    },
+    {
+      "wall_seconds": 0.0017283160013903398,
+      "solve_seconds": 0.0014502859994536266,
+      "variables": 10,
+      "matrix_bytes": 452
+    },
+    {
+      "wall_seconds": 0.0015535419988736976,
+      "solve_seconds": 0.0013313269992067944,
+      "variables": 2,
+      "matrix_bytes": 96
+    },
+    {
+      "wall_seconds": 0.03018548999898485,
+      "solve_seconds": 0.009338259000287508,
+      "variables": 1656,
+      "matrix_bytes": 64156
+    },
+    {
+      "wall_seconds": 0.025490582000202266,
+      "solve_seconds": 0.007867282000006526,
+      "variables": 1584,
+      "matrix_bytes": 61392
+    },
+    {
+      "wall_seconds": 0.0250355349999154,
+      "solve_seconds": 0.008253191999756382,
+      "variables": 1518,
+      "matrix_bytes": 58888
+    },
+    {
+      "wall_seconds": 0.023943349000546732,
+      "solve_seconds": 0.007880110999394674,
+      "variables": 1458,
+      "matrix_bytes": 56672
+    },
+    {
+      "wall_seconds": 0.02129098000114027,
+      "solve_seconds": 0.007044641999527812,
+      "variables": 1412,
+      "matrix_bytes": 55000
+    },
+    {
+      "wall_seconds": 0.019766071000049124,
+      "solve_seconds": 0.006718218999594683,
+      "variables": 1342,
+      "matrix_bytes": 52428
+    },
+    {
+      "wall_seconds": 0.01941887700013467,
+      "solve_seconds": 0.0074813000010180986,
+      "variables": 1252,
+      "matrix_bytes": 48984
+    },
+    {
+      "wall_seconds": 0.017026571000315016,
+      "solve_seconds": 0.005939033999311505,
+      "variables": 1144,
+      "matrix_bytes": 44816
+    },
+    {
+      "wall_seconds": 0.015736555000330554,
+      "solve_seconds": 0.005845784000484855,
+      "variables": 1044,
+      "matrix_bytes": 40868
+    },
+    {
+      "wall_seconds": 0.013542548000259558,
+      "solve_seconds": 0.005524608999621705,
+      "variables": 896,
+      "matrix_bytes": 35132
+    },
+    {
+      "wall_seconds": 0.011669764000544092,
+      "solve_seconds": 0.004573745998641243,
+      "variables": 758,
+      "matrix_bytes": 29728
+    },
+    {
+      "wall_seconds": 0.009066231999895535,
+      "solve_seconds": 0.0035791109985439107,
+      "variables": 618,
+      "matrix_bytes": 24216
+    },
+    {
+      "wall_seconds": 0.007075597999573802,
+      "solve_seconds": 0.00300707999849692,
+      "variables": 446,
+      "matrix_bytes": 17384
+    },
+    {
+      "wall_seconds": 0.006279528999584727,
+      "solve_seconds": 0.0029146500000933884,
+      "variables": 388,
+      "matrix_bytes": 15184
+    },
+    {
+      "wall_seconds": 0.005385481999837793,
+      "solve_seconds": 0.002687858001081622,
+      "variables": 322,
+      "matrix_bytes": 12680
+    },
+    {
+      "wall_seconds": 0.004038723000121536,
+      "solve_seconds": 0.002327616000911803,
+      "variables": 216,
+      "matrix_bytes": 8660
+    },
+    {
+      "wall_seconds": 0.0026328860003559384,
+      "solve_seconds": 0.0017781679998734035,
+      "variables": 86,
+      "matrix_bytes": 3448
+    },
+    {
+      "wall_seconds": 0.002184551000027568,
+      "solve_seconds": 0.0016735809986130334,
+      "variables": 40,
+      "matrix_bytes": 1680
+    },
+    {
+      "wall_seconds": 0.0019189600006939145,
+      "solve_seconds": 0.0013428130005195271,
+      "variables": 14,
+      "matrix_bytes": 628
+    },
+    {
+      "wall_seconds": 0.001684937999016256,
+      "solve_seconds": 0.0013926480005466146,
+      "variables": 10,
+      "matrix_bytes": 460
+    },
+    {
+      "wall_seconds": 0.0015129290004551876,
+      "solve_seconds": 0.0013017309993301751,
+      "variables": 6,
+      "matrix_bytes": 292
+    },
+    {
+      "wall_seconds": 1.5423998775077052e-05,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 7.420998372253962e-06,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 4.457000613911077e-06,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 0.0289144739999756,
+      "solve_seconds": 0.009523605000140378,
+      "variables": 1656,
+      "matrix_bytes": 64156
+    },
+    {
+      "wall_seconds": 0.026416841999889584,
+      "solve_seconds": 0.008470970000416855,
+      "variables": 1584,
+      "matrix_bytes": 61392
+    },
+    {
+      "wall_seconds": 0.02358070999980555,
+      "solve_seconds": 0.007439345999955549,
+      "variables": 1518,
+      "matrix_bytes": 58888
+    },
+    {
+      "wall_seconds": 0.023925939000037033,
+      "solve_seconds": 0.00736957099979918,
+      "variables": 1410,
+      "matrix_bytes": 54824
+    },
+    {
+      "wall_seconds": 0.01982991899967601,
+      "solve_seconds": 0.006560040999829653,
+      "variables": 1292,
+      "matrix_bytes": 50148
+    },
+    {
+      "wall_seconds": 0.01906181200138235,
+      "solve_seconds": 0.006519999998999992,
+      "variables": 1260,
+      "matrix_bytes": 49080
+    },
+    {
+      "wall_seconds": 0.01774269599991385,
+      "solve_seconds": 0.006107258999691112,
+      "variables": 1154,
+      "matrix_bytes": 45068
+    },
+    {
+      "wall_seconds": 0.01532442300049297,
+      "solve_seconds": 0.005521908000446274,
+      "variables": 988,
+      "matrix_bytes": 38564
+    },
+    {
+      "wall_seconds": 0.013795448998280335,
+      "solve_seconds": 0.005214243999944301,
+      "variables": 892,
+      "matrix_bytes": 34804
+    },
+    {
+      "wall_seconds": 0.011897460999534815,
+      "solve_seconds": 0.004332185000748723,
+      "variables": 766,
+      "matrix_bytes": 29840
+    },
+    {
+      "wall_seconds": 0.010031330000856542,
+      "solve_seconds": 0.0038314719986374257,
+      "variables": 678,
+      "matrix_bytes": 26432
+    },
+    {
+      "wall_seconds": 0.009142700999291264,
+      "solve_seconds": 0.003752122000150848,
+      "variables": 610,
+      "matrix_bytes": 23808
+    },
+    {
+      "wall_seconds": 0.009366888998556533,
+      "solve_seconds": 0.003940226000850089,
+      "variables": 584,
+      "matrix_bytes": 22848
+    },
+    {
+      "wall_seconds": 0.00915914600045653,
+      "solve_seconds": 0.003895998001098633,
+      "variables": 542,
+      "matrix_bytes": 21320
+    },
+    {
+      "wall_seconds": 0.006962387000385206,
+      "solve_seconds": 0.003510898999593337,
+      "variables": 484,
+      "matrix_bytes": 19184
+    },
+    {
+      "wall_seconds": 0.006118817000242416,
+      "solve_seconds": 0.0034931219997815788,
+      "variables": 356,
+      "matrix_bytes": 14352
+    },
+    {
+      "wall_seconds": 0.0035188809997634962,
+      "solve_seconds": 0.002204420999987633,
+      "variables": 190,
+      "matrix_bytes": 7692
+    },
+    {
+      "wall_seconds": 0.0020006140002806205,
+      "solve_seconds": 0.0015178260000539012,
+      "variables": 40,
+      "matrix_bytes": 1680
+    },
+    {
+      "wall_seconds": 0.0018837780007743277,
+      "solve_seconds": 0.001486970000769361,
+      "variables": 14,
+      "matrix_bytes": 628
+    },
+    {
+      "wall_seconds": 0.001679770000919234,
+      "solve_seconds": 0.001308791999690584,
+      "variables": 10,
+      "matrix_bytes": 460
+    },
+    {
+      "wall_seconds": 0.001690986999165034,
+      "solve_seconds": 0.0014167240005917847,
+      "variables": 6,
+      "matrix_bytes": 292
+    },
+    {
+      "wall_seconds": 1.5372999769169837e-05,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 7.300999641302042e-06,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 4.696999894804321e-06,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 0.027409767000790453,
+      "solve_seconds": 0.008629318001112551,
+      "variables": 1656,
+      "matrix_bytes": 64156
+    },
+    {
+      "wall_seconds": 0.028362548000586685,
+      "solve_seconds": 0.008397278999836999,
+      "variables": 1584,
+      "matrix_bytes": 61392
+    },
+    {
+      "wall_seconds": 0.02391499300028954,
+      "solve_seconds": 0.007163710999520845,
+      "variables": 1518,
+      "matrix_bytes": 58888
+    },
+    {
+      "wall_seconds": 0.023727100000542123,
+      "solve_seconds": 0.007830784999896423,
+      "variables": 1410,
+      "matrix_bytes": 54824
+    },
+    {
+      "wall_seconds": 0.02169175400013046,
+      "solve_seconds": 0.0068859620005241595,
+      "variables": 1244,
+      "matrix_bytes": 48300
+    },
+    {
+      "wall_seconds": 0.021076297998661175,
+      "solve_seconds": 0.007807210000464693,
+      "variables": 1154,
+      "matrix_bytes": 44868
+    },
+    {
+      "wall_seconds": 0.016834397998536588,
+      "solve_seconds": 0.0057086489996436285,
+      "variables": 1068,
+      "matrix_bytes": 41568
+    },
+    {
+      "wall_seconds": 0.016032620000260067,
+      "solve_seconds": 0.005288465999910841,
+      "variables": 984,
+      "matrix_bytes": 38404
+    },
+    {
+      "wall_seconds": 0.01438466799845628,
+      "solve_seconds": 0.005617823000648059,
+      "variables": 940,
+      "matrix_bytes": 36652
+    },
+    {
+      "wall_seconds": 0.013117618998876424,
+      "solve_seconds": 0.005015323999032262,
+      "variables": 840,
+      "matrix_bytes": 32828
+    },
+    {
+      "wall_seconds": 0.01062088899925584,
+      "solve_seconds": 0.004176331000053324,
+      "variables": 712,
+      "matrix_bytes": 27820
+    },
+    {
+      "wall_seconds": 0.009172656998998718,
+      "solve_seconds": 0.0033135909998236457,
+      "variables": 562,
+      "matrix_bytes": 21960
+    },
+    {
+      "wall_seconds": 0.007391733999611461,
+      "solve_seconds": 0.0030173249997460516,
+      "variables": 446,
+      "matrix_bytes": 17384
+    },
+    {
+      "wall_seconds": 0.006569946001036442,
+      "solve_seconds": 0.002887919999920996,
+      "variables": 388,
+      "matrix_bytes": 15184
+    },
+    {
+      "wall_seconds": 0.005568639000557596,
+      "solve_seconds": 0.002654077999977744,
+      "variables": 322,
+      "matrix_bytes": 12680
+    },
+    {
+      "wall_seconds": 0.0038344160002452554,
+      "solve_seconds": 0.0021640600007231114,
+      "variables": 216,
+      "matrix_bytes": 8660
+    },
+    {
+      "wall_seconds": 0.0027559009995457018,
+      "solve_seconds": 0.0019492060000629863,
+      "variables": 86,
+      "matrix_bytes": 3448
+    },
+    {
+      "wall_seconds": 0.002129949001755449,
+      "solve_seconds": 0.0015539510004600743,
+      "variables": 40,
+      "matrix_bytes": 1680
+    },
+    {
+      "wall_seconds": 0.0016921989990805741,
+      "solve_seconds": 0.0013627330008603167,
+      "variables": 14,
+      "matrix_bytes": 628
+    },
+    {
+      "wall_seconds": 0.0016073309998319019,
+      "solve_seconds": 0.0012894330011476995,
+      "variables": 10,
+      "matrix_bytes": 460
+    },
+    {
+      "wall_seconds": 0.0014747919994988479,
+      "solve_seconds": 0.0012670480009546736,
+      "variables": 6,
+      "matrix_bytes": 292
+    },
+    {
+      "wall_seconds": 1.4901999747962691e-05,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 7.221000487334095e-06,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 3.0376000722753815e-05,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 0.02764291899984528,
+      "solve_seconds": 0.008676949999426142,
+      "variables": 1656,
+      "matrix_bytes": 64156
+    },
+    {
+      "wall_seconds": 0.026717504999396624,
+      "solve_seconds": 0.008286891999887303,
+      "variables": 1584,
+      "matrix_bytes": 61392
+    },
+    {
+      "wall_seconds": 0.02701774699926318,
+      "solve_seconds": 0.00822071299990057,
+      "variables": 1518,
+      "matrix_bytes": 58888
+    },
+    {
+      "wall_seconds": 0.023877677000200492,
+      "solve_seconds": 0.007828882999092457,
+      "variables": 1410,
+      "matrix_bytes": 54824
+    },
+    {
+      "wall_seconds": 0.03220878999854904,
+      "solve_seconds": 0.013087663999613142,
+      "variables": 1244,
+      "matrix_bytes": 48300
+    },
+    {
+      "wall_seconds": 0.019992094001281657,
+      "solve_seconds": 0.0060983359999227105,
+      "variables": 1154,
+      "matrix_bytes": 44868
+    },
+    {
+      "wall_seconds": 0.01681995599938091,
+      "solve_seconds": 0.005577391000770149,
+      "variables": 1068,
+      "matrix_bytes": 41568
+    },
+    {
+      "wall_seconds": 0.04786404800142918,
+      "solve_seconds": 0.005664021999109536,
+      "variables": 984,
+      "matrix_bytes": 38404
+    },
+    {
+      "wall_seconds": 0.01336839699979464,
+      "solve_seconds": 0.00492255499921157,
+      "variables": 892,
+      "matrix_bytes": 34804
+    },
+    {
+      "wall_seconds": 0.012516942999354796,
+      "solve_seconds": 0.004694181001468678,
+      "variables": 814,
+      "matrix_bytes": 31688
+    },
+    {
+      "wall_seconds": 0.011778722999224556,
+      "solve_seconds": 0.004540359001111938,
+      "variables": 782,
+      "matrix_bytes": 30572
+    },
+    {
+      "wall_seconds": 0.010121765999429044,
+      "solve_seconds": 0.0041026199996849755,
+      "variables": 680,
+      "matrix_bytes": 26712
+    },
+    {
+      "wall_seconds": 0.008169235999957891,
+      "solve_seconds": 0.0034984400008397643,
+      "variables": 546,
+      "matrix_bytes": 21440
+    },
+    {
+      "wall_seconds": 0.006936359000974335,
+      "solve_seconds": 0.0029816309997841017,
+      "variables": 432,
+      "matrix_bytes": 17012
+    },
+    {
+      "wall_seconds": 0.005294866001349874,
+      "solve_seconds": 0.002609479999591713,
+      "variables": 346,
+      "matrix_bytes": 13692
+    },
+    {
+      "wall_seconds": 0.0038580210002692183,
+      "solve_seconds": 0.002132471998265828,
+      "variables": 216,
+      "matrix_bytes": 8660
+    },
+    {
+      "wall_seconds": 0.0025726250005391194,
+      "solve_seconds": 0.0017525000002933666,
+      "variables": 86,
+      "matrix_bytes": 3448
+    },
+    {
+      "wall_seconds": 0.0024549580011807848,
+      "solve_seconds": 0.001619869999558432,
+      "variables": 88,
+      "matrix_bytes": 3544
+    },
+    {
+      "wall_seconds": 0.0023685369997110683,
+      "solve_seconds": 0.0015671710007154616,
+      "variables": 74,
+      "matrix_bytes": 3068
+    },
+    {
+      "wall_seconds": 0.0019882549986505182,
+      "solve_seconds": 0.0014464390005741734,
+      "variables": 52,
+      "matrix_bytes": 2184
+    },
+    {
+      "wall_seconds": 0.001829034999900614,
+      "solve_seconds": 0.001384074999805307,
+      "variables": 36,
+      "matrix_bytes": 1560
+    },
+    {
+      "wall_seconds": 0.001646921000428847,
+      "solve_seconds": 0.0013264080007502344,
+      "variables": 16,
+      "matrix_bytes": 720
+    },
+    {
+      "wall_seconds": 1.3169001249480061e-05,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 5.5679993238300085e-06,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 0.02701440199962235,
+      "solve_seconds": 0.008059050000156276,
+      "variables": 1656,
+      "matrix_bytes": 64156
+    },
+    {
+      "wall_seconds": 0.025280390000261832,
+      "solve_seconds": 0.007963095000377507,
+      "variables": 1584,
+      "matrix_bytes": 61392
+    },
+    {
+      "wall_seconds": 0.024359212000490515,
+      "solve_seconds": 0.007675711998672341,
+      "variables": 1518,
+      "matrix_bytes": 58888
+    },
+    {
+      "wall_seconds": 0.02171938600076828,
+      "solve_seconds": 0.0072258539985341486,
+      "variables": 1410,
+      "matrix_bytes": 54824
+    },
+    {
+      "wall_seconds": 0.019789799000136554,
+      "solve_seconds": 0.006383415000527748,
+      "variables": 1244,
+      "matrix_bytes": 48300
+    },
+    {
+      "wall_seconds": 0.018563682000603876,
+      "solve_seconds": 0.006158154999866383,
+      "variables": 1154,
+      "matrix_bytes": 44868
+    },
+    {
+      "wall_seconds": 0.017749626000295393,
+      "solve_seconds": 0.005843452001499827,
+      "variables": 1068,
+      "matrix_bytes": 41568
+    },
+    {
+      "wall_seconds": 0.014858962000289466,
+      "solve_seconds": 0.00527450499976112,
+      "variables": 984,
+      "matrix_bytes": 38404
+    },
+    {
+      "wall_seconds": 0.013523700999940047,
+      "solve_seconds": 0.00508832400009851,
+      "variables": 892,
+      "matrix_bytes": 34804
+    },
+    {
+      "wall_seconds": 0.011312599999655504,
+      "solve_seconds": 0.004096201000720612,
+      "variables": 766,
+      "matrix_bytes": 29840
+    },
+    {
+      "wall_seconds": 0.010454266999659012,
+      "solve_seconds": 0.003947445999074262,
+      "variables": 678,
+      "matrix_bytes": 26432
+    },
+    {
+      "wall_seconds": 0.009112375000768225,
+      "solve_seconds": 0.003658290999737801,
+      "variables": 562,
+      "matrix_bytes": 21960
+    },
+    {
+      "wall_seconds": 0.007195038000645582,
+      "solve_seconds": 0.0028959920000488637,
+      "variables": 446,
+      "matrix_bytes": 17384
+    },
+    {
+      "wall_seconds": 0.0061663579999731155,
+      "solve_seconds": 0.002747259000898339,
+      "variables": 388,
+      "matrix_bytes": 15184
+    },
+    {
+      "wall_seconds": 0.004999590999432257,
+      "solve_seconds": 0.002440174999719602,
+      "variables": 322,
+      "matrix_bytes": 12680
+    },
+    {
+      "wall_seconds": 0.0038374899995687883,
+      "solve_seconds": 0.002087934999508434,
+      "variables": 216,
+      "matrix_bytes": 8660
+    },
+    {
+      "wall_seconds": 0.00246047600012389,
+      "solve_seconds": 0.0016428439994342625,
+      "variables": 86,
+      "matrix_bytes": 3448
+    },
+    {
+      "wall_seconds": 0.001972150999790756,
+      "solve_seconds": 0.0014383570014615543,
+      "variables": 40,
+      "matrix_bytes": 1680
+    },
+    {
+      "wall_seconds": 0.0016721590000088327,
+      "solve_seconds": 0.0013519759995688219,
+      "variables": 14,
+      "matrix_bytes": 628
+    },
+    {
+      "wall_seconds": 0.001534211000034702,
+      "solve_seconds": 0.0012454159987100866,
+      "variables": 10,
+      "matrix_bytes": 460
+    },
+    {
+      "wall_seconds": 0.002598875000330736,
+      "solve_seconds": 0.0023547269993287046,
+      "variables": 6,
+      "matrix_bytes": 292
+    },
+    {
+      "wall_seconds": 1.563400110171642e-05,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 7.311000445042737e-06,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 4.315999831305817e-06,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 0.03783324799951515,
+      "solve_seconds": 0.017579229999682866,
+      "variables": 1656,
+      "matrix_bytes": 64156
+    },
+    {
+      "wall_seconds": 0.03107235499919625,
+      "solve_seconds": 0.007968874000653159,
+      "variables": 1584,
+      "matrix_bytes": 61392
+    },
+    {
+      "wall_seconds": 0.022879844000271987,
+      "solve_seconds": 0.007214877001388231,
+      "variables": 1518,
+      "matrix_bytes": 58888
+    },
+    {
+      "wall_seconds": 0.02138999899943883,
+      "solve_seconds": 0.006737577999956557,
+      "variables": 1410,
+      "matrix_bytes": 54824
+    },
+    {
+      "wall_seconds": 0.019590960000641644,
+      "solve_seconds": 0.006328683000901947,
+      "variables": 1244,
+      "matrix_bytes": 48300
+    },
+    {
+      "wall_seconds": 0.01778873500006739,
+      "solve_seconds": 0.006040308999217814,
+      "variables": 1154,
+      "matrix_bytes": 44868
+    },
+    {
+      "wall_seconds": 0.01641929200013692,
+      "solve_seconds": 0.005703881000954425,
+      "variables": 1068,
+      "matrix_bytes": 41568
+    },
+    {
+      "wall_seconds": 0.015846428999793716,
+      "solve_seconds": 0.0057721339999261545,
+      "variables": 984,
+      "matrix_bytes": 38404
+    },
+    {
+      "wall_seconds": 0.013676701000804314,
+      "solve_seconds": 0.004894793000858044,
+      "variables": 892,
+      "matrix_bytes": 34804
+    },
+    {
+      "wall_seconds": 0.011931232998904306,
+      "solve_seconds": 0.0043330770004104124,
+      "variables": 766,
+      "matrix_bytes": 29840
+    },
+    {
+      "wall_seconds": 0.010877274000449688,
+      "solve_seconds": 0.004191893998722662,
+      "variables": 678,
+      "matrix_bytes": 26432
+    },
+    {
+      "wall_seconds": 0.008932845999879646,
+      "solve_seconds": 0.003522126000461867,
+      "variables": 562,
+      "matrix_bytes": 21960
+    },
+    {
+      "wall_seconds": 0.00759964800090529,
+      "solve_seconds": 0.003282143999967957,
+      "variables": 446,
+      "matrix_bytes": 17384
+    },
+    {
+      "wall_seconds": 0.006640452000283403,
+      "solve_seconds": 0.0030272390013124095,
+      "variables": 388,
+      "matrix_bytes": 15184
+    },
+    {
+      "wall_seconds": 0.005456558999867411,
+      "solve_seconds": 0.0025279180008510593,
+      "variables": 322,
+      "matrix_bytes": 12680
+    },
+    {
+      "wall_seconds": 0.004017461998955696,
+      "solve_seconds": 0.002136187998985406,
+      "variables": 216,
+      "matrix_bytes": 8660
+    },
+    {
+      "wall_seconds": 0.002566535998994368,
+      "solve_seconds": 0.0016683230005583027,
+      "variables": 86,
+      "matrix_bytes": 3448
+    },
+    {
+      "wall_seconds": 0.0019948450008087093,
+      "solve_seconds": 0.0014853369993943488,
+      "variables": 40,
+      "matrix_bytes": 1680
+    },
+    {
+      "wall_seconds": 0.001741653999488335,
+      "solve_seconds": 0.001351356000668602,
+      "variables": 14,
+      "matrix_bytes": 628
+    },
+    {
+      "wall_seconds": 0.0015634549999958836,
+      "solve_seconds": 0.001260269000340486,
+      "variables": 10,
+      "matrix_bytes": 460
+    },
+    {
+      "wall_seconds": 0.0015931289999571163,
+      "solve_seconds": 0.001379677998556872,
+      "variables": 6,
+      "matrix_bytes": 292
+    },
+    {
+      "wall_seconds": 0.0017072709997592028,
+      "solve_seconds": 0.0015081910005392274,
+      "variables": 2,
+      "matrix_bytes": 96
+    },
+    {
+      "wall_seconds": 1.3019000107306056e-05,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 5.90090003242949e-05,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 0.027404058000684017,
+      "solve_seconds": 0.008720316000108141,
+      "variables": 1656,
+      "matrix_bytes": 64156
+    },
+    {
+      "wall_seconds": 0.02546514799905708,
+      "solve_seconds": 0.008021272000405588,
+      "variables": 1584,
+      "matrix_bytes": 61392
+    },
+    {
+      "wall_seconds": 0.02323029199942539,
+      "solve_seconds": 0.007352926000748994,
+      "variables": 1518,
+      "matrix_bytes": 58888
+    },
+    {
+      "wall_seconds": 0.021265512001264142,
+      "solve_seconds": 0.006779102001019055,
+      "variables": 1410,
+      "matrix_bytes": 54824
+    },
+    {
+      "wall_seconds": 0.019410638000408653,
+      "solve_seconds": 0.006190825000885525,
+      "variables": 1244,
+      "matrix_bytes": 48300
+    },
+    {
+      "wall_seconds": 0.017464226000811323,
+      "solve_seconds": 0.005718254000385059,
+      "variables": 1154,
+      "matrix_bytes": 44868
+    },
+    {
+      "wall_seconds": 0.01668847799919604,
+      "solve_seconds": 0.00592398299886554,
+      "variables": 1068,
+      "matrix_bytes": 41568
+    },
+    {
+      "wall_seconds": 0.015244262000123854,
+      "solve_seconds": 0.005486124000526615,
+      "variables": 1032,
+      "matrix_bytes": 40252
+    },
+    {
+      "wall_seconds": 0.014016332999744918,
+      "solve_seconds": 0.005373033000068972,
+      "variables": 916,
+      "matrix_bytes": 35736
+    },
+    {
+      "wall_seconds": 0.012378416000501602,
+      "solve_seconds": 0.00462391499968362,
+      "variables": 846,
+      "matrix_bytes": 32968
+    },
+    {
+      "wall_seconds": 0.012557994999951916,
+      "solve_seconds": 0.00548182700003963,
+      "variables": 806,
+      "matrix_bytes": 31548
+    },
+    {
+      "wall_seconds": 0.011378449999028817,
+      "solve_seconds": 0.005192110998905264,
+      "variables": 744,
+      "matrix_bytes": 29232
+    },
+    {
+      "wall_seconds": 0.009242731999620446,
+      "solve_seconds": 0.004020496000521234,
+      "variables": 672,
+      "matrix_bytes": 26456
+    },
+    {
+      "wall_seconds": 0.007640769999852637,
+      "solve_seconds": 0.003583387000617222,
+      "variables": 546,
+      "matrix_bytes": 21648
+    },
+    {
+      "wall_seconds": 0.006112856999607175,
+      "solve_seconds": 0.0031132589992921567,
+      "variables": 416,
+      "matrix_bytes": 16556
+    },
+    {
+      "wall_seconds": 0.004136501000175485,
+      "solve_seconds": 0.0022864239999762503,
+      "variables": 242,
+      "matrix_bytes": 9716
+    },
+    {
+      "wall_seconds": 0.002509369998733746,
+      "solve_seconds": 0.0016531609999219654,
+      "variables": 86,
+      "matrix_bytes": 3448
+    },
+    {
+      "wall_seconds": 0.0028625320010178257,
+      "solve_seconds": 0.0023586229999637,
+      "variables": 40,
+      "matrix_bytes": 1680
+    },
+    {
+      "wall_seconds": 0.0018414339992887108,
+      "solve_seconds": 0.0014972560002206592,
+      "variables": 14,
+      "matrix_bytes": 628
+    },
+    {
+      "wall_seconds": 0.001600751000296441,
+      "solve_seconds": 0.0013029220008320408,
+      "variables": 10,
+      "matrix_bytes": 460
+    },
+    {
+      "wall_seconds": 0.001518957998996484,
+      "solve_seconds": 0.0013042749997111969,
+      "variables": 6,
+      "matrix_bytes": 292
+    },
+    {
+      "wall_seconds": 1.4571998690371402e-05,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 7.951999577926472e-06,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 4.407000233186409e-06,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 0.027461263998702634,
+      "solve_seconds": 0.008190287000616081,
+      "variables": 1656,
+      "matrix_bytes": 64156
+    },
+    {
+      "wall_seconds": 0.025310576000265428,
+      "solve_seconds": 0.007927751999886823,
+      "variables": 1584,
+      "matrix_bytes": 61392
+    },
+    {
+      "wall_seconds": 0.02476581500013708,
+      "solve_seconds": 0.008095373999822186,
+      "variables": 1566,
+      "matrix_bytes": 60736
+    },
+    {
+      "wall_seconds": 0.024031418000959093,
+      "solve_seconds": 0.007922303000668762,
+      "variables": 1528,
+      "matrix_bytes": 59492
+    },
+    {
+      "wall_seconds": 0.022723038000549423,
+      "solve_seconds": 0.007725856999968528,
+      "variables": 1462,
+      "matrix_bytes": 57032
+    },
+    {
+      "wall_seconds": 0.020834213000853197,
+      "solve_seconds": 0.007282750000740634,
+      "variables": 1374,
+      "matrix_bytes": 53772
+    },
+    {
+      "wall_seconds": 0.017789966999771423,
+      "solve_seconds": 0.006382775000020047,
+      "variables": 1220,
+      "matrix_bytes": 47788
+    },
+    {
+      "wall_seconds": 0.01578679900012503,
+      "solve_seconds": 0.006107219000114128,
+      "variables": 1038,
+      "matrix_bytes": 40632
+    },
+    {
+      "wall_seconds": 0.01444556900059979,
+      "solve_seconds": 0.005481837999468553,
+      "variables": 900,
+      "matrix_bytes": 35128
+    },
+    {
+      "wall_seconds": 0.011669076999169192,
+      "solve_seconds": 0.004390543001136393,
+      "variables": 766,
+      "matrix_bytes": 29840
+    },
+    {
+      "wall_seconds": 0.010717823999584652,
+      "solve_seconds": 0.004105074000108289,
+      "variables": 678,
+      "matrix_bytes": 26432
+    },
+    {
+      "wall_seconds": 0.010226444001091295,
+      "solve_seconds": 0.0040114120001817355,
+      "variables": 562,
+      "matrix_bytes": 21960
+    },
+    {
+      "wall_seconds": 0.007759617999909096,
+      "solve_seconds": 0.003306891998363426,
+      "variables": 446,
+      "matrix_bytes": 17384
+    },
+    {
+      "wall_seconds": 0.006807883999499609,
+      "solve_seconds": 0.0030831839994789334,
+      "variables": 436,
+      "matrix_bytes": 17032
+    },
+    {
+      "wall_seconds": 0.0064010319983935915,
+      "solve_seconds": 0.002965015999507159,
+      "variables": 412,
+      "matrix_bytes": 16220
+    },
+    {
+      "wall_seconds": 0.005327785000190488,
+      "solve_seconds": 0.002771785000732052,
+      "variables": 362,
+      "matrix_bytes": 14464
+    },
+    {
+      "wall_seconds": 0.0041595849997975165,
+      "solve_seconds": 0.0023540059992228635,
+      "variables": 280,
+      "matrix_bytes": 11232
+    },
+    {
+      "wall_seconds": 0.00365192100070999,
+      "solve_seconds": 0.002193092999732471,
+      "variables": 240,
+      "matrix_bytes": 9776
+    },
+    {
+      "wall_seconds": 0.0031069600008777343,
+      "solve_seconds": 0.0020962680009688484,
+      "variables": 166,
+      "matrix_bytes": 6844
+    },
+    {
+      "wall_seconds": 0.0023984930012375116,
+      "solve_seconds": 0.0017084129995055264,
+      "variables": 102,
+      "matrix_bytes": 4260
+    },
+    {
+      "wall_seconds": 0.0020133530015300494,
+      "solve_seconds": 0.0015305950000765733,
+      "variables": 58,
+      "matrix_bytes": 2472
+    },
+    {
+      "wall_seconds": 0.0016718590013624635,
+      "solve_seconds": 0.0013337290001800284,
+      "variables": 24,
+      "matrix_bytes": 1060
+    },
+    {
+      "wall_seconds": 1.3099001080263406e-05,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 4.660000013245735e-05,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 0.02786875899982988,
+      "solve_seconds": 0.00846262699997169,
+      "variables": 1656,
+      "matrix_bytes": 64156
+    },
+    {
+      "wall_seconds": 0.02496371300003375,
+      "solve_seconds": 0.007787300999552826,
+      "variables": 1584,
+      "matrix_bytes": 61392
+    },
+    {
+      "wall_seconds": 0.02386286500041024,
+      "solve_seconds": 0.00751316800051427,
+      "variables": 1518,
+      "matrix_bytes": 58888
+    },
+    {
+      "wall_seconds": 0.021526784999878146,
+      "solve_seconds": 0.006946964000235312,
+      "variables": 1410,
+      "matrix_bytes": 54824
+    },
+    {
+      "wall_seconds": 0.020214248999764095,
+      "solve_seconds": 0.006925542000317364,
+      "variables": 1244,
+      "matrix_bytes": 48300
+    },
+    {
+      "wall_seconds": 0.021187764999922365,
+      "solve_seconds": 0.00646967600005155,
+      "variables": 1154,
+      "matrix_bytes": 44868
+    },
+    {
+      "wall_seconds": 0.01684159899923543,
+      "solve_seconds": 0.00597455900060595,
+      "variables": 1068,
+      "matrix_bytes": 41568
+    },
+    {
+      "wall_seconds": 0.015688521998526994,
+      "solve_seconds": 0.005287664998832042,
+      "variables": 984,
+      "matrix_bytes": 38404
+    },
+    {
+      "wall_seconds": 0.013223707999713952,
+      "solve_seconds": 0.004800751999937347,
+      "variables": 892,
+      "matrix_bytes": 34804
+    },
+    {
+      "wall_seconds": 0.011658550998618011,
+      "solve_seconds": 0.004409262000990566,
+      "variables": 766,
+      "matrix_bytes": 29840
+    },
+    {
+      "wall_seconds": 0.010371542999564554,
+      "solve_seconds": 0.004029739000543486,
+      "variables": 678,
+      "matrix_bytes": 26432
+    },
+    {
+      "wall_seconds": 0.00933174700003292,
+      "solve_seconds": 0.0037364780000643805,
+      "variables": 562,
+      "matrix_bytes": 21960
+    },
+    {
+      "wall_seconds": 0.007900190001237206,
+      "solve_seconds": 0.003590348998841364,
+      "variables": 446,
+      "matrix_bytes": 17384
+    },
+    {
+      "wall_seconds": 0.006285187000685255,
+      "solve_seconds": 0.00272959099856962,
+      "variables": 388,
+      "matrix_bytes": 15184
+    },
+    {
+      "wall_seconds": 0.005520234999494278,
+      "solve_seconds": 0.002639435000673984,
+      "variables": 322,
+      "matrix_bytes": 12680
+    },
+    {
+      "wall_seconds": 0.0039385830004903255,
+      "solve_seconds": 0.002207826000812929,
+      "variables": 216,
+      "matrix_bytes": 8660
+    },
+    {
+      "wall_seconds": 0.002451443000609288,
+      "solve_seconds": 0.0015830949996598065,
+      "variables": 86,
+      "matrix_bytes": 3448
+    },
+    {
+      "wall_seconds": 0.002030928999374737,
+      "solve_seconds": 0.001513810000687954,
+      "variables": 40,
+      "matrix_bytes": 1680
+    },
+    {
+      "wall_seconds": 0.0016438759994343854,
+      "solve_seconds": 0.0012794180001947097,
+      "variables": 14,
+      "matrix_bytes": 628
+    },
+    {
+      "wall_seconds": 0.0016437960002804175,
+      "solve_seconds": 0.001352196999505395,
+      "variables": 10,
+      "matrix_bytes": 460
+    },
+    {
+      "wall_seconds": 0.0014815909999015275,
+      "solve_seconds": 0.0012656760009122081,
+      "variables": 6,
+      "matrix_bytes": 292
+    },
+    {
+      "wall_seconds": 1.5063000319059938e-05,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 7.5619991548592225e-06,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 4.196001100353897e-06,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 0.026300155999706476,
+      "solve_seconds": 0.00774155100043572,
+      "variables": 1656,
+      "matrix_bytes": 64156
+    },
+    {
+      "wall_seconds": 0.025042461000339244,
+      "solve_seconds": 0.007736633999229525,
+      "variables": 1584,
+      "matrix_bytes": 61392
+    },
+    {
+      "wall_seconds": 0.02451187200131244,
+      "solve_seconds": 0.007607599000039045,
+      "variables": 1518,
+      "matrix_bytes": 58888
+    },
+    {
+      "wall_seconds": 0.022147030000269297,
+      "solve_seconds": 0.006881134999275673,
+      "variables": 1410,
+      "matrix_bytes": 54824
+    },
+    {
+      "wall_seconds": 0.020244783998350613,
+      "solve_seconds": 0.006413670998881571,
+      "variables": 1244,
+      "matrix_bytes": 48300
+    },
+    {
+      "wall_seconds": 0.017446158999518957,
+      "solve_seconds": 0.005816441000206396,
+      "variables": 1154,
+      "matrix_bytes": 44868
+    },
+    {
+      "wall_seconds": 0.016307084000800387,
+      "solve_seconds": 0.0054130839998833835,
+      "variables": 1068,
+      "matrix_bytes": 41568
+    },
+    {
+      "wall_seconds": 0.016034232001402415,
+      "solve_seconds": 0.005720336999729625,
+      "variables": 984,
+      "matrix_bytes": 38404
+    },
+    {
+      "wall_seconds": 0.014465489000940579,
+      "solve_seconds": 0.005320575000951067,
+      "variables": 892,
+      "matrix_bytes": 34804
+    },
+    {
+      "wall_seconds": 0.011902188000021852,
+      "solve_seconds": 0.004305505000957055,
+      "variables": 766,
+      "matrix_bytes": 29840
+    },
+    {
+      "wall_seconds": 0.011610448998908396,
+      "solve_seconds": 0.004338986000220757,
+      "variables": 726,
+      "matrix_bytes": 28280
+    },
+    {
+      "wall_seconds": 0.010283409999829018,
+      "solve_seconds": 0.004138524000154575,
+      "variables": 694,
+      "matrix_bytes": 27192
+    },
+    {
+      "wall_seconds": 0.009529543998723966,
+      "solve_seconds": 0.003817830998741556,
+      "variables": 644,
+      "matrix_bytes": 25292
+    },
+    {
+      "wall_seconds": 0.007655441000679275,
+      "solve_seconds": 0.0035382700007176027,
+      "variables": 532,
+      "matrix_bytes": 21076
+    },
+    {
+      "wall_seconds": 0.006668836000244482,
+      "solve_seconds": 0.003451339000093867,
+      "variables": 402,
+      "matrix_bytes": 15976
+    },
+    {
+      "wall_seconds": 0.0045602890004374785,
+      "solve_seconds": 0.002537391999794636,
+      "variables": 236,
+      "matrix_bytes": 9484
+    },
+    {
+      "wall_seconds": 0.0025725550003699027,
+      "solve_seconds": 0.0016381980003643548,
+      "variables": 86,
+      "matrix_bytes": 3448
+    },
+    {
+      "wall_seconds": 0.002140344000508776,
+      "solve_seconds": 0.001532307998786564,
+      "variables": 40,
+      "matrix_bytes": 1680
+    },
+    {
+      "wall_seconds": 0.0016214130009757355,
+      "solve_seconds": 0.0012865179996879306,
+      "variables": 14,
+      "matrix_bytes": 628
+    },
+    {
+      "wall_seconds": 0.0018443289991409983,
+      "solve_seconds": 0.0015179059992078692,
+      "variables": 10,
+      "matrix_bytes": 460
+    },
+    {
+      "wall_seconds": 0.0017326400011370424,
+      "solve_seconds": 0.0014785870007472113,
+      "variables": 6,
+      "matrix_bytes": 292
+    },
+    {
+      "wall_seconds": 0.0015525580001849448,
+      "solve_seconds": 0.0013540889995056204,
+      "variables": 2,
+      "matrix_bytes": 96
+    },
+    {
+      "wall_seconds": 1.2567999874590896e-05,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 5.178000719752163e-06,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 0.02720302499983518,
+      "solve_seconds": 0.007927912000013748,
+      "variables": 1656,
+      "matrix_bytes": 64156
+    },
+    {
+      "wall_seconds": 0.02658662700014247,
+      "solve_seconds": 0.00847690800037526,
+      "variables": 1584,
+      "matrix_bytes": 61392
+    },
+    {
+      "wall_seconds": 0.0240066009992006,
+      "solve_seconds": 0.007509101000323426,
+      "variables": 1518,
+      "matrix_bytes": 58888
+    },
+    {
+      "wall_seconds": 0.022258568000324885,
+      "solve_seconds": 0.007435460000124294,
+      "variables": 1410,
+      "matrix_bytes": 54824
+    },
+    {
+      "wall_seconds": 0.019832052999845473,
+      "solve_seconds": 0.006183363999298308,
+      "variables": 1244,
+      "matrix_bytes": 48300
+    },
+    {
+      "wall_seconds": 0.017849527001089882,
+      "solve_seconds": 0.005906016998778796,
+      "variables": 1154,
+      "matrix_bytes": 44868
+    },
+    {
+      "wall_seconds": 0.016357328000594862,
+      "solve_seconds": 0.005700456998965819,
+      "variables": 1068,
+      "matrix_bytes": 41568
+    },
+    {
+      "wall_seconds": 0.01528911999957927,
+      "solve_seconds": 0.005373784999392228,
+      "variables": 984,
+      "matrix_bytes": 38404
+    },
+    {
+      "wall_seconds": 0.013148446001650882,
+      "solve_seconds": 0.004808242001672625,
+      "variables": 892,
+      "matrix_bytes": 34804
+    },
+    {
+      "wall_seconds": 0.011835638999400544,
+      "solve_seconds": 0.004220456999973976,
+      "variables": 766,
+      "matrix_bytes": 29840
+    },
+    {
+      "wall_seconds": 0.011222624001675285,
+      "solve_seconds": 0.004542683000181569,
+      "variables": 678,
+      "matrix_bytes": 26432
+    },
+    {
+      "wall_seconds": 0.00878007599931152,
+      "solve_seconds": 0.003649026999482885,
+      "variables": 562,
+      "matrix_bytes": 21960
+    },
+    {
+      "wall_seconds": 0.00747050300014962,
+      "solve_seconds": 0.0030878710003889864,
+      "variables": 494,
+      "matrix_bytes": 19232
+    },
+    {
+      "wall_seconds": 0.007246605000545969,
+      "solve_seconds": 0.003336245001264615,
+      "variables": 478,
+      "matrix_bytes": 18724
+    },
+    {
+      "wall_seconds": 0.005879816999367904,
+      "solve_seconds": 0.0029014010015089298,
+      "variables": 394,
+      "matrix_bytes": 15580
+    },
+    {
+      "wall_seconds": 0.004055188001075294,
+      "solve_seconds": 0.002231039999969653,
+      "variables": 242,
+      "matrix_bytes": 9716
+    },
+    {
+      "wall_seconds": 0.0026399170001241146,
+      "solve_seconds": 0.0017435359986848198,
+      "variables": 86,
+      "matrix_bytes": 3448
+    },
+    {
+      "wall_seconds": 0.0019823160000669304,
+      "solve_seconds": 0.0014695730005769292,
+      "variables": 40,
+      "matrix_bytes": 1680
+    },
+    {
+      "wall_seconds": 0.0017045670010702452,
+      "solve_seconds": 0.0013690030009456677,
+      "variables": 14,
+      "matrix_bytes": 628
+    },
+    {
+      "wall_seconds": 0.0017463300009694649,
+      "solve_seconds": 0.0012939590014866553,
+      "variables": 10,
+      "matrix_bytes": 460
+    },
+    {
+      "wall_seconds": 0.0016675610004313057,
+      "solve_seconds": 0.00145418099964445,
+      "variables": 6,
+      "matrix_bytes": 292
+    },
+    {
+      "wall_seconds": 1.5213001461233944e-05,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 7.620999895152636e-06,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 4.307001290726475e-06,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 0.027092729000287363,
+      "solve_seconds": 0.008456306999505614,
+      "variables": 1656,
+      "matrix_bytes": 64156
+    },
+    {
+      "wall_seconds": 0.024754678999670432,
+      "solve_seconds": 0.007880760998887126,
+      "variables": 1584,
+      "matrix_bytes": 61392
+    },
+    {
+      "wall_seconds": 0.023399826999593643,
+      "solve_seconds": 0.00776389500060759,
+      "variables": 1518,
+      "matrix_bytes": 58888
+    },
+    {
+      "wall_seconds": 0.024631823000163422,
+      "solve_seconds": 0.007394317999569466,
+      "variables": 1458,
+      "matrix_bytes": 56672
+    },
+    {
+      "wall_seconds": 0.02082212400091521,
+      "solve_seconds": 0.006857479000245803,
+      "variables": 1364,
+      "matrix_bytes": 53152
+    },
+    {
+      "wall_seconds": 0.018008635999649414,
+      "solve_seconds": 0.006075561001125607,
+      "variables": 1222,
+      "matrix_bytes": 47644
+    },
+    {
+      "wall_seconds": 0.018207375000201864,
+      "solve_seconds": 0.006547210999997333,
+      "variables": 1098,
+      "matrix_bytes": 42804
+    },
+    {
+      "wall_seconds": 0.01597399199999927,
+      "solve_seconds": 0.005823903000418795,
+      "variables": 1000,
+      "matrix_bytes": 39076
+    },
+    {
+      "wall_seconds": 0.014144015000056243,
+      "solve_seconds": 0.00522211600036826,
+      "variables": 892,
+      "matrix_bytes": 34804
+    },
+    {
+      "wall_seconds": 0.012488061000112793,
+      "solve_seconds": 0.004659988999264897,
+      "variables": 766,
+      "matrix_bytes": 29840
+    },
+    {
+      "wall_seconds": 0.010299504001523019,
+      "solve_seconds": 0.0040355479995923815,
+      "variables": 678,
+      "matrix_bytes": 26432
+    },
+    {
+      "wall_seconds": 0.010507057000722853,
+      "solve_seconds": 0.004131763998884708,
+      "variables": 610,
+      "matrix_bytes": 23808
+    },
+    {
+      "wall_seconds": 0.008744241000385955,
+      "solve_seconds": 0.003672201000881614,
+      "variables": 584,
+      "matrix_bytes": 22848
+    },
+    {
+      "wall_seconds": 0.007613817999299499,
+      "solve_seconds": 0.0034802129994204734,
+      "variables": 494,
+      "matrix_bytes": 19472
+    },
+    {
+      "wall_seconds": 0.00568724600088899,
+      "solve_seconds": 0.0027971939998678863,
+      "variables": 392,
+      "matrix_bytes": 15564
+    },
+    {
+      "wall_seconds": 0.003947335999328061,
+      "solve_seconds": 0.002158351000616676,
+      "variables": 216,
+      "matrix_bytes": 8660
+    },
+    {
+      "wall_seconds": 0.0026198159994237358,
+      "solve_seconds": 0.001691708999715047,
+      "variables": 86,
+      "matrix_bytes": 3448
+    },
+    {
+      "wall_seconds": 0.002038189999439055,
+      "solve_seconds": 0.0015228039992507547,
+      "variables": 40,
+      "matrix_bytes": 1680
+    },
+    {
+      "wall_seconds": 0.0020697179988928838,
+      "solve_seconds": 0.0017357439992338186,
+      "variables": 14,
+      "matrix_bytes": 628
+    },
+    {
+      "wall_seconds": 0.0017146729987871367,
+      "solve_seconds": 0.001419807998900069,
+      "variables": 10,
+      "matrix_bytes": 460
+    },
+    {
+      "wall_seconds": 0.0016280620002362411,
+      "solve_seconds": 0.0014117570008238545,
+      "variables": 6,
+      "matrix_bytes": 292
+    },
+    {
+      "wall_seconds": 0.0014875310007482767,
+      "solve_seconds": 0.0012617499996849801,
+      "variables": 2,
+      "matrix_bytes": 96
+    },
+    {
+      "wall_seconds": 1.306000012846198e-05,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 5.437999789137393e-06,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 0.028887462998682167,
+      "solve_seconds": 0.008766315000684699,
+      "variables": 1656,
+      "matrix_bytes": 64156
+    },
+    {
+      "wall_seconds": 0.027497560000483645,
+      "solve_seconds": 0.008972745999926701,
+      "variables": 1584,
+      "matrix_bytes": 61392
+    },
+    {
+      "wall_seconds": 0.027563053999983822,
+      "solve_seconds": 0.008113551999485935,
+      "variables": 1518,
+      "matrix_bytes": 58888
+    },
+    {
+      "wall_seconds": 0.02242761299930862,
+      "solve_seconds": 0.00712463200034108,
+      "variables": 1410,
+      "matrix_bytes": 54824
+    },
+    {
+      "wall_seconds": 0.021254276000036043,
+      "solve_seconds": 0.007377212001301814,
+      "variables": 1292,
+      "matrix_bytes": 50148
+    },
+    {
+      "wall_seconds": 0.02065452200076834,
+      "solve_seconds": 0.00808368599973619,
+      "variables": 1212,
+      "matrix_bytes": 47232
+    },
+    {
+      "wall_seconds": 0.017510667001261027,
+      "solve_seconds": 0.006192757999087917,
+      "variables": 1108,
+      "matrix_bytes": 43216
+    },
+    {
+      "wall_seconds": 0.016085979999843403,
+      "solve_seconds": 0.006366158999298932,
+      "variables": 1006,
+      "matrix_bytes": 39308
+    },
+    {
+      "wall_seconds": 0.015512285999648157,
+      "solve_seconds": 0.00650852400030999,
+      "variables": 904,
+      "matrix_bytes": 35296
+    },
+    {
+      "wall_seconds": 0.012793740999768488,
+      "solve_seconds": 0.004770855999595369,
+      "variables": 766,
+      "matrix_bytes": 29840
+    },
+    {
+      "wall_seconds": 0.012124843000492547,
+      "solve_seconds": 0.004922674001136329,
+      "variables": 678,
+      "matrix_bytes": 26432
+    },
+    {
+      "wall_seconds": 0.01021364500047639,
+      "solve_seconds": 0.00415656200129888,
+      "variables": 562,
+      "matrix_bytes": 21960
+    },
+    {
+      "wall_seconds": 0.008596980000220356,
+      "solve_seconds": 0.0038835200011817506,
+      "variables": 446,
+      "matrix_bytes": 17384
+    },
+    {
+      "wall_seconds": 0.006439298998884624,
+      "solve_seconds": 0.0028637039995373925,
+      "variables": 388,
+      "matrix_bytes": 15184
+    },
+    {
+      "wall_seconds": 0.005568949000007706,
+      "solve_seconds": 0.002693296999495942,
+      "variables": 322,
+      "matrix_bytes": 12680
+    },
+    {
+      "wall_seconds": 0.004113486000278499,
+      "solve_seconds": 0.0023311609984375536,
+      "variables": 216,
+      "matrix_bytes": 8660
+    },
+    {
+      "wall_seconds": 0.0029329779990803218,
+      "solve_seconds": 0.0018645190011739032,
+      "variables": 86,
+      "matrix_bytes": 3448
+    },
+    {
+      "wall_seconds": 0.002206483999543707,
+      "solve_seconds": 0.0015567049995297566,
+      "variables": 40,
+      "matrix_bytes": 1680
+    },
+    {
+      "wall_seconds": 0.0017007510014082072,
+      "solve_seconds": 0.0013477299999067327,
+      "variables": 14,
+      "matrix_bytes": 628
+    },
+    {
+      "wall_seconds": 0.0017762259994924534,
+      "solve_seconds": 0.0013510850003513042,
+      "variables": 10,
+      "matrix_bytes": 460
+    },
+    {
+      "wall_seconds": 0.0015397890001622727,
+      "solve_seconds": 0.0013240740008768626,
+      "variables": 6,
+      "matrix_bytes": 292
+    },
+    {
+      "wall_seconds": 1.5453000742127188e-05,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 7.811999239493161e-06,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 4.475999958231114e-06,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 0.028135395001299912,
+      "solve_seconds": 0.00899226000001363,
+      "variables": 1656,
+      "matrix_bytes": 64156
+    },
+    {
+      "wall_seconds": 0.027035597000576672,
+      "solve_seconds": 0.009089987001061672,
+      "variables": 1632,
+      "matrix_bytes": 63240
+    },
+    {
+      "wall_seconds": 0.025875989000269328,
+      "solve_seconds": 0.008481099001073744,
+      "variables": 1608,
+      "matrix_bytes": 62428
+    },
+    {
+      "wall_seconds": 0.02480046900018351,
+      "solve_seconds": 0.008476321998386993,
+      "variables": 1558,
+      "matrix_bytes": 60700
+    },
+    {
+      "wall_seconds": 0.03175765099877026,
+      "solve_seconds": 0.01743358900057501,
+      "variables": 1434,
+      "matrix_bytes": 56008
+    },
+    {
+      "wall_seconds": 0.02212547899944184,
+      "solve_seconds": 0.008432545999312424,
+      "variables": 1338,
+      "matrix_bytes": 52332
+    },
+    {
+      "wall_seconds": 0.019944202000260702,
+      "solve_seconds": 0.0074098850000154926,
+      "variables": 1196,
+      "matrix_bytes": 46840
+    },
+    {
+      "wall_seconds": 0.01697948500077473,
+      "solve_seconds": 0.006584791000932455,
+      "variables": 996,
+      "matrix_bytes": 38904
+    },
+    {
+      "wall_seconds": 0.01359661699825665,
+      "solve_seconds": 0.005071961999419727,
+      "variables": 884,
+      "matrix_bytes": 34464
+    },
+    {
+      "wall_seconds": 0.01190034100000048,
+      "solve_seconds": 0.004630497000107425,
+      "variables": 766,
+      "matrix_bytes": 29840
+    },
+    {
+      "wall_seconds": 0.011108367998531321,
+      "solve_seconds": 0.004097693999938201,
+      "variables": 678,
+      "matrix_bytes": 26432
+    },
+    {
+      "wall_seconds": 0.008759549000387779,
+      "solve_seconds": 0.0034823580008378485,
+      "variables": 562,
+      "matrix_bytes": 21960
+    },
+    {
+      "wall_seconds": 0.0077538530003948836,
+      "solve_seconds": 0.003335695999339805,
+      "variables": 494,
+      "matrix_bytes": 19232
+    },
+    {
+      "wall_seconds": 0.008144120998622384,
+      "solve_seconds": 0.0038316130012390204,
+      "variables": 478,
+      "matrix_bytes": 18724
+    },
+    {
+      "wall_seconds": 0.006639453999014222,
+      "solve_seconds": 0.003277028001321014,
+      "variables": 442,
+      "matrix_bytes": 17428
+    },
+    {
+      "wall_seconds": 0.0056925770004454535,
+      "solve_seconds": 0.0029727000001003034,
+      "variables": 382,
+      "matrix_bytes": 15288
+    },
+    {
+      "wall_seconds": 0.004888404999292106,
+      "solve_seconds": 0.0025821110011747805,
+      "variables": 290,
+      "matrix_bytes": 11644
+    },
+    {
+      "wall_seconds": 0.004193257998849731,
+      "solve_seconds": 0.002683253000213881,
+      "variables": 242,
+      "matrix_bytes": 9876
+    },
+    {
+      "wall_seconds": 0.003603098999519716,
+      "solve_seconds": 0.0025174130005325424,
+      "variables": 168,
+      "matrix_bytes": 6924
+    },
+    {
+      "wall_seconds": 0.002532665999751771,
+      "solve_seconds": 0.0018440790008753538,
+      "variables": 102,
+      "matrix_bytes": 4260
+    },
+    {
+      "wall_seconds": 0.0019802439983322984,
+      "solve_seconds": 0.0014956840004742844,
+      "variables": 58,
+      "matrix_bytes": 2472
+    },
+    {
+      "wall_seconds": 0.0018869439991249237,
+      "solve_seconds": 0.0015196789991023252,
+      "variables": 22,
+      "matrix_bytes": 980
+    },
+    {
+      "wall_seconds": 1.3640999895869754e-05,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 5.468999006552622e-06,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 0.027296358999592485,
+      "solve_seconds": 0.008536343000741908,
+      "variables": 1656,
+      "matrix_bytes": 64156
+    },
+    {
+      "wall_seconds": 0.02621164599986514,
+      "solve_seconds": 0.00795768100033456,
+      "variables": 1584,
+      "matrix_bytes": 61392
+    },
+    {
+      "wall_seconds": 0.02514157299992803,
+      "solve_seconds": 0.0077521809998870594,
+      "variables": 1518,
+      "matrix_bytes": 58888
+    },
+    {
+      "wall_seconds": 0.030128786998830037,
+      "solve_seconds": 0.0077668930007348536,
+      "variables": 1410,
+      "matrix_bytes": 54824
+    },
+    {
+      "wall_seconds": 0.021405473000413622,
+      "solve_seconds": 0.0075590300002659205,
+      "variables": 1244,
+      "matrix_bytes": 48300
+    },
+    {
+      "wall_seconds": 0.021618854998450843,
+      "solve_seconds": 0.007106077000571531,
+      "variables": 1154,
+      "matrix_bytes": 44868
+    },
+    {
+      "wall_seconds": 0.01915140700111806,
+      "solve_seconds": 0.007168590998844593,
+      "variables": 1068,
+      "matrix_bytes": 41568
+    },
+    {
+      "wall_seconds": 0.01642305600034888,
+      "solve_seconds": 0.006030637001458672,
+      "variables": 984,
+      "matrix_bytes": 38404
+    },
+    {
+      "wall_seconds": 0.015116015998501098,
+      "solve_seconds": 0.005757103999712854,
+      "variables": 892,
+      "matrix_bytes": 34804
+    },
+    {
+      "wall_seconds": 0.014472437000222271,
+      "solve_seconds": 0.0054817199998069555,
+      "variables": 766,
+      "matrix_bytes": 29840
+    },
+    {
+      "wall_seconds": 0.01118813900029636,
+      "solve_seconds": 0.004291937000743928,
+      "variables": 678,
+      "matrix_bytes": 26432
+    },
+    {
+      "wall_seconds": 0.010128650999831734,
+      "solve_seconds": 0.004198165001071175,
+      "variables": 562,
+      "matrix_bytes": 21960
+    },
+    {
+      "wall_seconds": 0.00786274700112699,
+      "solve_seconds": 0.003426512999794795,
+      "variables": 446,
+      "matrix_bytes": 17384
+    },
+    {
+      "wall_seconds": 0.006542477998664253,
+      "solve_seconds": 0.0030315680014609825,
+      "variables": 388,
+      "matrix_bytes": 15184
+    },
+    {
+      "wall_seconds": 0.005752437000410282,
+      "solve_seconds": 0.0031440369984920835,
+      "variables": 322,
+      "matrix_bytes": 12680
+    },
+    {
+      "wall_seconds": 0.004724950000309036,
+      "solve_seconds": 0.0026773739991767798,
+      "variables": 216,
+      "matrix_bytes": 8660
+    },
+    {
+      "wall_seconds": 0.003417208999962895,
+      "solve_seconds": 0.0024182639990613097,
+      "variables": 86,
+      "matrix_bytes": 3448
+    },
+    {
+      "wall_seconds": 0.002281287999721826,
+      "solve_seconds": 0.001694413000222994,
+      "variables": 40,
+      "matrix_bytes": 1680
+    },
+    {
+      "wall_seconds": 0.001714833999358234,
+      "solve_seconds": 0.0013602899998659268,
+      "variables": 14,
+      "matrix_bytes": 628
+    },
+    {
+      "wall_seconds": 0.0017649789988354314,
+      "solve_seconds": 0.0013424929984466871,
+      "variables": 10,
+      "matrix_bytes": 460
+    },
+    {
+      "wall_seconds": 0.0016468419999000616,
+      "solve_seconds": 0.0014210509998520138,
+      "variables": 6,
+      "matrix_bytes": 292
+    },
+    {
+      "wall_seconds": 0.0016537820010853466,
+      "solve_seconds": 0.001447081000151229,
+      "variables": 2,
+      "matrix_bytes": 96
+    },
+    {
+      "wall_seconds": 1.3209999451646581e-05,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 5.5180007620947435e-06,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 0.027747989999625133,
+      "solve_seconds": 0.008178013000360806,
+      "variables": 1656,
+      "matrix_bytes": 64156
+    },
+    {
+      "wall_seconds": 0.026091253999766195,
+      "solve_seconds": 0.008232554000642267,
+      "variables": 1584,
+      "matrix_bytes": 61392
+    },
+    {
+      "wall_seconds": 0.0337263580004219,
+      "solve_seconds": 0.00827878400014015,
+      "variables": 1518,
+      "matrix_bytes": 58888
+    },
+    {
+      "wall_seconds": 0.02323662299932039,
+      "solve_seconds": 0.007779531999403844,
+      "variables": 1410,
+      "matrix_bytes": 54824
+    },
+    {
+      "wall_seconds": 0.021040553001512308,
+      "solve_seconds": 0.007564238001577905,
+      "variables": 1244,
+      "matrix_bytes": 48300
+    },
+    {
+      "wall_seconds": 0.018910884999058908,
+      "solve_seconds": 0.00660343000163266,
+      "variables": 1154,
+      "matrix_bytes": 44868
+    },
+    {
+      "wall_seconds": 0.021877854998820112,
+      "solve_seconds": 0.006793305999963195,
+      "variables": 1068,
+      "matrix_bytes": 41568
+    },
+    {
+      "wall_seconds": 0.01692742499835731,
+      "solve_seconds": 0.006199461000505835,
+      "variables": 984,
+      "matrix_bytes": 38404
+    },
+    {
+      "wall_seconds": 0.01459023499955947,
+      "solve_seconds": 0.0057546509997337125,
+      "variables": 892,
+      "matrix_bytes": 34804
+    },
+    {
+      "wall_seconds": 0.014019514001120115,
+      "solve_seconds": 0.00567606200092996,
+      "variables": 814,
+      "matrix_bytes": 31688
+    },
+    {
+      "wall_seconds": 0.012819276000300306,
+      "solve_seconds": 0.005148277999978745,
+      "variables": 782,
+      "matrix_bytes": 30572
+    },
+    {
+      "wall_seconds": 0.012080363001587102,
+      "solve_seconds": 0.005009057998904609,
+      "variables": 728,
+      "matrix_bytes": 28560
+    },
+    {
+      "wall_seconds": 0.010303824999937206,
+      "solve_seconds": 0.004997901000024285,
+      "variables": 616,
+      "matrix_bytes": 24268
+    },
+    {
+      "wall_seconds": 0.007987364999280544,
+      "solve_seconds": 0.0038577229988732142,
+      "variables": 466,
+      "matrix_bytes": 18436
+    },
+    {
+      "wall_seconds": 0.006953517000511056,
+      "solve_seconds": 0.0040938080001069466,
+      "variables": 350,
+      "matrix_bytes": 13872
+    },
+    {
+      "wall_seconds": 0.007628284000020358,
+      "solve_seconds": 0.004609555999195436,
+      "variables": 216,
+      "matrix_bytes": 8660
+    },
+    {
+      "wall_seconds": 0.0038585740003327373,
+      "solve_seconds": 0.002905168001234415,
+      "variables": 86,
+      "matrix_bytes": 3448
+    },
+    {
+      "wall_seconds": 0.003107393000391312,
+      "solve_seconds": 0.0022223889991437318,
+      "variables": 88,
+      "matrix_bytes": 3544
+    },
+    {
+      "wall_seconds": 0.0024747090010350803,
+      "solve_seconds": 0.0017431870001018979,
+      "variables": 74,
+      "matrix_bytes": 3068
+    },
+    {
+      "wall_seconds": 0.002362289000302553,
+      "solve_seconds": 0.0017532819983898662,
+      "variables": 54,
+      "matrix_bytes": 2264
+    },
+    {
+      "wall_seconds": 0.00197398499949486,
+      "solve_seconds": 0.001465178000216838,
+      "variables": 36,
+      "matrix_bytes": 1560
+    },
+    {
+      "wall_seconds": 0.0022994949995336356,
+      "solve_seconds": 0.001949847999640042,
+      "variables": 16,
+      "matrix_bytes": 720
+    },
+    {
+      "wall_seconds": 1.4282000847742893e-05,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 5.578000127570704e-06,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 0.03063548099999025,
+      "solve_seconds": 0.00852647700048692,
+      "variables": 1656,
+      "matrix_bytes": 64156
+    },
+    {
+      "wall_seconds": 0.02735940500133438,
+      "solve_seconds": 0.008775393000178155,
+      "variables": 1584,
+      "matrix_bytes": 61392
+    },
+    {
+      "wall_seconds": 0.02724494200083427,
+      "solve_seconds": 0.008768071998929372,
+      "variables": 1518,
+      "matrix_bytes": 58888
+    },
+    {
+      "wall_seconds": 0.023609144000147353,
+      "solve_seconds": 0.007950920999064692,
+      "variables": 1410,
+      "matrix_bytes": 54824
+    },
+    {
+      "wall_seconds": 0.019833925000057206,
+      "solve_seconds": 0.00671206300103222,
+      "variables": 1244,
+      "matrix_bytes": 48300
+    },
+    {
+      "wall_seconds": 0.018700216998695396,
+      "solve_seconds": 0.00654579300135083,
+      "variables": 1154,
+      "matrix_bytes": 44868
+    },
+    {
+      "wall_seconds": 0.01815455500036478,
+      "solve_seconds": 0.006874528999105678,
+      "variables": 1068,
+      "matrix_bytes": 41568
+    },
+    {
+      "wall_seconds": 0.016021921999708866,
+      "solve_seconds": 0.006205499999850872,
+      "variables": 984,
+      "matrix_bytes": 38404
+    },
+    {
+      "wall_seconds": 0.015016126000773511,
+      "solve_seconds": 0.005524104000869556,
+      "variables": 892,
+      "matrix_bytes": 34804
+    },
+    {
+      "wall_seconds": 0.011991278999630595,
+      "solve_seconds": 0.0045322090008994564,
+      "variables": 766,
+      "matrix_bytes": 29840
+    },
+    {
+      "wall_seconds": 0.010498648998691351,
+      "solve_seconds": 0.003922490999684669,
+      "variables": 678,
+      "matrix_bytes": 26432
+    },
+    {
+      "wall_seconds": 0.009980078000808135,
+      "solve_seconds": 0.004276994999599992,
+      "variables": 562,
+      "matrix_bytes": 21960
+    },
+    {
+      "wall_seconds": 0.007725261000814498,
+      "solve_seconds": 0.0032861319996300153,
+      "variables": 446,
+      "matrix_bytes": 17384
+    },
+    {
+      "wall_seconds": 0.006366802999764332,
+      "solve_seconds": 0.002868151999791735,
+      "variables": 388,
+      "matrix_bytes": 15184
+    },
+    {
+      "wall_seconds": 0.005643603999487823,
+      "solve_seconds": 0.002588750001450535,
+      "variables": 322,
+      "matrix_bytes": 12680
+    },
+    {
+      "wall_seconds": 0.004007187999377493,
+      "solve_seconds": 0.002202678999310592,
+      "variables": 216,
+      "matrix_bytes": 8660
+    },
+    {
+      "wall_seconds": 0.0028760839995811693,
+      "solve_seconds": 0.0017402220000803936,
+      "variables": 86,
+      "matrix_bytes": 3448
+    },
+    {
+      "wall_seconds": 0.001998140998693998,
+      "solve_seconds": 0.0014588180001737783,
+      "variables": 40,
+      "matrix_bytes": 1680
+    },
+    {
+      "wall_seconds": 0.003772254000068642,
+      "solve_seconds": 0.003425922001042636,
+      "variables": 14,
+      "matrix_bytes": 628
+    },
+    {
+      "wall_seconds": 0.009690701999716111,
+      "solve_seconds": 0.009361284999613417,
+      "variables": 10,
+      "matrix_bytes": 460
+    },
+    {
+      "wall_seconds": 0.0018590109993965598,
+      "solve_seconds": 0.0015962149991537444,
+      "variables": 6,
+      "matrix_bytes": 292
+    },
+    {
+      "wall_seconds": 1.7256001228815876e-05,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 7.370999810518697e-06,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 4.5270007831277326e-06,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 0.03529402000094706,
+      "solve_seconds": 0.009055453998371377,
+      "variables": 1656,
+      "matrix_bytes": 64156
+    },
+    {
+      "wall_seconds": 0.026611007000610698,
+      "solve_seconds": 0.008632437000414939,
+      "variables": 1584,
+      "matrix_bytes": 61392
+    },
+    {
+      "wall_seconds": 0.02622674700069183,
+      "solve_seconds": 0.009052890000020852,
+      "variables": 1518,
+      "matrix_bytes": 58888
+    },
+    {
+      "wall_seconds": 0.023493569000493153,
+      "solve_seconds": 0.008021126001040102,
+      "variables": 1410,
+      "matrix_bytes": 54824
+    },
+    {
+      "wall_seconds": 0.020586349000950577,
+      "solve_seconds": 0.006701618000079179,
+      "variables": 1244,
+      "matrix_bytes": 48300
+    },
+    {
+      "wall_seconds": 0.019540624000001117,
+      "solve_seconds": 0.006559774999914225,
+      "variables": 1202,
+      "matrix_bytes": 46716
+    },
+    {
+      "wall_seconds": 0.016974888001641375,
+      "solve_seconds": 0.006025638998835348,
+      "variables": 1116,
+      "matrix_bytes": 43520
+    },
+    {
+      "wall_seconds": 0.016746703999160673,
+      "solve_seconds": 0.006279922999965493,
+      "variables": 1034,
+      "matrix_bytes": 40332
+    },
+    {
+      "wall_seconds": 0.014843015000224113,
+      "solve_seconds": 0.0058031539992953185,
+      "variables": 916,
+      "matrix_bytes": 35736
+    },
+    {
+      "wall_seconds": 0.012737381999613717,
+      "solve_seconds": 0.00487438399977691,
+      "variables": 798,
+      "matrix_bytes": 31120
+    },
+    {
+      "wall_seconds": 0.011992479998298222,
+      "solve_seconds": 0.004520832000707742,
+      "variables": 678,
+      "matrix_bytes": 26432
+    },
+    {
+      "wall_seconds": 0.01226581199989596,
+      "solve_seconds": 0.006665233000603621,
+      "variables": 562,
+      "matrix_bytes": 21960
+    },
+    {
+      "wall_seconds": 0.008110370999929728,
+      "solve_seconds": 0.003831853999145096,
+      "variables": 446,
+      "matrix_bytes": 17384
+    },
+    {
+      "wall_seconds": 0.007215892999738571,
+      "solve_seconds": 0.0031273620006686542,
+      "variables": 388,
+      "matrix_bytes": 15184
+    },
+    {
+      "wall_seconds": 0.005304001999320462,
+      "solve_seconds": 0.002687289999812492,
+      "variables": 322,
+      "matrix_bytes": 12680
+    },
+    {
+      "wall_seconds": 0.004018956000436447,
+      "solve_seconds": 0.0022817179997218773,
+      "variables": 216,
+      "matrix_bytes": 8660
+    },
+    {
+      "wall_seconds": 0.002779929000098491,
+      "solve_seconds": 0.001927485000123852,
+      "variables": 86,
+      "matrix_bytes": 3448
+    },
+    {
+      "wall_seconds": 0.002235797999674105,
+      "solve_seconds": 0.0016614639989711577,
+      "variables": 40,
+      "matrix_bytes": 1680
+    },
+    {
+      "wall_seconds": 0.0017674230002739932,
+      "solve_seconds": 0.0014080220007599564,
+      "variables": 14,
+      "matrix_bytes": 628
+    },
+    {
+      "wall_seconds": 0.0019240889996581245,
+      "solve_seconds": 0.0015821139986655908,
+      "variables": 10,
+      "matrix_bytes": 460
+    },
+    {
+      "wall_seconds": 0.0016796710006019566,
+      "solve_seconds": 0.0013788979995297268,
+      "variables": 6,
+      "matrix_bytes": 292
+    },
+    {
+      "wall_seconds": 1.5834000805625692e-05,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 8.032000550883822e-06,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 4.276000254321843e-06,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 0.029373619998295908,
+      "solve_seconds": 0.008567349001168623,
+      "variables": 1656,
+      "matrix_bytes": 64156
+    },
+    {
+      "wall_seconds": 0.027131691000249702,
+      "solve_seconds": 0.009147282999037998,
+      "variables": 1584,
+      "matrix_bytes": 61392
+    },
+    {
+      "wall_seconds": 0.027505605001351796,
+      "solve_seconds": 0.00847933600016404,
+      "variables": 1566,
+      "matrix_bytes": 60736
+    },
+    {
+      "wall_seconds": 0.027111700999739696,
+      "solve_seconds": 0.00905749800040212,
+      "variables": 1528,
+      "matrix_bytes": 59492
+    },
+    {
+      "wall_seconds": 0.02330410400099936,
+      "solve_seconds": 0.007923870000013267,
+      "variables": 1462,
+      "matrix_bytes": 57032
+    },
+    {
+      "wall_seconds": 0.02403072999914002,
+      "solve_seconds": 0.00760535900008108,
+      "variables": 1374,
+      "matrix_bytes": 53772
+    },
+    {
+      "wall_seconds": 0.020288519999667187,
+      "solve_seconds": 0.0077061920001142425,
+      "variables": 1268,
+      "matrix_bytes": 49636
+    },
+    {
+      "wall_seconds": 0.024029037000218523,
+      "solve_seconds": 0.009700727001472842,
+      "variables": 1160,
+      "matrix_bytes": 45488
+    },
+    {
+      "wall_seconds": 0.018611012999826926,
+      "solve_seconds": 0.006262195000090287,
+      "variables": 1050,
+      "matrix_bytes": 41108
+    },
+    {
+      "wall_seconds": 0.013616467000247212,
+      "solve_seconds": 0.00551453899970511,
+      "variables": 898,
+      "matrix_bytes": 35212
+    },
+    {
+      "wall_seconds": 0.01602432500112627,
+      "solve_seconds": 0.00804113599951961,
+      "variables": 758,
+      "matrix_bytes": 29728
+    },
+    {
+      "wall_seconds": 0.016389975000492996,
+      "solve_seconds": 0.006199191000632709,
+      "variables": 604,
+      "matrix_bytes": 23652
+    },
+    {
+      "wall_seconds": 0.009489397998549975,
+      "solve_seconds": 0.0033990909996646224,
+      "variables": 446,
+      "matrix_bytes": 17384
+    },
+    {
+      "wall_seconds": 0.007042151000860031,
+      "solve_seconds": 0.0035511010009940946,
+      "variables": 388,
+      "matrix_bytes": 15184
+    },
+    {
+      "wall_seconds": 0.005607067998425919,
+      "solve_seconds": 0.0028876209998998092,
+      "variables": 322,
+      "matrix_bytes": 12680
+    },
+    {
+      "wall_seconds": 0.003914208000423969,
+      "solve_seconds": 0.0021967000011500204,
+      "variables": 216,
+      "matrix_bytes": 8660
+    },
+    {
+      "wall_seconds": 0.002744305000305758,
+      "solve_seconds": 0.0018825460010702955,
+      "variables": 86,
+      "matrix_bytes": 3448
+    },
+    {
+      "wall_seconds": 0.0021636199999193195,
+      "solve_seconds": 0.0016430560008302564,
+      "variables": 40,
+      "matrix_bytes": 1680
+    },
+    {
+      "wall_seconds": 0.0016945740007940913,
+      "solve_seconds": 0.0013526479997381102,
+      "variables": 14,
+      "matrix_bytes": 628
+    },
+    {
+      "wall_seconds": 0.0015984989986463916,
+      "solve_seconds": 0.0013059779994364362,
+      "variables": 10,
+      "matrix_bytes": 460
+    },
+    {
+      "wall_seconds": 0.0017527410000184318,
+      "solve_seconds": 0.0015084730002854485,
+      "variables": 6,
+      "matrix_bytes": 292
+    },
+    {
+      "wall_seconds": 0.001516344000265235,
+      "solve_seconds": 0.0013123270000505727,
+      "variables": 2,
+      "matrix_bytes": 96
+    },
+    {
+      "wall_seconds": 1.3058999684290029e-05,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 5.547999535338022e-06,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 0.027909332999115577,
+      "solve_seconds": 0.008360557001651614,
+      "variables": 1656,
+      "matrix_bytes": 64156
+    },
+    {
+      "wall_seconds": 0.027344452999386704,
+      "solve_seconds": 0.008797745998890605,
+      "variables": 1584,
+      "matrix_bytes": 61392
+    },
+    {
+      "wall_seconds": 0.027663642998959403,
+      "solve_seconds": 0.008167526000761427,
+      "variables": 1518,
+      "matrix_bytes": 58888
+    },
+    {
+      "wall_seconds": 0.02775958799975342,
+      "solve_seconds": 0.008177702000466525,
+      "variables": 1410,
+      "matrix_bytes": 54824
+    },
+    {
+      "wall_seconds": 0.0648034040004859,
+      "solve_seconds": 0.0064240600004268344,
+      "variables": 1244,
+      "matrix_bytes": 48300
+    },
+    {
+      "wall_seconds": 0.018276087999765878,
+      "solve_seconds": 0.006641558000410441,
+      "variables": 1154,
+      "matrix_bytes": 44868
+    },
+    {
+      "wall_seconds": 0.018486404998839134,
+      "solve_seconds": 0.0067342269994696835,
+      "variables": 1068,
+      "matrix_bytes": 41568
+    },
+    {
+      "wall_seconds": 0.02091110800029128,
+      "solve_seconds": 0.010181231000387925,
+      "variables": 1032,
+      "matrix_bytes": 40252
+    },
+    {
+      "wall_seconds": 0.016013239001040347,
+      "solve_seconds": 0.00629841999943892,
+      "variables": 916,
+      "matrix_bytes": 35736
+    },
+    {
+      "wall_seconds": 0.012320575000558165,
+      "solve_seconds": 0.0047114490007516,
+      "variables": 798,
+      "matrix_bytes": 31120
+    },
+    {
+      "wall_seconds": 0.011432616000092821,
+      "solve_seconds": 0.004335233001256711,
+      "variables": 726,
+      "matrix_bytes": 28280
+    },
+    {
+      "wall_seconds": 0.010703297000873135,
+      "solve_seconds": 0.0043102150011691265,
+      "variables": 694,
+      "matrix_bytes": 27192
+    },
+    {
+      "wall_seconds": 0.009475357999690459,
+      "solve_seconds": 0.004358707999926992,
+      "variables": 644,
+      "matrix_bytes": 25292
+    },
+    {
+      "wall_seconds": 0.0076233559993852396,
+      "solve_seconds": 0.0035418570005276706,
+      "variables": 532,
+      "matrix_bytes": 21076
+    },
+    {
+      "wall_seconds": 0.0069142180000199005,
+      "solve_seconds": 0.00350817599974107,
+      "variables": 450,
+      "matrix_bytes": 17824
+    },
+    {
+      "wall_seconds": 0.005192794000322465,
+      "solve_seconds": 0.002854492000551545,
+      "variables": 332,
+      "matrix_bytes": 13404
+    },
+    {
+      "wall_seconds": 0.003324579000036465,
+      "solve_seconds": 0.0020382210004754597,
+      "variables": 180,
+      "matrix_bytes": 7280
+    },
+    {
+      "wall_seconds": 0.002082497998344479,
+      "solve_seconds": 0.001555683998958557,
+      "variables": 40,
+      "matrix_bytes": 1680
+    },
+    {
+      "wall_seconds": 0.0016692749995854683,
+      "solve_seconds": 0.0013222719990153564,
+      "variables": 14,
+      "matrix_bytes": 628
+    },
+    {
+      "wall_seconds": 0.0017636169995967066,
+      "solve_seconds": 0.001289132000238169,
+      "variables": 10,
+      "matrix_bytes": 460
+    },
+    {
+      "wall_seconds": 0.0018166480003856122,
+      "solve_seconds": 0.001598247999936575,
+      "variables": 6,
+      "matrix_bytes": 292
+    },
+    {
+      "wall_seconds": 1.5713998436694965e-05,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 7.951999577926472e-06,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 4.847001036978327e-06,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 0.028383707998727914,
+      "solve_seconds": 0.00885454099989147,
+      "variables": 1656,
+      "matrix_bytes": 64156
+    },
+    {
+      "wall_seconds": 0.02655461200083664,
+      "solve_seconds": 0.008501659998728428,
+      "variables": 1584,
+      "matrix_bytes": 61392
+    },
+    {
+      "wall_seconds": 0.03300065400071617,
+      "solve_seconds": 0.015939264998451108,
+      "variables": 1518,
+      "matrix_bytes": 58888
+    },
+    {
+      "wall_seconds": 0.023722954998447676,
+      "solve_seconds": 0.007948365999254747,
+      "variables": 1410,
+      "matrix_bytes": 54824
+    },
+    {
+      "wall_seconds": 0.021380505999331945,
+      "solve_seconds": 0.007085105999067309,
+      "variables": 1244,
+      "matrix_bytes": 48300
+    },
+    {
+      "wall_seconds": 0.018877092999900924,
+      "solve_seconds": 0.006246843000553781,
+      "variables": 1154,
+      "matrix_bytes": 44868
+    },
+    {
+      "wall_seconds": 0.017154086999653373,
+      "solve_seconds": 0.006216577001396217,
+      "variables": 1068,
+      "matrix_bytes": 41568
+    },
+    {
+      "wall_seconds": 0.015602789999320521,
+      "solve_seconds": 0.005713119000574807,
+      "variables": 984,
+      "matrix_bytes": 38404
+    },
+    {
+      "wall_seconds": 0.013614794999739388,
+      "solve_seconds": 0.005222789999606903,
+      "variables": 892,
+      "matrix_bytes": 34804
+    },
+    {
+      "wall_seconds": 0.012172620999990613,
+      "solve_seconds": 0.004741834998640115,
+      "variables": 766,
+      "matrix_bytes": 29840
+    },
+    {
+      "wall_seconds": 0.010969858998578275,
+      "solve_seconds": 0.0042800189985428005,
+      "variables": 678,
+      "matrix_bytes": 26432
+    },
+    {
+      "wall_seconds": 0.009613455998987774,
+      "solve_seconds": 0.0042766040005517425,
+      "variables": 562,
+      "matrix_bytes": 21960
+    },
+    {
+      "wall_seconds": 0.007534112999564968,
+      "solve_seconds": 0.003288656000222545,
+      "variables": 446,
+      "matrix_bytes": 17384
+    },
+    {
+      "wall_seconds": 0.006830321999586886,
+      "solve_seconds": 0.0028995190004934557,
+      "variables": 388,
+      "matrix_bytes": 15184
+    },
+    {
+      "wall_seconds": 0.0051888790003431495,
+      "solve_seconds": 0.0025994370007538237,
+      "variables": 322,
+      "matrix_bytes": 12680
+    },
+    {
+      "wall_seconds": 0.0039345079985650955,
+      "solve_seconds": 0.002204170999902999,
+      "variables": 216,
+      "matrix_bytes": 8660
+    },
+    {
+      "wall_seconds": 0.003136605999316089,
+      "solve_seconds": 0.001997470000787871,
+      "variables": 134,
+      "matrix_bytes": 5296
+    },
+    {
+      "wall_seconds": 0.0029733800001849886,
+      "solve_seconds": 0.001906874000269454,
+      "variables": 144,
+      "matrix_bytes": 5800
+    },
+    {
+      "wall_seconds": 0.002554338001573342,
+      "solve_seconds": 0.0017512379999971017,
+      "variables": 114,
+      "matrix_bytes": 4688
+    },
+    {
+      "wall_seconds": 0.002709042000788031,
+      "solve_seconds": 0.001910629000121844,
+      "variables": 78,
+      "matrix_bytes": 3268
+    },
+    {
+      "wall_seconds": 0.0019854310012306087,
+      "solve_seconds": 0.001488263000283041,
+      "variables": 50,
+      "matrix_bytes": 2132
+    },
+    {
+      "wall_seconds": 0.0016877630005183164,
+      "solve_seconds": 0.0013577360005001538,
+      "variables": 22,
+      "matrix_bytes": 980
+    },
+    {
+      "wall_seconds": 1.3741000657319091e-05,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 5.5679993238300085e-06,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 0.028001671998936217,
+      "solve_seconds": 0.008860481000738218,
+      "variables": 1656,
+      "matrix_bytes": 64156
+    },
+    {
+      "wall_seconds": 0.02686183500009065,
+      "solve_seconds": 0.008991839000373147,
+      "variables": 1584,
+      "matrix_bytes": 61392
+    },
+    {
+      "wall_seconds": 0.025882580001052702,
+      "solve_seconds": 0.007671749001019634,
+      "variables": 1518,
+      "matrix_bytes": 58888
+    },
+    {
+      "wall_seconds": 0.022647404999588616,
+      "solve_seconds": 0.007322863999434048,
+      "variables": 1410,
+      "matrix_bytes": 54824
+    },
+    {
+      "wall_seconds": 0.02107342800081824,
+      "solve_seconds": 0.006868849999591475,
+      "variables": 1244,
+      "matrix_bytes": 48300
+    },
+    {
+      "wall_seconds": 0.019997862000309397,
+      "solve_seconds": 0.006549288000314846,
+      "variables": 1154,
+      "matrix_bytes": 44868
+    },
+    {
+      "wall_seconds": 0.018657323000297765,
+      "solve_seconds": 0.006574256000021705,
+      "variables": 1116,
+      "matrix_bytes": 43416
+    },
+    {
+      "wall_seconds": 0.01653665699996054,
+      "solve_seconds": 0.00596842300001299,
+      "variables": 1026,
+      "matrix_bytes": 40096
+    },
+    {
+      "wall_seconds": 0.014906251000866177,
+      "solve_seconds": 0.0054260250017250655,
+      "variables": 912,
+      "matrix_bytes": 35592
+    },
+    {
+      "wall_seconds": 0.012676491000092938,
+      "solve_seconds": 0.004823467999813147,
+      "variables": 814,
+      "matrix_bytes": 31688
+    },
+    {
+      "wall_seconds": 0.012588909001351567,
+      "solve_seconds": 0.00509532799878798,
+      "variables": 782,
+      "matrix_bytes": 30572
+    },
+    {
+      "wall_seconds": 0.011540057999809505,
+      "solve_seconds": 0.005378084000767558,
+      "variables": 680,
+      "matrix_bytes": 26712
+    },
+    {
+      "wall_seconds": 0.011006425000232412,
+      "solve_seconds": 0.004427219999342924,
+      "variables": 546,
+      "matrix_bytes": 21440
+    },
+    {
+      "wall_seconds": 0.010070112999528646,
+      "solve_seconds": 0.005118712999319541,
+      "variables": 432,
+      "matrix_bytes": 17012
+    },
+    {
+      "wall_seconds": 0.005656672999975854,
+      "solve_seconds": 0.0028792379998776596,
+      "variables": 346,
+      "matrix_bytes": 13692
+    },
+    {
+      "wall_seconds": 0.004192177000732045,
+      "solve_seconds": 0.0023494399993069237,
+      "variables": 216,
+      "matrix_bytes": 8660
+    },
+    {
+      "wall_seconds": 0.0026389969989395468,
+      "solve_seconds": 0.001808895000067423,
+      "variables": 86,
+      "matrix_bytes": 3448
+    },
+    {
+      "wall_seconds": 0.0019962179994763574,
+      "solve_seconds": 0.0014608910005335929,
+      "variables": 40,
+      "matrix_bytes": 1680
+    },
+    {
+      "wall_seconds": 0.001757497999278712,
+      "solve_seconds": 0.001355152000542148,
+      "variables": 14,
+      "matrix_bytes": 628
+    },
+    {
+      "wall_seconds": 0.0016888039990590187,
+      "solve_seconds": 0.0013930389995948644,
+      "variables": 10,
+      "matrix_bytes": 460
+    },
+    {
+      "wall_seconds": 0.0015991500004020054,
+      "solve_seconds": 0.0013795189988741186,
+      "variables": 6,
+      "matrix_bytes": 292
+    },
+    {
+      "wall_seconds": 1.5383000572910532e-05,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 7.460999768227339e-06,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 4.287001502234489e-06,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 0.02821164899978612,
+      "solve_seconds": 0.00852028799999971,
+      "variables": 1656,
+      "matrix_bytes": 64156
+    },
+    {
+      "wall_seconds": 0.02805922999868926,
+      "solve_seconds": 0.009767888001078973,
+      "variables": 1584,
+      "matrix_bytes": 61392
+    },
+    {
+      "wall_seconds": 0.026418336999995518,
+      "solve_seconds": 0.008703703999344725,
+      "variables": 1518,
+      "matrix_bytes": 58888
+    },
+    {
+      "wall_seconds": 0.027842662999319145,
+      "solve_seconds": 0.008221808000598685,
+      "variables": 1410,
+      "matrix_bytes": 54824
+    },
+    {
+      "wall_seconds": 0.020652679000704666,
+      "solve_seconds": 0.006668078000075184,
+      "variables": 1244,
+      "matrix_bytes": 48300
+    },
+    {
+      "wall_seconds": 0.018063106999761658,
+      "solve_seconds": 0.006036225000570994,
+      "variables": 1154,
+      "matrix_bytes": 44868
+    },
+    {
+      "wall_seconds": 0.01770028000100865,
+      "solve_seconds": 0.006516508999993675,
+      "variables": 1116,
+      "matrix_bytes": 43416
+    },
+    {
+      "wall_seconds": 0.01645077800094441,
+      "solve_seconds": 0.005981882999549271,
+      "variables": 1026,
+      "matrix_bytes": 40096
+    },
+    {
+      "wall_seconds": 0.015630210999006522,
+      "solve_seconds": 0.005560397999943234,
+      "variables": 912,
+      "matrix_bytes": 35592
+    },
+    {
+      "wall_seconds": 0.012960459000169067,
+      "solve_seconds": 0.004872801999226795,
+      "variables": 766,
+      "matrix_bytes": 29840
+    },
+    {
+      "wall_seconds": 0.01070031200106314,
+      "solve_seconds": 0.004218316000333289,
+      "variables": 678,
+      "matrix_bytes": 26432
+    },
+    {
+      "wall_seconds": 0.009372702999826288,
+      "solve_seconds": 0.004052616000990383,
+      "variables": 562,
+      "matrix_bytes": 21960
+    },
+    {
+      "wall_seconds": 0.008516431998941698,
+      "solve_seconds": 0.0037900709994573845,
+      "variables": 446,
+      "matrix_bytes": 17384
+    },
+    {
+      "wall_seconds": 0.006837472999905003,
+      "solve_seconds": 0.00335375299982843,
+      "variables": 388,
+      "matrix_bytes": 15184
+    },
+    {
+      "wall_seconds": 0.005696935000742087,
+      "solve_seconds": 0.0028389880008035107,
+      "variables": 322,
+      "matrix_bytes": 12680
+    },
+    {
+      "wall_seconds": 0.004092687000593287,
+      "solve_seconds": 0.0023415880004904466,
+      "variables": 216,
+      "matrix_bytes": 8660
+    },
+    {
+      "wall_seconds": 0.003344759001265629,
+      "solve_seconds": 0.0020986130002711434,
+      "variables": 86,
+      "matrix_bytes": 3448
+    },
+    {
+      "wall_seconds": 0.002815722999002901,
+      "solve_seconds": 0.002041616000497015,
+      "variables": 40,
+      "matrix_bytes": 1680
+    },
+    {
+      "wall_seconds": 0.001991591001569759,
+      "solve_seconds": 0.001629214999411488,
+      "variables": 14,
+      "matrix_bytes": 628
+    },
+    {
+      "wall_seconds": 0.0016430360010417644,
+      "solve_seconds": 0.0013418920007097768,
+      "variables": 10,
+      "matrix_bytes": 460
+    },
+    {
+      "wall_seconds": 0.0015075009996508015,
+      "solve_seconds": 0.0012924370003020158,
+      "variables": 6,
+      "matrix_bytes": 292
+    },
+    {
+      "wall_seconds": 1.5452998923137784e-05,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 7.672000720049255e-06,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 4.416000592755154e-06,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 0.028516569000203162,
+      "solve_seconds": 0.008282700000563636,
+      "variables": 1656,
+      "matrix_bytes": 64156
+    },
+    {
+      "wall_seconds": 0.026651909000065643,
+      "solve_seconds": 0.009115524999288027,
+      "variables": 1632,
+      "matrix_bytes": 63240
+    },
+    {
+      "wall_seconds": 0.030086103000940057,
+      "solve_seconds": 0.010250796000036644,
+      "variables": 1608,
+      "matrix_bytes": 62428
+    },
+    {
+      "wall_seconds": 0.02752768900063529,
+      "solve_seconds": 0.008948442999098916,
+      "variables": 1558,
+      "matrix_bytes": 60700
+    },
+    {
+      "wall_seconds": 0.022540022999237408,
+      "solve_seconds": 0.007614772999659181,
+      "variables": 1434,
+      "matrix_bytes": 56008
+    },
+    {
+      "wall_seconds": 0.025713080000059563,
+      "solve_seconds": 0.011430738000854035,
+      "variables": 1290,
+      "matrix_bytes": 50484
+    },
+    {
+      "wall_seconds": 0.018674167000426678,
+      "solve_seconds": 0.00699824499861279,
+      "variables": 1178,
+      "matrix_bytes": 45976
+    },
+    {
+      "wall_seconds": 0.026830958000573446,
+      "solve_seconds": 0.009800055999221513,
+      "variables": 1106,
+      "matrix_bytes": 43296
+    },
+    {
+      "wall_seconds": 0.0163076530006947,
+      "solve_seconds": 0.005919899998843903,
+      "variables": 1000,
+      "matrix_bytes": 39032
+    },
+    {
+      "wall_seconds": 0.01447869599905971,
+      "solve_seconds": 0.006058159000531305,
+      "variables": 934,
+      "matrix_bytes": 36548
+    },
+    {
+      "wall_seconds": 0.013714293998418725,
+      "solve_seconds": 0.0056745399997453205,
+      "variables": 860,
+      "matrix_bytes": 33768
+    },
+    {
+      "wall_seconds": 0.01179959899855021,
+      "solve_seconds": 0.004963838999174186,
+      "variables": 774,
+      "matrix_bytes": 30476
+    },
+    {
+      "wall_seconds": 0.012707326999588986,
+      "solve_seconds": 0.0053155289988353616,
+      "variables": 686,
+      "matrix_bytes": 27028
+    },
+    {
+      "wall_seconds": 0.00885069600008137,
+      "solve_seconds": 0.0041478799994365545,
+      "variables": 600,
+      "matrix_bytes": 23756
+    },
+    {
+      "wall_seconds": 0.007167319998188759,
+      "solve_seconds": 0.0035678560016094707,
+      "variables": 510,
+      "matrix_bytes": 20256
+    },
+    {
+      "wall_seconds": 0.006911813999977312,
+      "solve_seconds": 0.0032421849991806084,
+      "variables": 402,
+      "matrix_bytes": 16128
+    },
+    {
+      "wall_seconds": 0.0043165240003872896,
+      "solve_seconds": 0.002699818000110099,
+      "variables": 248,
+      "matrix_bytes": 10036
+    },
+    {
+      "wall_seconds": 0.003460585001448635,
+      "solve_seconds": 0.002534909999667434,
+      "variables": 140,
+      "matrix_bytes": 5800
+    },
+    {
+      "wall_seconds": 0.002162267999665346,
+      "solve_seconds": 0.001677598000242142,
+      "variables": 46,
+      "matrix_bytes": 1924
+    },
+    {
+      "wall_seconds": 0.0022220380014914554,
+      "solve_seconds": 0.0014567449998139637,
+      "variables": 34,
+      "matrix_bytes": 1452
+    },
+    {
+      "wall_seconds": 0.0020708209995063953,
+      "solve_seconds": 0.0016404520010837587,
+      "variables": 22,
+      "matrix_bytes": 980
+    },
+    {
+      "wall_seconds": 0.0016044770000007702,
+      "solve_seconds": 0.0013829729996359674,
+      "variables": 6,
+      "matrix_bytes": 292
+    },
+    {
+      "wall_seconds": 1.2639000487979501e-05,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 5.537998731597327e-06,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 0.028493173000242678,
+      "solve_seconds": 0.008899079000912025,
+      "variables": 1656,
+      "matrix_bytes": 64156
+    },
+    {
+      "wall_seconds": 0.028459782999561867,
+      "solve_seconds": 0.008460007000394398,
+      "variables": 1632,
+      "matrix_bytes": 63240
+    },
+    {
+      "wall_seconds": 0.025639774001319893,
+      "solve_seconds": 0.008744976999878418,
+      "variables": 1608,
+      "matrix_bytes": 62428
+    },
+    {
+      "wall_seconds": 0.025335815000289585,
+      "solve_seconds": 0.008452736999970512,
+      "variables": 1558,
+      "matrix_bytes": 60700
+    },
+    {
+      "wall_seconds": 0.02287510799942538,
+      "solve_seconds": 0.008342860999619006,
+      "variables": 1482,
+      "matrix_bytes": 57856
+    },
+    {
+      "wall_seconds": 0.02073189899965655,
+      "solve_seconds": 0.00787848199979635,
+      "variables": 1338,
+      "matrix_bytes": 52416
+    },
+    {
+      "wall_seconds": 0.01806471999952919,
+      "solve_seconds": 0.006812425001044176,
+      "variables": 1156,
+      "matrix_bytes": 45220
+    },
+    {
+      "wall_seconds": 0.015544743000646122,
+      "solve_seconds": 0.005616493001070921,
+      "variables": 954,
+      "matrix_bytes": 37176
+    },
+    {
+      "wall_seconds": 0.014927452999472735,
+      "solve_seconds": 0.005322029001035844,
+      "variables": 870,
+      "matrix_bytes": 33900
+    },
+    {
+      "wall_seconds": 0.014064192000660114,
+      "solve_seconds": 0.0062541339993913425,
+      "variables": 766,
+      "matrix_bytes": 29840
+    },
+    {
+      "wall_seconds": 0.013054720999207348,
+      "solve_seconds": 0.006029273999956786,
+      "variables": 678,
+      "matrix_bytes": 26432
+    },
+    {
+      "wall_seconds": 0.00962961000004725,
+      "solve_seconds": 0.0037540059984166874,
+      "variables": 562,
+      "matrix_bytes": 21960
+    },
+    {
+      "wall_seconds": 0.008140976999129634,
+      "solve_seconds": 0.0037343269996199524,
+      "variables": 446,
+      "matrix_bytes": 17384
+    },
+    {
+      "wall_seconds": 0.006975902000704082,
+      "solve_seconds": 0.0033328419995086733,
+      "variables": 388,
+      "matrix_bytes": 15184
+    },
+    {
+      "wall_seconds": 0.005588541000179248,
+      "solve_seconds": 0.0027895830007764744,
+      "variables": 322,
+      "matrix_bytes": 12680
+    },
+    {
+      "wall_seconds": 0.005097952000141959,
+      "solve_seconds": 0.0033525010003359057,
+      "variables": 216,
+      "matrix_bytes": 8660
+    },
+    {
+      "wall_seconds": 0.002878818000681349,
+      "solve_seconds": 0.0019130620003124932,
+      "variables": 86,
+      "matrix_bytes": 3448
+    },
+    {
+      "wall_seconds": 0.0023238009998749476,
+      "solve_seconds": 0.001695384000413469,
+      "variables": 40,
+      "matrix_bytes": 1680
+    },
+    {
+      "wall_seconds": 0.001796126000044751,
+      "solve_seconds": 0.0014411920001293765,
+      "variables": 14,
+      "matrix_bytes": 628
+    },
+    {
+      "wall_seconds": 0.0017911690010805614,
+      "solve_seconds": 0.0013895730007789098,
+      "variables": 10,
+      "matrix_bytes": 460
+    },
+    {
+      "wall_seconds": 0.0016709379997337237,
+      "solve_seconds": 0.001444337000066298,
+      "variables": 6,
+      "matrix_bytes": 292
+    },
+    {
+      "wall_seconds": 1.5993999113561586e-05,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 7.3310002335347235e-06,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 4.29600004281383e-06,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 0.029366738999669906,
+      "solve_seconds": 0.009760606999407173,
+      "variables": 1656,
+      "matrix_bytes": 64156
+    },
+    {
+      "wall_seconds": 0.02719358400099736,
+      "solve_seconds": 0.00917683800071245,
+      "variables": 1584,
+      "matrix_bytes": 61392
+    },
+    {
+      "wall_seconds": 0.024972737999632955,
+      "solve_seconds": 0.008309150000059162,
+      "variables": 1518,
+      "matrix_bytes": 58888
+    },
+    {
+      "wall_seconds": 0.023262771999725373,
+      "solve_seconds": 0.007997451000846922,
+      "variables": 1410,
+      "matrix_bytes": 54824
+    },
+    {
+      "wall_seconds": 0.029194108999945456,
+      "solve_seconds": 0.01276187000075879,
+      "variables": 1244,
+      "matrix_bytes": 48300
+    },
+    {
+      "wall_seconds": 0.02151466800023627,
+      "solve_seconds": 0.0067659450014616596,
+      "variables": 1154,
+      "matrix_bytes": 44868
+    },
+    {
+      "wall_seconds": 0.017303863000051933,
+      "solve_seconds": 0.006069885999750113,
+      "variables": 1068,
+      "matrix_bytes": 41568
+    },
+    {
+      "wall_seconds": 0.015943544000037946,
+      "solve_seconds": 0.005798296999273589,
+      "variables": 984,
+      "matrix_bytes": 38404
+    },
+    {
+      "wall_seconds": 0.01423325600080716,
+      "solve_seconds": 0.005594250000285683,
+      "variables": 892,
+      "matrix_bytes": 34804
+    },
+    {
+      "wall_seconds": 0.012119371000153478,
+      "solve_seconds": 0.004736586999570136,
+      "variables": 766,
+      "matrix_bytes": 29840
+    },
+    {
+      "wall_seconds": 0.011019924999345676,
+      "solve_seconds": 0.004143873999055359,
+      "variables": 678,
+      "matrix_bytes": 26432
+    },
+    {
+      "wall_seconds": 0.009091178999369731,
+      "solve_seconds": 0.003587995999623672,
+      "variables": 562,
+      "matrix_bytes": 21960
+    },
+    {
+      "wall_seconds": 0.00720515700049873,
+      "solve_seconds": 0.0031174069990811404,
+      "variables": 446,
+      "matrix_bytes": 17384
+    },
+    {
+      "wall_seconds": 0.0061750149998260895,
+      "solve_seconds": 0.0027834039992740145,
+      "variables": 388,
+      "matrix_bytes": 15184
+    },
+    {
+      "wall_seconds": 0.005233675999988918,
+      "solve_seconds": 0.002578485000412911,
+      "variables": 322,
+      "matrix_bytes": 12680
+    },
+    {
+      "wall_seconds": 0.003929530999812414,
+      "solve_seconds": 0.002204992999395472,
+      "variables": 216,
+      "matrix_bytes": 8660
+    },
+    {
+      "wall_seconds": 0.0025571229998604394,
+      "solve_seconds": 0.001695294999080943,
+      "variables": 86,
+      "matrix_bytes": 3448
+    },
+    {
+      "wall_seconds": 0.002042496998910792,
+      "solve_seconds": 0.0015349830009654397,
+      "variables": 40,
+      "matrix_bytes": 1680
+    },
+    {
+      "wall_seconds": 0.001785929998732172,
+      "solve_seconds": 0.0014501650002785027,
+      "variables": 14,
+      "matrix_bytes": 628
+    },
+    {
+      "wall_seconds": 0.0016044580006564502,
+      "solve_seconds": 0.0013045250016148202,
+      "variables": 10,
+      "matrix_bytes": 460
+    },
+    {
+      "wall_seconds": 0.0015370460005215136,
+      "solve_seconds": 0.0012768840006174287,
+      "variables": 6,
+      "matrix_bytes": 292
+    },
+    {
+      "wall_seconds": 1.5333000192185864e-05,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 7.310998626053333e-06,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 4.305999027565122e-06,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 0.02815207899948291,
+      "solve_seconds": 0.008465756000077818,
+      "variables": 1656,
+      "matrix_bytes": 64156
+    },
+    {
+      "wall_seconds": 0.028683669999736594,
+      "solve_seconds": 0.009871344000202953,
+      "variables": 1584,
+      "matrix_bytes": 61392
+    },
+    {
+      "wall_seconds": 0.025971242999730748,
+      "solve_seconds": 0.008794992998446105,
+      "variables": 1518,
+      "matrix_bytes": 58888
+    },
+    {
+      "wall_seconds": 0.02437306499996339,
+      "solve_seconds": 0.007863658000133,
+      "variables": 1410,
+      "matrix_bytes": 54824
+    },
+    {
+      "wall_seconds": 0.021824455001478782,
+      "solve_seconds": 0.007137123999200412,
+      "variables": 1244,
+      "matrix_bytes": 48300
+    },
+    {
+      "wall_seconds": 0.019751761999941664,
+      "solve_seconds": 0.007044133999443147,
+      "variables": 1154,
+      "matrix_bytes": 44868
+    },
+    {
+      "wall_seconds": 0.019425139000304625,
+      "solve_seconds": 0.005965518001175951,
+      "variables": 1068,
+      "matrix_bytes": 41568
+    },
+    {
+      "wall_seconds": 0.015938414999254746,
+      "solve_seconds": 0.005495220000739209,
+      "variables": 984,
+      "matrix_bytes": 38404
+    },
+    {
+      "wall_seconds": 0.015731684999991558,
+      "solve_seconds": 0.007005756000580732,
+      "variables": 892,
+      "matrix_bytes": 34804
+    },
+    {
+      "wall_seconds": 0.014208829999915906,
+      "solve_seconds": 0.004928116000883165,
+      "variables": 766,
+      "matrix_bytes": 29840
+    },
+    {
+      "wall_seconds": 0.011431504999563913,
+      "solve_seconds": 0.004492107998885331,
+      "variables": 726,
+      "matrix_bytes": 28280
+    },
+    {
+      "wall_seconds": 0.010709457001212286,
+      "solve_seconds": 0.004672951001339243,
+      "variables": 694,
+      "matrix_bytes": 27192
+    },
+    {
+      "wall_seconds": 0.009919185999024194,
+      "solve_seconds": 0.004590866999933496,
+      "variables": 644,
+      "matrix_bytes": 25292
+    },
+    {
+      "wall_seconds": 0.008525905999704264,
+      "solve_seconds": 0.0037791550003021257,
+      "variables": 580,
+      "matrix_bytes": 22924
+    },
+    {
+      "wall_seconds": 0.007040348000373342,
+      "solve_seconds": 0.0035045699987676926,
+      "variables": 454,
+      "matrix_bytes": 18068
+    },
+    {
+      "wall_seconds": 0.004685118999987026,
+      "solve_seconds": 0.0026877199998125434,
+      "variables": 246,
+      "matrix_bytes": 9876
+    },
+    {
+      "wall_seconds": 0.003417460000491701,
+      "solve_seconds": 0.001817398000639514,
+      "variables": 86,
+      "matrix_bytes": 3448
+    },
+    {
+      "wall_seconds": 0.0021930240000074264,
+      "solve_seconds": 0.0016425949997938005,
+      "variables": 40,
+      "matrix_bytes": 1680
+    },
+    {
+      "wall_seconds": 0.001682133999565849,
+      "solve_seconds": 0.001313459000812145,
+      "variables": 14,
+      "matrix_bytes": 628
+    },
+    {
+      "wall_seconds": 0.0019513099996402161,
+      "solve_seconds": 0.0016220850011450239,
+      "variables": 10,
+      "matrix_bytes": 460
+    },
+    {
+      "wall_seconds": 0.002976836000016192,
+      "solve_seconds": 0.0027525179993972415,
+      "variables": 6,
+      "matrix_bytes": 292
+    },
+    {
+      "wall_seconds": 1.7405998733011074e-05,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 8.181999874068424e-06,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 4.547000571619719e-06,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 0.030514288000631495,
+      "solve_seconds": 0.008959599999798229,
+      "variables": 1656,
+      "matrix_bytes": 64156
+    },
+    {
+      "wall_seconds": 0.029745750000074622,
+      "solve_seconds": 0.008601641000495874,
+      "variables": 1584,
+      "matrix_bytes": 61392
+    },
+    {
+      "wall_seconds": 0.024271672000395483,
+      "solve_seconds": 0.0078041289998509455,
+      "variables": 1518,
+      "matrix_bytes": 58888
+    },
+    {
+      "wall_seconds": 0.02198038000096858,
+      "solve_seconds": 0.007049702000585967,
+      "variables": 1410,
+      "matrix_bytes": 54824
+    },
+    {
+      "wall_seconds": 0.019588314999055,
+      "solve_seconds": 0.006206311998539604,
+      "variables": 1244,
+      "matrix_bytes": 48300
+    },
+    {
+      "wall_seconds": 0.017648962999373907,
+      "solve_seconds": 0.005813629999465775,
+      "variables": 1154,
+      "matrix_bytes": 44868
+    },
+    {
+      "wall_seconds": 0.016682527000739356,
+      "solve_seconds": 0.005576632000156678,
+      "variables": 1068,
+      "matrix_bytes": 41568
+    },
+    {
+      "wall_seconds": 0.01607022400094138,
+      "solve_seconds": 0.005589341999439057,
+      "variables": 984,
+      "matrix_bytes": 38404
+    },
+    {
+      "wall_seconds": 0.014081197001360124,
+      "solve_seconds": 0.0050894390005851164,
+      "variables": 892,
+      "matrix_bytes": 34804
+    },
+    {
+      "wall_seconds": 0.01261209399854124,
+      "solve_seconds": 0.004966934000549372,
+      "variables": 766,
+      "matrix_bytes": 29840
+    },
+    {
+      "wall_seconds": 0.01158136100093543,
+      "solve_seconds": 0.0045046579998597736,
+      "variables": 726,
+      "matrix_bytes": 28280
+    },
+    {
+      "wall_seconds": 0.010634633999870857,
+      "solve_seconds": 0.004332968999733566,
+      "variables": 694,
+      "matrix_bytes": 27192
+    },
+    {
+      "wall_seconds": 0.009645072999774129,
+      "solve_seconds": 0.003906366000592243,
+      "variables": 644,
+      "matrix_bytes": 25292
+    },
+    {
+      "wall_seconds": 0.008089128001302015,
+      "solve_seconds": 0.0036759190006705467,
+      "variables": 580,
+      "matrix_bytes": 22924
+    },
+    {
+      "wall_seconds": 0.007011063999016187,
+      "solve_seconds": 0.0034092570003849687,
+      "variables": 502,
+      "matrix_bytes": 19916
+    },
+    {
+      "wall_seconds": 0.006017898000209243,
+      "solve_seconds": 0.0032921199999691453,
+      "variables": 362,
+      "matrix_bytes": 14612
+    },
+    {
+      "wall_seconds": 0.0034309189995838096,
+      "solve_seconds": 0.0020834900005866075,
+      "variables": 182,
+      "matrix_bytes": 7352
+    },
+    {
+      "wall_seconds": 0.0019695680002769222,
+      "solve_seconds": 0.0014601399998355191,
+      "variables": 40,
+      "matrix_bytes": 1680
+    },
+    {
+      "wall_seconds": 0.0016861510011949576,
+      "solve_seconds": 0.0013487819996953476,
+      "variables": 14,
+      "matrix_bytes": 628
+    },
+    {
+      "wall_seconds": 0.0023413380004058126,
+      "solve_seconds": 0.001796947999537224,
+      "variables": 10,
+      "matrix_bytes": 460
+    },
+    {
+      "wall_seconds": 0.0019537839998520212,
+      "solve_seconds": 0.0014770460002182517,
+      "variables": 6,
+      "matrix_bytes": 292
+    },
+    {
+      "wall_seconds": 1.5383000572910532e-05,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 7.521999577875249e-06,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 4.507000994635746e-06,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 0.030169769999702112,
+      "solve_seconds": 0.008532927000487689,
+      "variables": 1656,
+      "matrix_bytes": 64156
+    },
+    {
+      "wall_seconds": 0.03403568399880896,
+      "solve_seconds": 0.008572376000302029,
+      "variables": 1584,
+      "matrix_bytes": 61392
+    },
+    {
+      "wall_seconds": 0.023820511998565053,
+      "solve_seconds": 0.007577427000796888,
+      "variables": 1518,
+      "matrix_bytes": 58888
+    },
+    {
+      "wall_seconds": 0.023906402000648086,
+      "solve_seconds": 0.007437195999955293,
+      "variables": 1410,
+      "matrix_bytes": 54824
+    },
+    {
+      "wall_seconds": 0.020906691999698523,
+      "solve_seconds": 0.006658402000539354,
+      "variables": 1244,
+      "matrix_bytes": 48300
+    },
+    {
+      "wall_seconds": 0.018832827001460828,
+      "solve_seconds": 0.006447214000218082,
+      "variables": 1154,
+      "matrix_bytes": 44868
+    },
+    {
+      "wall_seconds": 0.016350997000699863,
+      "solve_seconds": 0.0055730980002408614,
+      "variables": 1068,
+      "matrix_bytes": 41568
+    },
+    {
+      "wall_seconds": 0.01657565599998634,
+      "solve_seconds": 0.005578234999120468,
+      "variables": 984,
+      "matrix_bytes": 38404
+    },
+    {
+      "wall_seconds": 0.01371018799909507,
+      "solve_seconds": 0.005288017999191652,
+      "variables": 892,
+      "matrix_bytes": 34804
+    },
+    {
+      "wall_seconds": 0.011903915999937453,
+      "solve_seconds": 0.004499138998653507,
+      "variables": 766,
+      "matrix_bytes": 29840
+    },
+    {
+      "wall_seconds": 0.009884693999993033,
+      "solve_seconds": 0.0037309420004021376,
+      "variables": 678,
+      "matrix_bytes": 26432
+    },
+    {
+      "wall_seconds": 0.008388699001443456,
+      "solve_seconds": 0.0032869129991013324,
+      "variables": 562,
+      "matrix_bytes": 21960
+    },
+    {
+      "wall_seconds": 0.007794515000568936,
+      "solve_seconds": 0.003004045998750371,
+      "variables": 446,
+      "matrix_bytes": 17384
+    },
+    {
+      "wall_seconds": 0.00718988399967202,
+      "solve_seconds": 0.0028742310005327454,
+      "variables": 388,
+      "matrix_bytes": 15184
+    },
+    {
+      "wall_seconds": 0.00522400100089726,
+      "solve_seconds": 0.0024664760003361152,
+      "variables": 322,
+      "matrix_bytes": 12680
+    },
+    {
+      "wall_seconds": 0.003873927000313415,
+      "solve_seconds": 0.0021220670005277498,
+      "variables": 216,
+      "matrix_bytes": 8660
+    },
+    {
+      "wall_seconds": 0.0024850350000633625,
+      "solve_seconds": 0.001608663998922566,
+      "variables": 86,
+      "matrix_bytes": 3448
+    },
+    {
+      "wall_seconds": 0.002210710999861476,
+      "solve_seconds": 0.0016035659991757711,
+      "variables": 40,
+      "matrix_bytes": 1680
+    },
+    {
+      "wall_seconds": 0.0016959349995886441,
+      "solve_seconds": 0.0013072800011286745,
+      "variables": 14,
+      "matrix_bytes": 628
+    },
+    {
+      "wall_seconds": 0.0016209429995797109,
+      "solve_seconds": 0.0013241050000942778,
+      "variables": 10,
+      "matrix_bytes": 460
+    },
+    {
+      "wall_seconds": 0.0015615930005878909,
+      "solve_seconds": 0.0012976349989912705,
+      "variables": 6,
+      "matrix_bytes": 292
+    },
+    {
+      "wall_seconds": 1.5021998478914611e-05,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 7.761998858768493e-06,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    },
+    {
+      "wall_seconds": 4.337000063969754e-06,
+      "solve_seconds": 0.0,
+      "variables": 0,
+      "matrix_bytes": 0
+    }
+  ],
+  "U": 25.081681217954692,
+  "deterministic_width": 16.973690018806764,
+  "sample_mean": 8.779497494596782,
+  "sample_SE": 0.7501540185870206,
+  "statistical_upper": 21.700291878093125,
+  "upper_95_simultaneous": 21.700291878093125,
+  "high_confidence_width": 13.592300678945199,
+  "deadline_failures": 0
+}

@@ -1,0 +1,1154 @@
+[
+  {
+    "urgent_deadline": 2,
+    "B_rate": 0.35,
+    "root_extra": 0.0,
+    "normal_tail_extra": 0.0,
+    "reserve": 0.0625,
+    "leaf_max": 0.050000000000000065,
+    "feasible": false,
+    "leaf_feasible": [
+      true,
+      false
+    ],
+    "lower": [
+      0.8,
+      0.45000000000000007,
+      0.9000000000000001
+    ],
+    "branch_lower": [
+      [
+        0.8,
+        0.10000000000000009,
+        0.9000000000000001
+      ],
+      [
+        0.0,
+        0.45000000000000007,
+        0.25
+      ]
+    ],
+    "root_capacity": 1.0,
+    "shared_conflict": false
+  },
+  {
+    "urgent_deadline": 2,
+    "B_rate": 0.35,
+    "root_extra": 0.0,
+    "normal_tail_extra": 2.0,
+    "reserve": 0.0625,
+    "leaf_max": 0.050000000000000065,
+    "feasible": false,
+    "leaf_feasible": [
+      true,
+      false
+    ],
+    "lower": [
+      0.8,
+      0.45000000000000007,
+      0.9000000000000001
+    ],
+    "branch_lower": [
+      [
+        0.8,
+        0.10000000000000009,
+        0.9000000000000001
+      ],
+      [
+        0.0,
+        0.45000000000000007,
+        0.25
+      ]
+    ],
+    "root_capacity": 1.0,
+    "shared_conflict": false
+  },
+  {
+    "urgent_deadline": 2,
+    "B_rate": 0.35,
+    "root_extra": 0.1,
+    "normal_tail_extra": 0.0,
+    "reserve": 0.050000000000000065,
+    "leaf_max": 0.050000000000000065,
+    "feasible": false,
+    "leaf_feasible": [
+      true,
+      false
+    ],
+    "lower": [
+      0.8,
+      0.45000000000000007,
+      0.9000000000000001
+    ],
+    "branch_lower": [
+      [
+        0.8,
+        0.10000000000000009,
+        0.9000000000000001
+      ],
+      [
+        0.0,
+        0.45000000000000007,
+        0.25
+      ]
+    ],
+    "root_capacity": 1.1,
+    "shared_conflict": false
+  },
+  {
+    "urgent_deadline": 2,
+    "B_rate": 0.35,
+    "root_extra": 0.1,
+    "normal_tail_extra": 2.0,
+    "reserve": 0.050000000000000065,
+    "leaf_max": 0.050000000000000065,
+    "feasible": false,
+    "leaf_feasible": [
+      true,
+      false
+    ],
+    "lower": [
+      0.8,
+      0.45000000000000007,
+      0.9000000000000001
+    ],
+    "branch_lower": [
+      [
+        0.8,
+        0.10000000000000009,
+        0.9000000000000001
+      ],
+      [
+        0.0,
+        0.45000000000000007,
+        0.25
+      ]
+    ],
+    "root_capacity": 1.1,
+    "shared_conflict": false
+  },
+  {
+    "urgent_deadline": 2,
+    "B_rate": 0.5,
+    "root_extra": 0.0,
+    "normal_tail_extra": 0.0,
+    "reserve": 0.02499999999999991,
+    "leaf_max": 0.0,
+    "feasible": false,
+    "leaf_feasible": [
+      true,
+      true
+    ],
+    "lower": [
+      0.8,
+      0.30000000000000004,
+      0.6000000000000001
+    ],
+    "branch_lower": [
+      [
+        0.8,
+        0.0,
+        0.6000000000000001
+      ],
+      [
+        0.0,
+        0.30000000000000004,
+        0.10000000000000009
+      ]
+    ],
+    "root_capacity": 1.0,
+    "shared_conflict": true
+  },
+  {
+    "urgent_deadline": 2,
+    "B_rate": 0.5,
+    "root_extra": 0.0,
+    "normal_tail_extra": 2.0,
+    "reserve": 0.02499999999999991,
+    "leaf_max": 0.0,
+    "feasible": false,
+    "leaf_feasible": [
+      true,
+      true
+    ],
+    "lower": [
+      0.8,
+      0.30000000000000004,
+      0.6000000000000001
+    ],
+    "branch_lower": [
+      [
+        0.8,
+        0.0,
+        0.6000000000000001
+      ],
+      [
+        0.0,
+        0.30000000000000004,
+        0.10000000000000009
+      ]
+    ],
+    "root_capacity": 1.0,
+    "shared_conflict": true
+  },
+  {
+    "urgent_deadline": 2,
+    "B_rate": 0.5,
+    "root_extra": 0.1,
+    "normal_tail_extra": 0.0,
+    "reserve": 0.0,
+    "leaf_max": 0.0,
+    "feasible": true,
+    "leaf_feasible": [
+      true,
+      true
+    ],
+    "lower": [
+      0.8,
+      0.30000000000000004,
+      0.6000000000000001
+    ],
+    "branch_lower": [
+      [
+        0.8,
+        0.0,
+        0.6000000000000001
+      ],
+      [
+        0.0,
+        0.30000000000000004,
+        0.10000000000000009
+      ]
+    ],
+    "root_capacity": 1.1,
+    "shared_conflict": false
+  },
+  {
+    "urgent_deadline": 2,
+    "B_rate": 0.5,
+    "root_extra": 0.1,
+    "normal_tail_extra": 2.0,
+    "reserve": 0.0,
+    "leaf_max": 0.0,
+    "feasible": true,
+    "leaf_feasible": [
+      true,
+      true
+    ],
+    "lower": [
+      0.8,
+      0.30000000000000004,
+      0.6000000000000001
+    ],
+    "branch_lower": [
+      [
+        0.8,
+        0.0,
+        0.6000000000000001
+      ],
+      [
+        0.0,
+        0.30000000000000004,
+        0.10000000000000009
+      ]
+    ],
+    "root_capacity": 1.1,
+    "shared_conflict": false
+  },
+  {
+    "urgent_deadline": 2,
+    "B_rate": 0.75,
+    "root_extra": 0.0,
+    "normal_tail_extra": 0.0,
+    "reserve": 0.0,
+    "leaf_max": 0.0,
+    "feasible": true,
+    "leaf_feasible": [
+      true,
+      true
+    ],
+    "lower": [
+      0.8,
+      0.050000000000000044,
+      0.10000000000000009
+    ],
+    "branch_lower": [
+      [
+        0.8,
+        0.0,
+        0.10000000000000009
+      ],
+      [
+        0.0,
+        0.050000000000000044,
+        0.0
+      ]
+    ],
+    "root_capacity": 1.0,
+    "shared_conflict": false
+  },
+  {
+    "urgent_deadline": 2,
+    "B_rate": 0.75,
+    "root_extra": 0.0,
+    "normal_tail_extra": 2.0,
+    "reserve": 0.0,
+    "leaf_max": 0.0,
+    "feasible": true,
+    "leaf_feasible": [
+      true,
+      true
+    ],
+    "lower": [
+      0.8,
+      0.050000000000000044,
+      0.10000000000000009
+    ],
+    "branch_lower": [
+      [
+        0.8,
+        0.0,
+        0.10000000000000009
+      ],
+      [
+        0.0,
+        0.050000000000000044,
+        0.0
+      ]
+    ],
+    "root_capacity": 1.0,
+    "shared_conflict": false
+  },
+  {
+    "urgent_deadline": 2,
+    "B_rate": 0.75,
+    "root_extra": 0.1,
+    "normal_tail_extra": 0.0,
+    "reserve": 0.0,
+    "leaf_max": 0.0,
+    "feasible": true,
+    "leaf_feasible": [
+      true,
+      true
+    ],
+    "lower": [
+      0.8,
+      0.050000000000000044,
+      0.10000000000000009
+    ],
+    "branch_lower": [
+      [
+        0.8,
+        0.0,
+        0.10000000000000009
+      ],
+      [
+        0.0,
+        0.050000000000000044,
+        0.0
+      ]
+    ],
+    "root_capacity": 1.1,
+    "shared_conflict": false
+  },
+  {
+    "urgent_deadline": 2,
+    "B_rate": 0.75,
+    "root_extra": 0.1,
+    "normal_tail_extra": 2.0,
+    "reserve": 0.0,
+    "leaf_max": 0.0,
+    "feasible": true,
+    "leaf_feasible": [
+      true,
+      true
+    ],
+    "lower": [
+      0.8,
+      0.050000000000000044,
+      0.10000000000000009
+    ],
+    "branch_lower": [
+      [
+        0.8,
+        0.0,
+        0.10000000000000009
+      ],
+      [
+        0.0,
+        0.050000000000000044,
+        0.0
+      ]
+    ],
+    "root_capacity": 1.1,
+    "shared_conflict": false
+  },
+  {
+    "urgent_deadline": 3,
+    "B_rate": 0.35,
+    "root_extra": 0.0,
+    "normal_tail_extra": 0.0,
+    "reserve": 0.050000000000000065,
+    "leaf_max": 0.050000000000000065,
+    "feasible": false,
+    "leaf_feasible": [
+      true,
+      false
+    ],
+    "lower": [
+      0.0,
+      0.45000000000000007,
+      0.25
+    ],
+    "branch_lower": [
+      [
+        0.0,
+        0.10000000000000009,
+        0.0
+      ],
+      [
+        0.0,
+        0.45000000000000007,
+        0.25
+      ]
+    ],
+    "root_capacity": 1.0,
+    "shared_conflict": false
+  },
+  {
+    "urgent_deadline": 3,
+    "B_rate": 0.35,
+    "root_extra": 0.0,
+    "normal_tail_extra": 2.0,
+    "reserve": 0.050000000000000065,
+    "leaf_max": 0.050000000000000065,
+    "feasible": false,
+    "leaf_feasible": [
+      true,
+      false
+    ],
+    "lower": [
+      0.0,
+      0.45000000000000007,
+      0.25
+    ],
+    "branch_lower": [
+      [
+        0.0,
+        0.10000000000000009,
+        0.0
+      ],
+      [
+        0.0,
+        0.45000000000000007,
+        0.25
+      ]
+    ],
+    "root_capacity": 1.0,
+    "shared_conflict": false
+  },
+  {
+    "urgent_deadline": 3,
+    "B_rate": 0.35,
+    "root_extra": 0.1,
+    "normal_tail_extra": 0.0,
+    "reserve": 0.050000000000000044,
+    "leaf_max": 0.050000000000000065,
+    "feasible": false,
+    "leaf_feasible": [
+      true,
+      false
+    ],
+    "lower": [
+      0.0,
+      0.45000000000000007,
+      0.25
+    ],
+    "branch_lower": [
+      [
+        0.0,
+        0.10000000000000009,
+        0.0
+      ],
+      [
+        0.0,
+        0.45000000000000007,
+        0.25
+      ]
+    ],
+    "root_capacity": 1.1,
+    "shared_conflict": false
+  },
+  {
+    "urgent_deadline": 3,
+    "B_rate": 0.35,
+    "root_extra": 0.1,
+    "normal_tail_extra": 2.0,
+    "reserve": 0.050000000000000044,
+    "leaf_max": 0.050000000000000065,
+    "feasible": false,
+    "leaf_feasible": [
+      true,
+      false
+    ],
+    "lower": [
+      0.0,
+      0.45000000000000007,
+      0.25
+    ],
+    "branch_lower": [
+      [
+        0.0,
+        0.10000000000000009,
+        0.0
+      ],
+      [
+        0.0,
+        0.45000000000000007,
+        0.25
+      ]
+    ],
+    "root_capacity": 1.1,
+    "shared_conflict": false
+  },
+  {
+    "urgent_deadline": 3,
+    "B_rate": 0.5,
+    "root_extra": 0.0,
+    "normal_tail_extra": 0.0,
+    "reserve": 0.0,
+    "leaf_max": 0.0,
+    "feasible": true,
+    "leaf_feasible": [
+      true,
+      true
+    ],
+    "lower": [
+      0.0,
+      0.30000000000000004,
+      0.10000000000000009
+    ],
+    "branch_lower": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.30000000000000004,
+        0.10000000000000009
+      ]
+    ],
+    "root_capacity": 1.0,
+    "shared_conflict": false
+  },
+  {
+    "urgent_deadline": 3,
+    "B_rate": 0.5,
+    "root_extra": 0.0,
+    "normal_tail_extra": 2.0,
+    "reserve": 0.0,
+    "leaf_max": 0.0,
+    "feasible": true,
+    "leaf_feasible": [
+      true,
+      true
+    ],
+    "lower": [
+      0.0,
+      0.30000000000000004,
+      0.10000000000000009
+    ],
+    "branch_lower": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.30000000000000004,
+        0.10000000000000009
+      ]
+    ],
+    "root_capacity": 1.0,
+    "shared_conflict": false
+  },
+  {
+    "urgent_deadline": 3,
+    "B_rate": 0.5,
+    "root_extra": 0.1,
+    "normal_tail_extra": 0.0,
+    "reserve": 0.0,
+    "leaf_max": 0.0,
+    "feasible": true,
+    "leaf_feasible": [
+      true,
+      true
+    ],
+    "lower": [
+      0.0,
+      0.30000000000000004,
+      0.10000000000000009
+    ],
+    "branch_lower": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.30000000000000004,
+        0.10000000000000009
+      ]
+    ],
+    "root_capacity": 1.1,
+    "shared_conflict": false
+  },
+  {
+    "urgent_deadline": 3,
+    "B_rate": 0.5,
+    "root_extra": 0.1,
+    "normal_tail_extra": 2.0,
+    "reserve": 0.0,
+    "leaf_max": 0.0,
+    "feasible": true,
+    "leaf_feasible": [
+      true,
+      true
+    ],
+    "lower": [
+      0.0,
+      0.30000000000000004,
+      0.10000000000000009
+    ],
+    "branch_lower": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.30000000000000004,
+        0.10000000000000009
+      ]
+    ],
+    "root_capacity": 1.1,
+    "shared_conflict": false
+  },
+  {
+    "urgent_deadline": 3,
+    "B_rate": 0.75,
+    "root_extra": 0.0,
+    "normal_tail_extra": 0.0,
+    "reserve": 0.0,
+    "leaf_max": 0.0,
+    "feasible": true,
+    "leaf_feasible": [
+      true,
+      true
+    ],
+    "lower": [
+      0.0,
+      0.050000000000000044,
+      0.0
+    ],
+    "branch_lower": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.050000000000000044,
+        0.0
+      ]
+    ],
+    "root_capacity": 1.0,
+    "shared_conflict": false
+  },
+  {
+    "urgent_deadline": 3,
+    "B_rate": 0.75,
+    "root_extra": 0.0,
+    "normal_tail_extra": 2.0,
+    "reserve": 0.0,
+    "leaf_max": 0.0,
+    "feasible": true,
+    "leaf_feasible": [
+      true,
+      true
+    ],
+    "lower": [
+      0.0,
+      0.050000000000000044,
+      0.0
+    ],
+    "branch_lower": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.050000000000000044,
+        0.0
+      ]
+    ],
+    "root_capacity": 1.0,
+    "shared_conflict": false
+  },
+  {
+    "urgent_deadline": 3,
+    "B_rate": 0.75,
+    "root_extra": 0.1,
+    "normal_tail_extra": 0.0,
+    "reserve": 0.0,
+    "leaf_max": 0.0,
+    "feasible": true,
+    "leaf_feasible": [
+      true,
+      true
+    ],
+    "lower": [
+      0.0,
+      0.050000000000000044,
+      0.0
+    ],
+    "branch_lower": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.050000000000000044,
+        0.0
+      ]
+    ],
+    "root_capacity": 1.1,
+    "shared_conflict": false
+  },
+  {
+    "urgent_deadline": 3,
+    "B_rate": 0.75,
+    "root_extra": 0.1,
+    "normal_tail_extra": 2.0,
+    "reserve": 0.0,
+    "leaf_max": 0.0,
+    "feasible": true,
+    "leaf_feasible": [
+      true,
+      true
+    ],
+    "lower": [
+      0.0,
+      0.050000000000000044,
+      0.0
+    ],
+    "branch_lower": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.050000000000000044,
+        0.0
+      ]
+    ],
+    "root_capacity": 1.1,
+    "shared_conflict": false
+  },
+  {
+    "urgent_deadline": 4,
+    "B_rate": 0.35,
+    "root_extra": 0.0,
+    "normal_tail_extra": 0.0,
+    "reserve": 0.050000000000000044,
+    "leaf_max": 0.050000000000000065,
+    "feasible": false,
+    "leaf_feasible": [
+      true,
+      false
+    ],
+    "lower": [
+      0.0,
+      0.45000000000000007,
+      0.25
+    ],
+    "branch_lower": [
+      [
+        0.0,
+        0.10000000000000009,
+        0.0
+      ],
+      [
+        0.0,
+        0.45000000000000007,
+        0.25
+      ]
+    ],
+    "root_capacity": 1.0,
+    "shared_conflict": false
+  },
+  {
+    "urgent_deadline": 4,
+    "B_rate": 0.35,
+    "root_extra": 0.0,
+    "normal_tail_extra": 2.0,
+    "reserve": 0.050000000000000044,
+    "leaf_max": 0.050000000000000065,
+    "feasible": false,
+    "leaf_feasible": [
+      true,
+      false
+    ],
+    "lower": [
+      0.0,
+      0.45000000000000007,
+      0.25
+    ],
+    "branch_lower": [
+      [
+        0.0,
+        0.10000000000000009,
+        0.0
+      ],
+      [
+        0.0,
+        0.45000000000000007,
+        0.25
+      ]
+    ],
+    "root_capacity": 1.0,
+    "shared_conflict": false
+  },
+  {
+    "urgent_deadline": 4,
+    "B_rate": 0.35,
+    "root_extra": 0.1,
+    "normal_tail_extra": 0.0,
+    "reserve": 0.050000000000000044,
+    "leaf_max": 0.050000000000000065,
+    "feasible": false,
+    "leaf_feasible": [
+      true,
+      false
+    ],
+    "lower": [
+      0.0,
+      0.45000000000000007,
+      0.25
+    ],
+    "branch_lower": [
+      [
+        0.0,
+        0.10000000000000009,
+        0.0
+      ],
+      [
+        0.0,
+        0.45000000000000007,
+        0.25
+      ]
+    ],
+    "root_capacity": 1.1,
+    "shared_conflict": false
+  },
+  {
+    "urgent_deadline": 4,
+    "B_rate": 0.35,
+    "root_extra": 0.1,
+    "normal_tail_extra": 2.0,
+    "reserve": 0.050000000000000044,
+    "leaf_max": 0.050000000000000065,
+    "feasible": false,
+    "leaf_feasible": [
+      true,
+      false
+    ],
+    "lower": [
+      0.0,
+      0.45000000000000007,
+      0.25
+    ],
+    "branch_lower": [
+      [
+        0.0,
+        0.10000000000000009,
+        0.0
+      ],
+      [
+        0.0,
+        0.45000000000000007,
+        0.25
+      ]
+    ],
+    "root_capacity": 1.1,
+    "shared_conflict": false
+  },
+  {
+    "urgent_deadline": 4,
+    "B_rate": 0.5,
+    "root_extra": 0.0,
+    "normal_tail_extra": 0.0,
+    "reserve": 0.0,
+    "leaf_max": 0.0,
+    "feasible": true,
+    "leaf_feasible": [
+      true,
+      true
+    ],
+    "lower": [
+      0.0,
+      0.30000000000000004,
+      0.10000000000000009
+    ],
+    "branch_lower": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.30000000000000004,
+        0.10000000000000009
+      ]
+    ],
+    "root_capacity": 1.0,
+    "shared_conflict": false
+  },
+  {
+    "urgent_deadline": 4,
+    "B_rate": 0.5,
+    "root_extra": 0.0,
+    "normal_tail_extra": 2.0,
+    "reserve": 0.0,
+    "leaf_max": 0.0,
+    "feasible": true,
+    "leaf_feasible": [
+      true,
+      true
+    ],
+    "lower": [
+      0.0,
+      0.30000000000000004,
+      0.10000000000000009
+    ],
+    "branch_lower": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.30000000000000004,
+        0.10000000000000009
+      ]
+    ],
+    "root_capacity": 1.0,
+    "shared_conflict": false
+  },
+  {
+    "urgent_deadline": 4,
+    "B_rate": 0.5,
+    "root_extra": 0.1,
+    "normal_tail_extra": 0.0,
+    "reserve": 0.0,
+    "leaf_max": 0.0,
+    "feasible": true,
+    "leaf_feasible": [
+      true,
+      true
+    ],
+    "lower": [
+      0.0,
+      0.30000000000000004,
+      0.10000000000000009
+    ],
+    "branch_lower": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.30000000000000004,
+        0.10000000000000009
+      ]
+    ],
+    "root_capacity": 1.1,
+    "shared_conflict": false
+  },
+  {
+    "urgent_deadline": 4,
+    "B_rate": 0.5,
+    "root_extra": 0.1,
+    "normal_tail_extra": 2.0,
+    "reserve": 0.0,
+    "leaf_max": 0.0,
+    "feasible": true,
+    "leaf_feasible": [
+      true,
+      true
+    ],
+    "lower": [
+      0.0,
+      0.30000000000000004,
+      0.10000000000000009
+    ],
+    "branch_lower": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.30000000000000004,
+        0.10000000000000009
+      ]
+    ],
+    "root_capacity": 1.1,
+    "shared_conflict": false
+  },
+  {
+    "urgent_deadline": 4,
+    "B_rate": 0.75,
+    "root_extra": 0.0,
+    "normal_tail_extra": 0.0,
+    "reserve": 0.0,
+    "leaf_max": 0.0,
+    "feasible": true,
+    "leaf_feasible": [
+      true,
+      true
+    ],
+    "lower": [
+      0.0,
+      0.050000000000000044,
+      0.0
+    ],
+    "branch_lower": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.050000000000000044,
+        0.0
+      ]
+    ],
+    "root_capacity": 1.0,
+    "shared_conflict": false
+  },
+  {
+    "urgent_deadline": 4,
+    "B_rate": 0.75,
+    "root_extra": 0.0,
+    "normal_tail_extra": 2.0,
+    "reserve": 0.0,
+    "leaf_max": 0.0,
+    "feasible": true,
+    "leaf_feasible": [
+      true,
+      true
+    ],
+    "lower": [
+      0.0,
+      0.050000000000000044,
+      0.0
+    ],
+    "branch_lower": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.050000000000000044,
+        0.0
+      ]
+    ],
+    "root_capacity": 1.0,
+    "shared_conflict": false
+  },
+  {
+    "urgent_deadline": 4,
+    "B_rate": 0.75,
+    "root_extra": 0.1,
+    "normal_tail_extra": 0.0,
+    "reserve": 0.0,
+    "leaf_max": 0.0,
+    "feasible": true,
+    "leaf_feasible": [
+      true,
+      true
+    ],
+    "lower": [
+      0.0,
+      0.050000000000000044,
+      0.0
+    ],
+    "branch_lower": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.050000000000000044,
+        0.0
+      ]
+    ],
+    "root_capacity": 1.1,
+    "shared_conflict": false
+  },
+  {
+    "urgent_deadline": 4,
+    "B_rate": 0.75,
+    "root_extra": 0.1,
+    "normal_tail_extra": 2.0,
+    "reserve": 0.0,
+    "leaf_max": 0.0,
+    "feasible": true,
+    "leaf_feasible": [
+      true,
+      true
+    ],
+    "lower": [
+      0.0,
+      0.050000000000000044,
+      0.0
+    ],
+    "branch_lower": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.050000000000000044,
+        0.0
+      ]
+    ],
+    "root_capacity": 1.1,
+    "shared_conflict": false
+  }
+]

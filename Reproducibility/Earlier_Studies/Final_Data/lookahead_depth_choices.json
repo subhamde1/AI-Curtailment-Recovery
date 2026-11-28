@@ -1,0 +1,17 @@
+[
+  {
+    "base_jobs": 20,
+    "selected_K": 1,
+    "rule": "smallest K attaining 2% deterministic upper improvement and observed p95 <=50 ms"
+  },
+  {
+    "base_jobs": 50,
+    "selected_K": 1,
+    "rule": "smallest K attaining 2% deterministic upper improvement and observed p95 <=50 ms"
+  },
+  {
+    "base_jobs": 100,
+    "selected_K": null,
+    "rule": "smallest K attaining 2% deterministic upper improvement and observed p95 <=50 ms"
+  }
+]

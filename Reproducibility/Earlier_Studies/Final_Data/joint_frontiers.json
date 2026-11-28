@@ -1,0 +1,8202 @@
+[
+  {
+    "status": 2,
+    "seconds": 0.004821902999992744,
+    "variables": 173,
+    "constraints": 395,
+    "matrix_bytes": 19728,
+    "objective": "frontier",
+    "epsilon": 0.0,
+    "penalty": 0.0,
+    "feasible": false,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "z": 0.0
+  },
+  {
+    "status": 2,
+    "seconds": 0.003014656999766885,
+    "variables": 173,
+    "constraints": 395,
+    "matrix_bytes": 19728,
+    "objective": "frontier",
+    "epsilon": 0.05,
+    "penalty": 0.0,
+    "feasible": false,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "z": 0.0
+  },
+  {
+    "status": 2,
+    "seconds": 0.003697244000250066,
+    "variables": 173,
+    "constraints": 395,
+    "matrix_bytes": 19728,
+    "objective": "frontier",
+    "epsilon": 0.1,
+    "penalty": 0.0,
+    "feasible": false,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "z": 0.0
+  },
+  {
+    "status": 0,
+    "seconds": 0.0039871109997875465,
+    "variables": 173,
+    "constraints": 395,
+    "matrix_bytes": 19728,
+    "objective": "frontier",
+    "epsilon": 0.2,
+    "penalty": 0.0,
+    "feasible": true,
+    "completed": true,
+    "r": 1.2,
+    "reserve": 0.0,
+    "maximum_physical_residual": 0.0,
+    "value": -1.2,
+    "solver_lower_bound": -1.2,
+    "selected_success": 0.8133565439999996,
+    "actual_success": 0.8463999999999996,
+    "processing_cost": 1.1210063999999993,
+    "failure_cost": 0.0,
+    "policy_cost": 1.1210063999999993,
+    "policy_gap": null,
+    "leaf_records": [
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "probability": 0.6590815231999997,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.1669999999999998
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "probability": 0.05731143679999999,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.1669999999999998
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "probability": 0.019934412800000002,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.1669999999999998
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "probability": 0.042360627199999994,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.1669999999999998
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "probability": 0.0199344128,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.1669999999999998
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "probability": 0.0017334272000000003,
+        "success": true,
+        "selected_success": false,
+        "first_missed_deadline": null,
+        "processing_cost": 1.1669999999999998
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "probability": 0.0147341312,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.1669999999999998
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "probability": 0.031310028799999993,
+        "success": true,
+        "selected_success": false,
+        "first_missed_deadline": null,
+        "processing_cost": 1.1669999999999998
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "probability": 0.019934412800000002,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 1.0489999999999997
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "probability": 0.0017334272000000008,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 1.0489999999999997
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "probability": 0.0006029312000000004,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 1.0489999999999997
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "probability": 0.0012812288000000004,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 1.0489999999999997
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "probability": 0.014734131200000002,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 1.0489999999999997
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "probability": 0.0012812288000000004,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 1.0489999999999997
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "probability": 0.010890444800000001,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 1.0489999999999997
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "probability": 0.023142195199999997,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 1.0489999999999997
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "probability": 0.019934412800000006,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.821
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "probability": 0.001733427200000001,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.821
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "probability": 0.0006029312000000005,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.821
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        "probability": 0.0012812288000000006,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.821
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "probability": 0.0006029312000000004,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.821
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "probability": 5.2428800000000056e-05,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.821
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "probability": 0.0004456448000000003,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.821
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "probability": 0.0009469952000000005,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.821
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "probability": 0.014734131200000002,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.6439999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "probability": 0.0012812288000000004,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.6439999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "probability": 0.00044564480000000025,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.6439999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "probability": 0.0009469952000000002,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.6439999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "probability": 0.0108904448,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.6439999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "probability": 0.0009469952000000002,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.6439999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "probability": 0.008049459200000001,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.6439999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "probability": 0.017105100799999995,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.6439999999999999
+      }
+    ],
+    "z": 0.0
+  },
+  {
+    "status": 2,
+    "seconds": 0.002420850999897084,
+    "variables": 173,
+    "constraints": 395,
+    "matrix_bytes": 19728,
+    "objective": "frontier",
+    "epsilon": 0.0,
+    "penalty": 0.0,
+    "feasible": false,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "z": 0.15
+  },
+  {
+    "status": 2,
+    "seconds": 0.01049297800000204,
+    "variables": 173,
+    "constraints": 395,
+    "matrix_bytes": 19728,
+    "objective": "frontier",
+    "epsilon": 0.05,
+    "penalty": 0.0,
+    "feasible": false,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "z": 0.15
+  },
+  {
+    "status": 2,
+    "seconds": 0.012791037000170036,
+    "variables": 173,
+    "constraints": 395,
+    "matrix_bytes": 19728,
+    "objective": "frontier",
+    "epsilon": 0.1,
+    "penalty": 0.0,
+    "feasible": false,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "z": 0.15
+  },
+  {
+    "status": 0,
+    "seconds": 0.004436533999978565,
+    "variables": 173,
+    "constraints": 395,
+    "matrix_bytes": 19728,
+    "objective": "frontier",
+    "epsilon": 0.2,
+    "penalty": 0.0,
+    "feasible": true,
+    "completed": true,
+    "r": 1.2,
+    "reserve": 0.15,
+    "maximum_physical_residual": 0.0,
+    "value": -1.2,
+    "solver_lower_bound": -1.2,
+    "selected_success": 0.8099980287999996,
+    "actual_success": 0.8463999999999996,
+    "processing_cost": 1.3410884575313098,
+    "failure_cost": 0.0,
+    "policy_cost": 1.3410884575313098,
+    "policy_gap": null,
+    "leaf_records": [
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "probability": 0.6590815231999997,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.4176231060122935
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "probability": 0.05731143679999999,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.4176231060122935
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "probability": 0.019934412800000002,
+        "success": true,
+        "selected_success": false,
+        "first_missed_deadline": null,
+        "processing_cost": 1.4176231060122935
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "probability": 0.042360627199999994,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.4176231060122935
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "probability": 0.0199344128,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.4176231060122935
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "probability": 0.0017334272000000003,
+        "success": true,
+        "selected_success": false,
+        "first_missed_deadline": null,
+        "processing_cost": 1.4176231060122935
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "probability": 0.0147341312,
+        "success": true,
+        "selected_success": false,
+        "first_missed_deadline": null,
+        "processing_cost": 1.4176231060122935
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "probability": 0.031310028799999993,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.4176231060122935
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "probability": 0.019934412800000002,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 1.2996231060122936
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "probability": 0.0017334272000000008,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 1.2996231060122936
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "probability": 0.0006029312000000004,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 1.2996231060122936
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "probability": 0.0012812288000000004,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 1.2996231060122936
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "probability": 0.014734131200000002,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 1.2996231060122936
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "probability": 0.0012812288000000004,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 1.2996231060122936
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "probability": 0.010890444800000001,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 1.2996231060122936
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "probability": 0.023142195199999997,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 1.2996231060122936
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "probability": 0.019934412800000006,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.5694999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "probability": 0.001733427200000001,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.5694999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "probability": 0.0006029312000000005,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.5694999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        "probability": 0.0012812288000000006,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.5694999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "probability": 0.0006029312000000004,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.5694999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "probability": 5.2428800000000056e-05,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.5694999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "probability": 0.0004456448000000003,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.5694999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "probability": 0.0009469952000000005,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.5694999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "probability": 0.014734131200000002,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.5694999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "probability": 0.0012812288000000004,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.5694999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "probability": 0.00044564480000000025,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.5694999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "probability": 0.0009469952000000002,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.5694999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "probability": 0.0108904448,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.5694999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "probability": 0.0009469952000000002,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.5694999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "probability": 0.008049459200000001,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.5694999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "probability": 0.017105100799999995,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.5694999999999999
+      }
+    ],
+    "z": 0.15
+  },
+  {
+    "status": 2,
+    "seconds": 0.00347513600036109,
+    "variables": 173,
+    "constraints": 395,
+    "matrix_bytes": 19728,
+    "objective": "frontier",
+    "epsilon": 0.0,
+    "penalty": 0.0,
+    "feasible": false,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "z": 0.3
+  },
+  {
+    "status": 2,
+    "seconds": 0.028528178999749798,
+    "variables": 173,
+    "constraints": 395,
+    "matrix_bytes": 19728,
+    "objective": "frontier",
+    "epsilon": 0.05,
+    "penalty": 0.0,
+    "feasible": false,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "z": 0.3
+  },
+  {
+    "status": 0,
+    "seconds": 0.04486170199970729,
+    "variables": 173,
+    "constraints": 395,
+    "matrix_bytes": 19728,
+    "objective": "frontier",
+    "epsilon": 0.1,
+    "penalty": 0.0,
+    "feasible": true,
+    "completed": true,
+    "r": 0.8181818181818181,
+    "reserve": 0.3,
+    "maximum_physical_residual": 0.0,
+    "value": -0.8181818181818181,
+    "solver_lower_bound": -0.8181818181818181,
+    "selected_success": 0.9003670527999996,
+    "actual_success": 0.9021004799999996,
+    "processing_cost": 1.5645695213184958,
+    "failure_cost": 0.0,
+    "policy_cost": 1.5645695213184958,
+    "policy_gap": null,
+    "leaf_records": [
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "probability": 0.6590815231999997,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.4932462120245873
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "probability": 0.05731143679999999,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.4932462120245873
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "probability": 0.019934412800000002,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.4932462120245873
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "probability": 0.042360627199999994,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.4932462120245873
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "probability": 0.0199344128,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.4932462120245873
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "probability": 0.0017334272000000003,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.4932462120245873
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "probability": 0.0147341312,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.4932462120245873
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "probability": 0.031310028799999993,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.4932462120245873
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "probability": 0.019934412800000002,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 3.156492424049175
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "probability": 0.0017334272000000008,
+        "success": true,
+        "selected_success": false,
+        "first_missed_deadline": null,
+        "processing_cost": 3.156492424049175
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "probability": 0.0006029312000000004,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 4,
+        "processing_cost": 2.484492424049175
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "probability": 0.0012812288000000004,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 4,
+        "processing_cost": 2.484492424049175
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "probability": 0.014734131200000002,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 4,
+        "processing_cost": 2.6944924240491748
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "probability": 0.0012812288000000004,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 4,
+        "processing_cost": 2.6944924240491748
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "probability": 0.010890444800000001,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 3.6424924240491747
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "probability": 0.023142195199999997,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 4.030246212024587
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "probability": 0.019934412800000006,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.6439999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "probability": 0.001733427200000001,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.6439999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "probability": 0.0006029312000000005,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.6439999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        "probability": 0.0012812288000000006,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.6439999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "probability": 0.0006029312000000004,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.6439999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "probability": 5.2428800000000056e-05,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.6439999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "probability": 0.0004456448000000003,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.6439999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "probability": 0.0009469952000000005,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.6439999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "probability": 0.014734131200000002,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.6439999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "probability": 0.0012812288000000004,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.6439999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "probability": 0.00044564480000000025,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.6439999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "probability": 0.0009469952000000002,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.6439999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "probability": 0.0108904448,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.6439999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "probability": 0.0009469952000000002,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.6439999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "probability": 0.008049459200000001,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.6439999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "probability": 0.017105100799999995,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.6439999999999999
+      }
+    ],
+    "z": 0.3
+  },
+  {
+    "status": 0,
+    "seconds": 0.0033126960001936823,
+    "variables": 173,
+    "constraints": 395,
+    "matrix_bytes": 19728,
+    "objective": "frontier",
+    "epsilon": 0.2,
+    "penalty": 0.0,
+    "feasible": true,
+    "completed": true,
+    "r": 1.2,
+    "reserve": 0.3,
+    "maximum_physical_residual": 0.0,
+    "value": -1.2,
+    "solver_lower_bound": -1.2,
+    "selected_success": 0.8133565439999996,
+    "actual_success": 0.8463999999999996,
+    "processing_cost": 1.3920393150626196,
+    "failure_cost": 0.0,
+    "policy_cost": 1.3920393150626196,
+    "policy_gap": null,
+    "leaf_records": [
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "probability": 0.6590815231999997,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.4712462120245873
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "probability": 0.05731143679999999,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.4712462120245873
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "probability": 0.019934412800000002,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.4712462120245873
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "probability": 0.042360627199999994,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.4712462120245873
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "probability": 0.0199344128,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.4712462120245873
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "probability": 0.0017334272000000003,
+        "success": true,
+        "selected_success": false,
+        "first_missed_deadline": null,
+        "processing_cost": 1.4712462120245873
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "probability": 0.0147341312,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.4712462120245873
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "probability": 0.031310028799999993,
+        "success": true,
+        "selected_success": false,
+        "first_missed_deadline": null,
+        "processing_cost": 1.4712462120245873
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "probability": 0.019934412800000002,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 1.2942462120245872
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "probability": 0.0017334272000000008,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 1.2942462120245872
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "probability": 0.0006029312000000004,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 1.2942462120245872
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "probability": 0.0012812288000000004,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 1.2942462120245872
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "probability": 0.014734131200000002,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 1.2942462120245872
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "probability": 0.0012812288000000004,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 1.2942462120245872
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "probability": 0.010890444800000001,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 1.2942462120245872
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "probability": 0.023142195199999997,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 1.2942462120245872
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "probability": 0.019934412800000006,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.6439999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "probability": 0.001733427200000001,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.6439999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "probability": 0.0006029312000000005,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.6439999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        "probability": 0.0012812288000000006,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.6439999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "probability": 0.0006029312000000004,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.6439999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "probability": 5.2428800000000056e-05,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.6439999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "probability": 0.0004456448000000003,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.6439999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "probability": 0.0009469952000000005,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.6439999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "probability": 0.014734131200000002,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.6439999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "probability": 0.0012812288000000004,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.6439999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "probability": 0.00044564480000000025,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.6439999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "probability": 0.0009469952000000002,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.6439999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "probability": 0.0108904448,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.6439999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "probability": 0.0009469952000000002,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.6439999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "probability": 0.008049459200000001,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.6439999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "probability": 0.017105100799999995,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.6439999999999999
+      }
+    ],
+    "z": 0.3
+  },
+  {
+    "status": 0,
+    "seconds": 0.00418276899972625,
+    "variables": 173,
+    "constraints": 395,
+    "matrix_bytes": 19728,
+    "objective": "frontier",
+    "epsilon": 0.0,
+    "penalty": 0.0,
+    "feasible": true,
+    "completed": true,
+    "r": 0.6818181818181818,
+    "reserve": 0.45,
+    "maximum_physical_residual": 4.440892098500626e-16,
+    "value": -0.6818181818181818,
+    "solver_lower_bound": -0.6818181818181818,
+    "selected_success": 0.9999999999999996,
+    "actual_success": 0.9999999999999996,
+    "processing_cost": 1.8015466130289868,
+    "failure_cost": 0.0,
+    "policy_cost": 1.8015466130289868,
+    "policy_gap": null,
+    "leaf_records": [
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "probability": 0.6590815231999997,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.3859999999999997
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "probability": 0.05731143679999999,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.3859999999999997
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "probability": 0.019934412800000002,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.3859999999999997
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "probability": 0.042360627199999994,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.3859999999999997
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "probability": 0.0199344128,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.3859999999999997
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "probability": 0.0017334272000000003,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.3859999999999997
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "probability": 0.0147341312,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.3859999999999997
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "probability": 0.031310028799999993,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.3859999999999997
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "probability": 0.019934412800000002,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 2.818596590764154
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "probability": 0.0017334272000000008,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 2.818596590764154
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "probability": 0.0006029312000000004,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 2.8993693180368814
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "probability": 0.0012812288000000004,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 2.8993693180368814
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "probability": 0.014734131200000002,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 3.471869318036881
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "probability": 0.0012812288000000004,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 3.471869318036881
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "probability": 0.010890444800000001,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 3.681869318036881
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "probability": 0.023142195199999997,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 3.681869318036881
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "probability": 0.019934412800000006,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 3.312079000070724
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "probability": 0.001733427200000001,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 3.312079000070724
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "probability": 0.0006029312000000005,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 3.312079000070724
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        "probability": 0.0012812288000000006,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 3.312079000070724
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "probability": 0.0006029312000000004,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 3.3567436867076466
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "probability": 5.2428800000000056e-05,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 3.3567436867076466
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "probability": 0.0004456448000000003,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 3.3567436867076466
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "probability": 0.0009469952000000005,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 3.3567436867076466
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "probability": 0.014734131200000002,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 4.450591540130271
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "probability": 0.0012812288000000004,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 4.450591540130271
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "probability": 0.00044564480000000025,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 4.531364267402998
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "probability": 0.0009469952000000002,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 4.531364267402998
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "probability": 0.0108904448,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 5.394238636073761
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "probability": 0.0009469952000000002,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 5.394238636073761
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "probability": 0.008049459200000001,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 5.797238636073762
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "probability": 0.017105100799999995,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 6.314243686707646
+      }
+    ],
+    "z": 0.45
+  },
+  {
+    "status": 0,
+    "seconds": 0.04065083100022093,
+    "variables": 173,
+    "constraints": 395,
+    "matrix_bytes": 19728,
+    "objective": "frontier",
+    "epsilon": 0.05,
+    "penalty": 0.0,
+    "feasible": true,
+    "completed": true,
+    "r": 1.111111111111112,
+    "reserve": 0.45,
+    "maximum_physical_residual": 5.551115123125783e-16,
+    "value": -1.111111111111112,
+    "solver_lower_bound": -1.111111111111112,
+    "selected_success": 0.9515031551999996,
+    "actual_success": 0.9564019711999997,
+    "processing_cost": 1.5310087420756562,
+    "failure_cost": 0.0,
+    "policy_cost": 1.5310087420756562,
+    "policy_gap": null,
+    "leaf_records": [
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "probability": 0.6590815231999997,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.1669999999999998
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "probability": 0.05731143679999999,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.1669999999999998
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "probability": 0.019934412800000002,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.1669999999999998
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "probability": 0.042360627199999994,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.1669999999999998
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "probability": 0.0199344128,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.1669999999999998
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "probability": 0.0017334272000000003,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.1669999999999998
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "probability": 0.0147341312,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.1669999999999998
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "probability": 0.031310028799999993,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.1669999999999998
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "probability": 0.019934412800000002,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 2.2331111111111115
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "probability": 0.0017334272000000008,
+        "success": true,
+        "selected_success": false,
+        "first_missed_deadline": null,
+        "processing_cost": 2.2331111111111115
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "probability": 0.0006029312000000004,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 4,
+        "processing_cost": 1.9249999999999998
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "probability": 0.0012812288000000004,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 4,
+        "processing_cost": 1.9249999999999998
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "probability": 0.014734131200000002,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 3.2513693180368812
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "probability": 0.0012812288000000004,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 5,
+        "processing_cost": 3.111869318036881
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "probability": 0.010890444800000001,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 4.076369318036873
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "probability": 0.023142195199999997,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 4.492845608825289
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "probability": 0.019934412800000006,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 2.6240359847035477
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "probability": 0.001733427200000001,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 2.6240359847035477
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "probability": 0.0006029312000000005,
+        "success": true,
+        "selected_success": false,
+        "first_missed_deadline": null,
+        "processing_cost": 2.6240359847035477
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        "probability": 0.0012812288000000006,
+        "success": true,
+        "selected_success": false,
+        "first_missed_deadline": null,
+        "processing_cost": 2.6240359847035477
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "probability": 0.0006029312000000004,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 3,
+        "processing_cost": 2.3733693180368807
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "probability": 5.2428800000000056e-05,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 3,
+        "processing_cost": 2.3733693180368807
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "probability": 0.0004456448000000003,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 3,
+        "processing_cost": 2.3733693180368807
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "probability": 0.0009469952000000005,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 3,
+        "processing_cost": 2.3733693180368807
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "probability": 0.014734131200000002,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 4.835960858295985
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "probability": 0.0012812288000000004,
+        "success": true,
+        "selected_success": false,
+        "first_missed_deadline": null,
+        "processing_cost": 4.835960858295985
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "probability": 0.00044564480000000025,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 4,
+        "processing_cost": 4.337738636073762
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "probability": 0.0009469952000000002,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 4,
+        "processing_cost": 4.337738636073762
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "probability": 0.0108904448,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 4,
+        "processing_cost": 3.8071155300614685
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "probability": 0.0009469952000000002,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 4,
+        "processing_cost": 3.8071155300614685
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "probability": 0.008049459200000001,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 4,
+        "processing_cost": 3.8071155300614685
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "probability": 0.017105100799999995,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 4,
+        "processing_cost": 3.8071155300614685
+      }
+    ],
+    "z": 0.45
+  },
+  {
+    "status": 0,
+    "seconds": 0.01874269500012815,
+    "variables": 173,
+    "constraints": 395,
+    "matrix_bytes": 19728,
+    "objective": "frontier",
+    "epsilon": 0.1,
+    "penalty": 0.0,
+    "feasible": true,
+    "completed": true,
+    "r": 1.2,
+    "reserve": 0.45,
+    "maximum_physical_residual": 1.1102230246251565e-16,
+    "value": -1.2,
+    "solver_lower_bound": -1.2,
+    "selected_success": 0.9010029567999995,
+    "actual_success": 0.9044698111999996,
+    "processing_cost": 1.3371424391417166,
+    "failure_cost": 0.0,
+    "policy_cost": 1.3371424391417166,
+    "policy_gap": null,
+    "leaf_records": [
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "probability": 0.6590815231999997,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.1669999999999998
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "probability": 0.05731143679999999,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.1669999999999998
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "probability": 0.019934412800000002,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.1669999999999998
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "probability": 0.042360627199999994,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.1669999999999998
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "probability": 0.0199344128,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.1669999999999998
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "probability": 0.0017334272000000003,
+        "success": true,
+        "selected_success": false,
+        "first_missed_deadline": null,
+        "processing_cost": 1.1669999999999998
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "probability": 0.0147341312,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.1669999999999998
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "probability": 0.031310028799999993,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.1669999999999998
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "probability": 0.019934412800000002,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 2.2996
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "probability": 0.0017334272000000008,
+        "success": true,
+        "selected_success": false,
+        "first_missed_deadline": null,
+        "processing_cost": 2.2996
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "probability": 0.0006029312000000004,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 4,
+        "processing_cost": 1.8866
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "probability": 0.0012812288000000004,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 4,
+        "processing_cost": 1.8866
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "probability": 0.014734131200000002,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 3.053646212024587
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "probability": 0.0012812288000000004,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 5,
+        "processing_cost": 2.745846212024587
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "probability": 0.010890444800000001,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 4,
+        "processing_cost": 2.3682462120245873
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "probability": 0.023142195199999997,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 4,
+        "processing_cost": 2.3682462120245873
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "probability": 0.019934412800000006,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 2.7127693180368815
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "probability": 0.001733427200000001,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 2.7127693180368815
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "probability": 0.0006029312000000005,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 4,
+        "processing_cost": 2.4767693180368817
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        "probability": 0.0012812288000000006,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 4,
+        "processing_cost": 2.4767693180368817
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "probability": 0.0006029312000000004,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 3,
+        "processing_cost": 2.3615693180368815
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "probability": 5.2428800000000056e-05,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 3,
+        "processing_cost": 2.3615693180368815
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "probability": 0.0004456448000000003,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 3,
+        "processing_cost": 2.3615693180368815
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "probability": 0.0009469952000000005,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 3,
+        "processing_cost": 2.3615693180368815
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "probability": 0.014734131200000002,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 1.8128693180368813
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "probability": 0.0012812288000000004,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 1.8128693180368813
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "probability": 0.00044564480000000025,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 1.8128693180368813
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "probability": 0.0009469952000000002,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 1.8128693180368813
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "probability": 0.0108904448,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 1.8128693180368813
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "probability": 0.0009469952000000002,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 1.8128693180368813
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "probability": 0.008049459200000001,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 1.8128693180368813
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "probability": 0.017105100799999995,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 1.8128693180368813
+      }
+    ],
+    "z": 0.45
+  },
+  {
+    "status": 0,
+    "seconds": 0.003713828000400099,
+    "variables": 173,
+    "constraints": 395,
+    "matrix_bytes": 19728,
+    "objective": "frontier",
+    "epsilon": 0.2,
+    "penalty": 0.0,
+    "feasible": true,
+    "completed": true,
+    "r": 1.2,
+    "reserve": 0.45,
+    "maximum_physical_residual": 0.0,
+    "value": -1.2,
+    "solver_lower_bound": -1.2,
+    "selected_success": 0.8133565439999996,
+    "actual_success": 0.8463999999999996,
+    "processing_cost": 1.5544037725939293,
+    "failure_cost": 0.0,
+    "policy_cost": 1.5544037725939293,
+    "policy_gap": null,
+    "leaf_records": [
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "probability": 0.6590815231999997,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.645369318036881
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "probability": 0.05731143679999999,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.645369318036881
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "probability": 0.019934412800000002,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.645369318036881
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "probability": 0.042360627199999994,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.645369318036881
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "probability": 0.0199344128,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.645369318036881
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "probability": 0.0017334272000000003,
+        "success": true,
+        "selected_success": false,
+        "first_missed_deadline": null,
+        "processing_cost": 1.645369318036881
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "probability": 0.0147341312,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.645369318036881
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "probability": 0.031310028799999993,
+        "success": true,
+        "selected_success": false,
+        "first_missed_deadline": null,
+        "processing_cost": 1.645369318036881
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "probability": 0.019934412800000002,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 1.497869318036881
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "probability": 0.0017334272000000008,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 1.497869318036881
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "probability": 0.0006029312000000004,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 1.497869318036881
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "probability": 0.0012812288000000004,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 1.497869318036881
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "probability": 0.014734131200000002,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 1.497869318036881
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "probability": 0.0012812288000000004,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 1.497869318036881
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "probability": 0.010890444800000001,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 1.497869318036881
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "probability": 0.023142195199999997,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 1.497869318036881
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "probability": 0.019934412800000006,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.6439999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "probability": 0.001733427200000001,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.6439999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "probability": 0.0006029312000000005,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.6439999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        "probability": 0.0012812288000000006,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.6439999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "probability": 0.0006029312000000004,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.6439999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "probability": 5.2428800000000056e-05,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.6439999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "probability": 0.0004456448000000003,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.6439999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "probability": 0.0009469952000000005,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.6439999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "probability": 0.014734131200000002,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.6439999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "probability": 0.0012812288000000004,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.6439999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "probability": 0.00044564480000000025,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.6439999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "probability": 0.0009469952000000002,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.6439999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "probability": 0.0108904448,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.6439999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "probability": 0.0009469952000000002,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.6439999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "probability": 0.008049459200000001,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.6439999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "probability": 0.017105100799999995,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.6439999999999999
+      }
+    ],
+    "z": 0.45
+  },
+  {
+    "status": 0,
+    "seconds": 0.0035075939999842376,
+    "variables": 173,
+    "constraints": 395,
+    "matrix_bytes": 19728,
+    "objective": "frontier",
+    "epsilon": 0.0,
+    "penalty": 0.0,
+    "feasible": true,
+    "completed": true,
+    "r": 0.9090909090909088,
+    "reserve": 0.6,
+    "maximum_physical_residual": 4.440892098500626e-16,
+    "value": -0.9090909090909088,
+    "solver_lower_bound": -0.9090909090909088,
+    "selected_success": 0.9999999999999996,
+    "actual_success": 0.9999999999999996,
+    "processing_cost": 1.917449974812071,
+    "failure_cost": 0.0,
+    "policy_cost": 1.917449974812071,
+    "policy_gap": null,
+    "leaf_records": [
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "probability": 0.6590815231999997,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.3859999999999997
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "probability": 0.05731143679999999,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.3859999999999997
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "probability": 0.019934412800000002,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.3859999999999997
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "probability": 0.042360627199999994,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.3859999999999997
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "probability": 0.0199344128,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.3859999999999997
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "probability": 0.0017334272000000003,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.3859999999999997
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "probability": 0.0147341312,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.3859999999999997
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "probability": 0.031310028799999993,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.3859999999999997
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "probability": 0.019934412800000002,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 3.287128787685538
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "probability": 0.0017334272000000008,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 3.287128787685538
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "probability": 0.0006029312000000004,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 3.6994924240491747
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "probability": 0.0012812288000000004,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 3.6994924240491747
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "probability": 0.014734131200000002,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 4.026492424049174
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "probability": 0.0012812288000000004,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 4.026492424049174
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "probability": 0.010890444800000001,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 4.306492424049173
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "probability": 0.023142195199999997,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 4.306492424049173
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "probability": 0.019934412800000006,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 3.8123549125414735
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "probability": 0.001733427200000001,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 3.8123549125414735
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "probability": 0.0006029312000000005,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 3.8123549125414735
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        "probability": 0.0012812288000000006,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 3.8123549125414735
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "probability": 0.0006029312000000004,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 4.1769898987322325
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "probability": 5.2428800000000056e-05,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 4.1769898987322325
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "probability": 0.0004456448000000003,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 4.1769898987322325
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "probability": 0.0009469952000000005,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 4.1769898987322325
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "probability": 0.014734131200000002,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 5.265374999710126
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "probability": 0.0012812288000000004,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 5.265374999710126
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "probability": 0.00044564480000000025,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 5.677738636073761
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "probability": 0.0009469952000000002,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 5.677738636073761
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "probability": 0.0108904448,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 6.566236110756819
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "probability": 0.0009469952000000002,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 6.566236110756819
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "probability": 0.008049459200000001,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 7.07423611075682
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "probability": 0.017105100799999995,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 7.591241161390704
+      }
+    ],
+    "z": 0.6
+  },
+  {
+    "status": 0,
+    "seconds": 0.04572602600001119,
+    "variables": 173,
+    "constraints": 395,
+    "matrix_bytes": 19728,
+    "objective": "frontier",
+    "epsilon": 0.05,
+    "penalty": 0.0,
+    "feasible": true,
+    "completed": true,
+    "r": 1.2,
+    "reserve": 0.6,
+    "maximum_physical_residual": 3.985700658404312e-13,
+    "value": -1.2,
+    "solver_lower_bound": -1.2,
+    "selected_success": 0.9510165503999997,
+    "actual_success": 0.9510165503999997,
+    "processing_cost": 1.8824336811136089,
+    "failure_cost": 0.0,
+    "policy_cost": 1.8824336811136089,
+    "policy_gap": null,
+    "leaf_records": [
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "probability": 0.6590815231999997,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.3859999999999997
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "probability": 0.05731143679999999,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.3859999999999997
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "probability": 0.019934412800000002,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.3859999999999997
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "probability": 0.042360627199999994,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.3859999999999997
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "probability": 0.0199344128,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.3859999999999997
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "probability": 0.0017334272000000003,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.3859999999999997
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "probability": 0.0147341312,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.3859999999999997
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "probability": 0.031310028799999993,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.3859999999999997
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "probability": 0.019934412800000002,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 3.571046212024587
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "probability": 0.0017334272000000008,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 3.571046212024587
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "probability": 0.0006029312000000004,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 4.007296464556238
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "probability": 0.0012812288000000004,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 4.021296464557119
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "probability": 0.014734131200000002,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 4.125542676580882
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "probability": 0.0012812288000000004,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 4.139542676580869
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "probability": 0.010890444800000001,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 5,
+        "processing_cost": 4.118492424049175
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "probability": 0.023142195199999997,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 4.959497474683058
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "probability": 0.019934412800000006,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 4.374988888605457
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "probability": 0.001733427200000001,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 4.374988888605457
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "probability": 0.0006029312000000005,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 4.374988888605457
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        "probability": 0.0012812288000000006,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 4.374988888605457
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "probability": 0.0006029312000000004,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 4,
+        "processing_cost": 5.097236110756821
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "probability": 5.2428800000000056e-05,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 4,
+        "processing_cost": 5.097236110756821
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "probability": 0.0004456448000000003,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 5.144236110756822
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "probability": 0.0009469952000000005,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 5.144236110756822
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "probability": 0.014734131200000002,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 6.054236110756863
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "probability": 0.0012812288000000004,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 6.054236110756863
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "probability": 0.00044564480000000025,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 5,
+        "processing_cost": 6.714236110756975
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "probability": 0.0009469952000000002,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 7.218839141137388
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "probability": 0.0108904448,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 3,
+        "processing_cost": 4.820738636073839
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "probability": 0.0009469952000000002,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 3,
+        "processing_cost": 4.820738636073839
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "probability": 0.008049459200000001,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 3,
+        "processing_cost": 4.820738636073839
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "probability": 0.017105100799999995,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 3,
+        "processing_cost": 4.820738636073839
+      }
+    ],
+    "z": 0.6
+  },
+  {
+    "status": 0,
+    "seconds": 0.003784732999974949,
+    "variables": 173,
+    "constraints": 395,
+    "matrix_bytes": 19728,
+    "objective": "frontier",
+    "epsilon": 0.1,
+    "penalty": 0.0,
+    "feasible": true,
+    "completed": true,
+    "r": 1.2,
+    "reserve": 0.6,
+    "maximum_physical_residual": 4.773959005888173e-15,
+    "value": -1.2,
+    "solver_lower_bound": -1.2,
+    "selected_success": 0.9003670527999996,
+    "actual_success": 0.9021004799999996,
+    "processing_cost": 1.914794107323606,
+    "failure_cost": 0.0,
+    "policy_cost": 1.914794107323606,
+    "policy_gap": null,
+    "leaf_records": [
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "probability": 0.6590815231999997,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.8084924240491747
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "probability": 0.05731143679999999,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.8084924240491747
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "probability": 0.019934412800000002,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.8084924240491747
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "probability": 0.042360627199999994,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.8084924240491747
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "probability": 0.0199344128,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.8084924240491747
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "probability": 0.0017334272000000003,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.8084924240491747
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "probability": 0.0147341312,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.8084924240491747
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "probability": 0.031310028799999993,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.8084924240491747
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "probability": 0.019934412800000002,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 4.109584848098345
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "probability": 0.0017334272000000008,
+        "success": true,
+        "selected_success": false,
+        "first_missed_deadline": null,
+        "processing_cost": 4.109584848098345
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "probability": 0.0006029312000000004,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 4,
+        "processing_cost": 3.378584848098339
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "probability": 0.0012812288000000004,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 4,
+        "processing_cost": 3.378584848098339
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "probability": 0.014734131200000002,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 4,
+        "processing_cost": 3.7889848480983535
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "probability": 0.0012812288000000004,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 4,
+        "processing_cost": 3.7889848480983535
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "probability": 0.010890444800000001,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 5.296184848098349
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "probability": 0.023142195199999997,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 5.451286363288513
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "probability": 0.019934412800000006,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.5519999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "probability": 0.001733427200000001,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.5519999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "probability": 0.0006029312000000005,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.5519999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        "probability": 0.0012812288000000006,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.5519999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "probability": 0.0006029312000000004,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.5519999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "probability": 5.2428800000000056e-05,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.5519999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "probability": 0.0004456448000000003,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.5519999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "probability": 0.0009469952000000005,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.5519999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "probability": 0.014734131200000002,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.5519999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "probability": 0.0012812288000000004,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.5519999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "probability": 0.00044564480000000025,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.5519999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "probability": 0.0009469952000000002,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.5519999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "probability": 0.0108904448,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.5519999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "probability": 0.0009469952000000002,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.5519999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "probability": 0.008049459200000001,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.5519999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "probability": 0.017105100799999995,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.5519999999999999
+      }
+    ],
+    "z": 0.6
+  },
+  {
+    "status": 0,
+    "seconds": 0.004319150999890553,
+    "variables": 173,
+    "constraints": 395,
+    "matrix_bytes": 19728,
+    "objective": "frontier",
+    "epsilon": 0.2,
+    "penalty": 0.0,
+    "feasible": true,
+    "completed": true,
+    "r": 1.2,
+    "reserve": 0.6,
+    "maximum_physical_residual": 0.0,
+    "value": -1.2,
+    "solver_lower_bound": -1.2,
+    "selected_success": 0.8133565439999996,
+    "actual_success": 0.8463999999999996,
+    "processing_cost": 1.6992882301252408,
+    "failure_cost": 0.0,
+    "policy_cost": 1.6992882301252408,
+    "policy_gap": null,
+    "leaf_records": [
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "probability": 0.6590815231999997,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.8084924240491747
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "probability": 0.05731143679999999,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.8084924240491747
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "probability": 0.019934412800000002,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.8084924240491747
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "probability": 0.042360627199999994,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.8084924240491747
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "probability": 0.0199344128,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.8084924240491747
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "probability": 0.0017334272000000003,
+        "success": true,
+        "selected_success": false,
+        "first_missed_deadline": null,
+        "processing_cost": 1.8084924240491747
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "probability": 0.0147341312,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.8084924240491747
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "probability": 0.031310028799999993,
+        "success": true,
+        "selected_success": false,
+        "first_missed_deadline": null,
+        "processing_cost": 1.8084924240491747
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "probability": 0.019934412800000002,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 1.6904924240491748
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "probability": 0.0017334272000000008,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 1.6904924240491748
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "probability": 0.0006029312000000004,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 1.6904924240491748
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "probability": 0.0012812288000000004,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 1.6904924240491748
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "probability": 0.014734131200000002,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 1.6904924240491748
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "probability": 0.0012812288000000004,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 1.6904924240491748
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "probability": 0.010890444800000001,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 1.6904924240491748
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "probability": 0.023142195199999997,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 1.6904924240491748
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "probability": 0.019934412800000006,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.5519999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "probability": 0.001733427200000001,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.5519999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "probability": 0.0006029312000000005,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.5519999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        "probability": 0.0012812288000000006,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.5519999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "probability": 0.0006029312000000004,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.5519999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "probability": 5.2428800000000056e-05,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.5519999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "probability": 0.0004456448000000003,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.5519999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "probability": 0.0009469952000000005,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.5519999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "probability": 0.014734131200000002,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.5519999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "probability": 0.0012812288000000004,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.5519999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "probability": 0.00044564480000000025,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.5519999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "probability": 0.0009469952000000002,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.5519999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "probability": 0.0108904448,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.5519999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "probability": 0.0009469952000000002,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.5519999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "probability": 0.008049459200000001,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.5519999999999999
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "probability": 0.017105100799999995,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 1,
+        "processing_cost": 0.5519999999999999
+      }
+    ],
+    "z": 0.6
+  },
+  {
+    "status": 0,
+    "seconds": 0.00351455400004852,
+    "variables": 173,
+    "constraints": 395,
+    "matrix_bytes": 19728,
+    "objective": "frontier",
+    "epsilon": 0.0,
+    "penalty": 0.0,
+    "feasible": true,
+    "completed": true,
+    "r": 1.2,
+    "reserve": 0.9,
+    "maximum_physical_residual": 4.440892098500626e-16,
+    "value": -1.2,
+    "solver_lower_bound": -1.2,
+    "selected_success": 0.9999999999999996,
+    "actual_success": 0.9999999999999996,
+    "processing_cost": 1.7896028871869032,
+    "failure_cost": 0.0,
+    "policy_cost": 1.7896028871869032,
+    "policy_gap": null,
+    "leaf_records": [
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "probability": 0.6590815231999997,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.145
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "probability": 0.05731143679999999,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.145
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "probability": 0.019934412800000002,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.145
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "probability": 0.042360627199999994,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.145
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "probability": 0.0199344128,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.145
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "probability": 0.0017334272000000003,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.145
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "probability": 0.0147341312,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.145
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "probability": 0.031310028799999993,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.145
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "probability": 0.019934412800000002,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 2.2687999999999997
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "probability": 0.0017334272000000008,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 2.2687999999999997
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "probability": 0.0006029312000000004,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 3.3599999999999994
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "probability": 0.0012812288000000004,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 3.3599999999999994
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "probability": 0.014734131200000002,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 3.751041161390704
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "probability": 0.0012812288000000004,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 3.751041161390704
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "probability": 0.010890444800000001,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 4.842241161390704
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "probability": 0.023142195199999997,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 4.842241161390704
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "probability": 0.019934412800000006,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 3.3888411613907046
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "probability": 0.001733427200000001,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 3.3888411613907046
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "probability": 0.0006029312000000005,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 3.3888411613907046
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        "probability": 0.0012812288000000006,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 3.3888411613907046
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "probability": 0.0006029312000000004,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 4.7016833329081855
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "probability": 5.2428800000000056e-05,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 4.7016833329081855
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "probability": 0.0004456448000000003,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 4.7016833329081855
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "probability": 0.0009469952000000005,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 4.7016833329081855
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "probability": 0.014734131200000002,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 6.500686363288515
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "probability": 0.0012812288000000004,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 6.500686363288515
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "probability": 0.00044564480000000025,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 7.337486363288515
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "probability": 0.0009469952000000002,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 7.337486363288515
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "probability": 0.0108904448,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 8.443979797464467
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "probability": 0.0009469952000000002,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 8.443979797464467
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "probability": 0.008049459200000001,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 9.274379797464468
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "probability": 0.017105100799999995,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 9.455331565186327
+      }
+    ],
+    "z": 0.9
+  },
+  {
+    "status": 0,
+    "seconds": 0.004229408999890438,
+    "variables": 173,
+    "constraints": 395,
+    "matrix_bytes": 19728,
+    "objective": "frontier",
+    "epsilon": 0.05,
+    "penalty": 0.0,
+    "feasible": true,
+    "completed": true,
+    "r": 1.2,
+    "reserve": 0.9,
+    "maximum_physical_residual": 2.708944180085382e-14,
+    "value": -1.2,
+    "solver_lower_bound": -1.2,
+    "selected_success": 0.9522420735999996,
+    "actual_success": 0.9615547391999997,
+    "processing_cost": 1.7486110959869805,
+    "failure_cost": 0.0,
+    "policy_cost": 1.7486110959869805,
+    "policy_gap": null,
+    "leaf_records": [
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "probability": 0.6590815231999997,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.145
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "probability": 0.05731143679999999,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.145
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "probability": 0.019934412800000002,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.145
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "probability": 0.042360627199999994,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.145
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "probability": 0.0199344128,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.145
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "probability": 0.0017334272000000003,
+        "success": true,
+        "selected_success": false,
+        "first_missed_deadline": null,
+        "processing_cost": 1.145
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "probability": 0.0147341312,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.145
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "probability": 0.031310028799999993,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.145
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "probability": 0.019934412800000002,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 2.2709999999999995
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "probability": 0.0017334272000000008,
+        "success": true,
+        "selected_success": false,
+        "first_missed_deadline": null,
+        "processing_cost": 2.2709999999999995
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "probability": 0.0006029312000000004,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 4,
+        "processing_cost": 1.8933999999999997
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "probability": 0.0012812288000000004,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 4,
+        "processing_cost": 1.8933999999999997
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "probability": 0.014734131200000002,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 4.005441161390703
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "probability": 0.0012812288000000004,
+        "success": true,
+        "selected_success": false,
+        "first_missed_deadline": null,
+        "processing_cost": 4.005441161390703
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "probability": 0.010890444800000001,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 4.842241161390704
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "probability": 0.023142195199999997,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 4.842241161390704
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "probability": 0.019934412800000006,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 4.093841161390705
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "probability": 0.001733427200000001,
+        "success": true,
+        "selected_success": false,
+        "first_missed_deadline": null,
+        "processing_cost": 4.093841161390705
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "probability": 0.0006029312000000005,
+        "success": true,
+        "selected_success": false,
+        "first_missed_deadline": null,
+        "processing_cost": 4.093841161390705
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        "probability": 0.0012812288000000006,
+        "success": true,
+        "selected_success": false,
+        "first_missed_deadline": null,
+        "processing_cost": 4.093841161390705
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "probability": 0.0006029312000000004,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 3,
+        "processing_cost": 3.7962411613907046
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "probability": 5.2428800000000056e-05,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 3,
+        "processing_cost": 3.7962411613907046
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "probability": 0.0004456448000000003,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 3,
+        "processing_cost": 3.7962411613907046
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "probability": 0.0009469952000000005,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 3,
+        "processing_cost": 3.7962411613907046
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "probability": 0.014734131200000002,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 3,
+        "processing_cost": 4.708241161390712
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "probability": 0.0012812288000000004,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 3,
+        "processing_cost": 4.708241161390712
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "probability": 0.00044564480000000025,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 3,
+        "processing_cost": 4.708241161390712
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "probability": 0.0009469952000000002,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 3,
+        "processing_cost": 4.708241161390712
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "probability": 0.0108904448,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 7.93517979746452
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "probability": 0.0009469952000000002,
+        "success": true,
+        "selected_success": false,
+        "first_missed_deadline": null,
+        "processing_cost": 7.93517979746452
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "probability": 0.008049459200000001,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 8.87397979746452
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "probability": 0.017105100799999995,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 5,
+        "processing_cost": 8.54997979746452
+      }
+    ],
+    "z": 0.9
+  },
+  {
+    "status": 0,
+    "seconds": 0.0034708490002230974,
+    "variables": 173,
+    "constraints": 395,
+    "matrix_bytes": 19728,
+    "objective": "frontier",
+    "epsilon": 0.1,
+    "penalty": 0.0,
+    "feasible": true,
+    "completed": true,
+    "r": 1.2,
+    "reserve": 0.9,
+    "maximum_physical_residual": 3.3306690738754696e-16,
+    "value": -1.2,
+    "solver_lower_bound": -1.2,
+    "selected_success": 0.9003604991999997,
+    "actual_success": 0.9243843583999997,
+    "processing_cost": 1.468638628069949,
+    "failure_cost": 0.0,
+    "policy_cost": 1.468638628069949,
+    "policy_gap": null,
+    "leaf_records": [
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "probability": 0.6590815231999997,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.145
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "probability": 0.05731143679999999,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.145
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "probability": 0.019934412800000002,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.145
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "probability": 0.042360627199999994,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.145
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "probability": 0.0199344128,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.145
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "probability": 0.0017334272000000003,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.145
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "probability": 0.0147341312,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.145
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "probability": 0.031310028799999993,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.145
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "probability": 0.019934412800000002,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 5,
+        "processing_cost": 2.289399999999999
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "probability": 0.0017334272000000008,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 3.1304050506338825
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "probability": 0.0006029312000000004,
+        "success": true,
+        "selected_success": false,
+        "first_missed_deadline": null,
+        "processing_cost": 3.3973999999999993
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "probability": 0.0012812288000000004,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 3.3973999999999993
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "probability": 0.014734131200000002,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 4.089041161390703
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "probability": 0.0012812288000000004,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 5,
+        "processing_cost": 3.781241161390703
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "probability": 0.010890444800000001,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 4.842241161390703
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "probability": 0.023142195199999997,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 4.842241161390703
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "probability": 0.019934412800000006,
+        "success": true,
+        "selected_success": false,
+        "first_missed_deadline": null,
+        "processing_cost": 3.8930924240491755
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "probability": 0.001733427200000001,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 3.8930924240491755
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "probability": 0.0006029312000000005,
+        "success": true,
+        "selected_success": false,
+        "first_missed_deadline": null,
+        "processing_cost": 3.8930924240491755
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        "probability": 0.0012812288000000006,
+        "success": true,
+        "selected_success": false,
+        "first_missed_deadline": null,
+        "processing_cost": 3.8930924240491755
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "probability": 0.0006029312000000004,
+        "success": true,
+        "selected_success": false,
+        "first_missed_deadline": null,
+        "processing_cost": 5.2059345955666565
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "probability": 5.2428800000000056e-05,
+        "success": true,
+        "selected_success": false,
+        "first_missed_deadline": null,
+        "processing_cost": 5.2059345955666565
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "probability": 0.0004456448000000003,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 5.2059345955666565
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "probability": 0.0009469952000000005,
+        "success": true,
+        "selected_success": false,
+        "first_missed_deadline": null,
+        "processing_cost": 5.2059345955666565
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "probability": 0.014734131200000002,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 2.0184924240491755
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "probability": 0.0012812288000000004,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 2.0184924240491755
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "probability": 0.00044564480000000025,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 2.0184924240491755
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "probability": 0.0009469952000000002,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 2.0184924240491755
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "probability": 0.0108904448,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 2.0184924240491755
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "probability": 0.0009469952000000002,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 2.0184924240491755
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "probability": 0.008049459200000001,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 2.0184924240491755
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "probability": 0.017105100799999995,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 2.0184924240491755
+      }
+    ],
+    "z": 0.9
+  },
+  {
+    "status": 0,
+    "seconds": 0.003877349000049435,
+    "variables": 173,
+    "constraints": 395,
+    "matrix_bytes": 19728,
+    "objective": "frontier",
+    "epsilon": 0.2,
+    "penalty": 0.0,
+    "feasible": true,
+    "completed": true,
+    "r": 1.2,
+    "reserve": 0.9,
+    "maximum_physical_residual": 0.0,
+    "value": -1.2,
+    "solver_lower_bound": -1.2,
+    "selected_success": 0.8133565439999996,
+    "actual_success": 0.8463999999999996,
+    "processing_cost": 1.1400523959492896,
+    "failure_cost": 0.0,
+    "policy_cost": 1.1400523959492896,
+    "policy_gap": null,
+    "leaf_records": [
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "probability": 0.6590815231999997,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.123
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "probability": 0.05731143679999999,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.123
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "probability": 0.019934412800000002,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.123
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "probability": 0.042360627199999994,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.123
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "probability": 0.0199344128,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.123
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "probability": 0.0017334272000000003,
+        "success": true,
+        "selected_success": false,
+        "first_missed_deadline": null,
+        "processing_cost": 1.123
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "probability": 0.0147341312,
+        "success": true,
+        "selected_success": true,
+        "first_missed_deadline": null,
+        "processing_cost": 1.123
+      },
+      {
+        "events": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "probability": 0.031310028799999993,
+        "success": true,
+        "selected_success": false,
+        "first_missed_deadline": null,
+        "processing_cost": 1.123
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "probability": 0.019934412800000002,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 0.946
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "probability": 0.0017334272000000008,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 0.946
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "probability": 0.0006029312000000004,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 0.946
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "probability": 0.0012812288000000004,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 0.946
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "probability": 0.014734131200000002,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 0.946
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "probability": 0.0012812288000000004,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 0.946
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "probability": 0.010890444800000001,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 0.946
+      },
+      {
+        "events": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "probability": 0.023142195199999997,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 0.946
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "probability": 0.019934412800000006,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 1.4989949493661168
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "probability": 0.001733427200000001,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 1.4989949493661168
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "probability": 0.0006029312000000005,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 1.4989949493661168
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        "probability": 0.0012812288000000006,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 1.4989949493661168
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "probability": 0.0006029312000000004,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 1.4989949493661168
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "probability": 5.2428800000000056e-05,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 1.4989949493661168
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "probability": 0.0004456448000000003,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 1.4989949493661168
+      },
+      {
+        "events": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "probability": 0.0009469952000000005,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 1.4989949493661168
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "probability": 0.014734131200000002,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 1.4989949493661168
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "probability": 0.0012812288000000004,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 1.4989949493661168
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "probability": 0.00044564480000000025,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 1.4989949493661168
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "probability": 0.0009469952000000002,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 1.4989949493661168
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "probability": 0.0108904448,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 1.4989949493661168
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "probability": 0.0009469952000000002,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 1.4989949493661168
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "probability": 0.008049459200000001,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 1.4989949493661168
+      },
+      {
+        "events": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "probability": 0.017105100799999995,
+        "success": false,
+        "selected_success": false,
+        "first_missed_deadline": 2,
+        "processing_cost": 1.4989949493661168
+      }
+    ],
+    "z": 0.9
+  }
+]

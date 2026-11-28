@@ -1,0 +1,509 @@
+{
+  "base": [
+    {
+      "id": [
+        "base",
+        "training"
+      ],
+      "release": 0,
+      "deadline": 3,
+      "work": 0.25,
+      "rate": 0.2
+    },
+    {
+      "id": [
+        "base",
+        "batch"
+      ],
+      "release": 0,
+      "deadline": 5,
+      "work": 0.2,
+      "rate": 0.25
+    }
+  ],
+  "specifications": [
+    {
+      "label": "Balanced baseline",
+      "classes": [
+        {
+          "name": "short-window inference",
+          "D": 1,
+          "beta": 0.15,
+          "rate": 0.2,
+          "channels": [
+            0,
+            1
+          ]
+        },
+        {
+          "name": "checkpointable training",
+          "D": 2,
+          "beta": 0.6,
+          "rate": 0.35,
+          "channels": [
+            0,
+            1
+          ]
+        },
+        {
+          "name": "asynchronous batch",
+          "D": 4,
+          "beta": 0.35,
+          "rate": 0.22,
+          "channels": [
+            0,
+            1
+          ]
+        }
+      ],
+      "reserve": 0.4
+    },
+    {
+      "label": "More patient training",
+      "classes": [
+        {
+          "name": "short-window inference",
+          "D": 1,
+          "beta": 0.15,
+          "rate": 0.2,
+          "channels": [
+            0,
+            1
+          ]
+        },
+        {
+          "name": "checkpointable training",
+          "D": 4,
+          "beta": 0.6,
+          "rate": 0.35,
+          "channels": [
+            0,
+            1
+          ]
+        },
+        {
+          "name": "asynchronous batch",
+          "D": 4,
+          "beta": 0.35,
+          "rate": 0.22,
+          "channels": [
+            0,
+            1
+          ]
+        }
+      ],
+      "reserve": 0.4
+    },
+    {
+      "label": "Inference deadline two",
+      "classes": [
+        {
+          "name": "short-window inference",
+          "D": 2,
+          "beta": 0.15,
+          "rate": 0.2,
+          "channels": [
+            0,
+            1
+          ]
+        },
+        {
+          "name": "checkpointable training",
+          "D": 2,
+          "beta": 0.6,
+          "rate": 0.35,
+          "channels": [
+            0,
+            1
+          ]
+        },
+        {
+          "name": "asynchronous batch",
+          "D": 4,
+          "beta": 0.35,
+          "rate": 0.22,
+          "channels": [
+            0,
+            1
+          ]
+        }
+      ],
+      "reserve": 0.4
+    },
+    {
+      "label": "Inference rate limit",
+      "classes": [
+        {
+          "name": "short-window inference",
+          "D": 1,
+          "beta": 0.15,
+          "rate": 0.08,
+          "channels": [
+            0,
+            1
+          ]
+        },
+        {
+          "name": "checkpointable training",
+          "D": 2,
+          "beta": 0.6,
+          "rate": 0.35,
+          "channels": [
+            0,
+            1
+          ]
+        },
+        {
+          "name": "asynchronous batch",
+          "D": 4,
+          "beta": 0.35,
+          "rate": 0.22,
+          "channels": [
+            0,
+            1
+          ]
+        }
+      ],
+      "reserve": 0.4
+    },
+    {
+      "label": "Training overhead 0.80",
+      "classes": [
+        {
+          "name": "short-window inference",
+          "D": 1,
+          "beta": 0.15,
+          "rate": 0.2,
+          "channels": [
+            0,
+            1
+          ]
+        },
+        {
+          "name": "checkpointable training",
+          "D": 2,
+          "beta": 0.9,
+          "rate": 0.35,
+          "channels": [
+            0,
+            1
+          ]
+        },
+        {
+          "name": "asynchronous batch",
+          "D": 4,
+          "beta": 0.35,
+          "rate": 0.22,
+          "channels": [
+            0,
+            1
+          ]
+        }
+      ],
+      "reserve": 0.4
+    },
+    {
+      "label": "Inference local only",
+      "classes": [
+        {
+          "name": "short-window inference",
+          "D": 1,
+          "beta": 0.15,
+          "rate": 0.2,
+          "channels": [
+            0
+          ]
+        },
+        {
+          "name": "checkpointable training",
+          "D": 2,
+          "beta": 0.6,
+          "rate": 0.35,
+          "channels": [
+            0,
+            1
+          ]
+        },
+        {
+          "name": "asynchronous batch",
+          "D": 4,
+          "beta": 0.35,
+          "rate": 0.22,
+          "channels": [
+            0,
+            1
+          ]
+        }
+      ],
+      "reserve": 0.4
+    },
+    {
+      "label": "Training local only",
+      "classes": [
+        {
+          "name": "short-window inference",
+          "D": 1,
+          "beta": 0.15,
+          "rate": 0.2,
+          "channels": [
+            0,
+            1
+          ]
+        },
+        {
+          "name": "checkpointable training",
+          "D": 2,
+          "beta": 0.6,
+          "rate": 0.35,
+          "channels": [
+            0
+          ]
+        },
+        {
+          "name": "asynchronous batch",
+          "D": 4,
+          "beta": 0.35,
+          "rate": 0.22,
+          "channels": [
+            0,
+            1
+          ]
+        }
+      ],
+      "reserve": 0.4
+    },
+    {
+      "label": "Protected rate 0.25",
+      "classes": [
+        {
+          "name": "short-window inference",
+          "D": 1,
+          "beta": 0.15,
+          "rate": 0.2,
+          "channels": [
+            0,
+            1
+          ]
+        },
+        {
+          "name": "checkpointable training",
+          "D": 2,
+          "beta": 0.6,
+          "rate": 0.35,
+          "channels": [
+            0,
+            1
+          ]
+        },
+        {
+          "name": "asynchronous batch",
+          "D": 4,
+          "beta": 0.35,
+          "rate": 0.22,
+          "channels": [
+            0,
+            1
+          ]
+        }
+      ],
+      "reserve": 0.25
+    },
+    {
+      "label": "Protected rate 0.60",
+      "classes": [
+        {
+          "name": "short-window inference",
+          "D": 1,
+          "beta": 0.15,
+          "rate": 0.2,
+          "channels": [
+            0,
+            1
+          ]
+        },
+        {
+          "name": "checkpointable training",
+          "D": 2,
+          "beta": 0.6,
+          "rate": 0.35,
+          "channels": [
+            0,
+            1
+          ]
+        },
+        {
+          "name": "asynchronous batch",
+          "D": 4,
+          "beta": 0.35,
+          "rate": 0.22,
+          "channels": [
+            0,
+            1
+          ]
+        }
+      ],
+      "reserve": 0.6
+    },
+    {
+      "label": "Urgent mix",
+      "classes": [
+        {
+          "name": "short-window inference",
+          "D": 1,
+          "beta": 0.6,
+          "rate": 0.75,
+          "channels": [
+            0,
+            1
+          ]
+        },
+        {
+          "name": "checkpointable training",
+          "D": 3,
+          "beta": 0.3,
+          "rate": 0.35,
+          "channels": [
+            0,
+            1
+          ]
+        },
+        {
+          "name": "asynchronous batch",
+          "D": 4,
+          "beta": 0.15,
+          "rate": 0.22,
+          "channels": [
+            0,
+            1
+          ]
+        }
+      ],
+      "reserve": 0.4
+    },
+    {
+      "label": "Urgent mix patient training",
+      "classes": [
+        {
+          "name": "short-window inference",
+          "D": 1,
+          "beta": 0.6,
+          "rate": 0.75,
+          "channels": [
+            0,
+            1
+          ]
+        },
+        {
+          "name": "checkpointable training",
+          "D": 4,
+          "beta": 0.3,
+          "rate": 0.35,
+          "channels": [
+            0,
+            1
+          ]
+        },
+        {
+          "name": "asynchronous batch",
+          "D": 4,
+          "beta": 0.15,
+          "rate": 0.22,
+          "channels": [
+            0,
+            1
+          ]
+        }
+      ],
+      "reserve": 0.4
+    },
+    {
+      "label": "Urgent mix inference slack",
+      "classes": [
+        {
+          "name": "short-window inference",
+          "D": 2,
+          "beta": 0.6,
+          "rate": 0.75,
+          "channels": [
+            0,
+            1
+          ]
+        },
+        {
+          "name": "checkpointable training",
+          "D": 3,
+          "beta": 0.3,
+          "rate": 0.35,
+          "channels": [
+            0,
+            1
+          ]
+        },
+        {
+          "name": "asynchronous batch",
+          "D": 4,
+          "beta": 0.15,
+          "rate": 0.22,
+          "channels": [
+            0,
+            1
+          ]
+        }
+      ],
+      "reserve": 0.4
+    },
+    {
+      "label": "Urgent mix local inference",
+      "classes": [
+        {
+          "name": "short-window inference",
+          "D": 1,
+          "beta": 0.6,
+          "rate": 0.75,
+          "channels": [
+            0
+          ]
+        },
+        {
+          "name": "checkpointable training",
+          "D": 4,
+          "beta": 0.3,
+          "rate": 0.35,
+          "channels": [
+            0,
+            1
+          ]
+        },
+        {
+          "name": "asynchronous batch",
+          "D": 4,
+          "beta": 0.15,
+          "rate": 0.22,
+          "channels": [
+            0,
+            1
+          ]
+        }
+      ],
+      "reserve": 0.4
+    }
+  ],
+  "current": 1,
+  "h": 1.2,
+  "T": 2,
+  "H": 6,
+  "epsilon": 0.1,
+  "rmax": 1.2,
+  "r_ref": 0.6,
+  "penalty": 2.0,
+  "P": [
+    [
+      0.9199999999999999,
+      0.08000000000000002
+    ],
+    [
+      0.32000000000000006,
+      0.6799999999999999
+    ]
+  ]
+}

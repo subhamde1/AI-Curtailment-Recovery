@@ -1,0 +1,7 @@
+{
+  "max_pair_rate": 0.5,
+  "local_normal_cap": 1.2,
+  "protected_cap": 1.6,
+  "price_domain": "nonnegative resource multipliers",
+  "outcome": "two-job grouping has no resource coupling; separable optima are jointly feasible"
+}

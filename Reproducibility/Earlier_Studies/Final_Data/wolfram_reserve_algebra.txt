@@ -1,0 +1,4 @@
+Wolfram Language exact evaluation, 8 October 2026
+Code: {Reduce[0 <= z <= 1/10 && (4/5-z)+(3/10-2 z)<=1+z,z,Reals], (4/5+4/5-1-1/2)/4, Max[4/5-1/40,3/10-2/40], (4/5-1/40)+(3/10-2/40)-(1+1/40)}
+Output: {1/40 <= z <= 1/10, 1/40, 31/40, 0}
+The output checks arithmetic; Proposition 5 contains the proof.

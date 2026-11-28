@@ -1,0 +1,1182 @@
+{
+  "statements": {
+    "theorem15c": {
+      "old": "15c",
+      "new": "1",
+      "kind": "theorem"
+    },
+    "corollary-service-ranges": {
+      "old": "1",
+      "new": "1",
+      "kind": "corollary"
+    },
+    "theorem15a": {
+      "old": "15a",
+      "new": "2",
+      "kind": "theorem"
+    },
+    "theorem13b": {
+      "old": "13b",
+      "new": "3",
+      "kind": "theorem"
+    },
+    "theorem13c": {
+      "old": "13c",
+      "new": "4",
+      "kind": "theorem"
+    },
+    "theorem1": {
+      "old": "1",
+      "new": "5",
+      "kind": "theorem"
+    },
+    "theorem2": {
+      "old": "2",
+      "new": "6",
+      "kind": "theorem"
+    },
+    "theorem3": {
+      "old": "3",
+      "new": "7",
+      "kind": "theorem"
+    },
+    "theorem4": {
+      "old": "4",
+      "new": "8",
+      "kind": "theorem"
+    },
+    "theorem5": {
+      "old": "5",
+      "new": "9",
+      "kind": "theorem"
+    },
+    "corollary5a": {
+      "old": "5a",
+      "new": "2",
+      "kind": "corollary"
+    },
+    "proposition1": {
+      "old": "1",
+      "new": "1",
+      "kind": "proposition"
+    },
+    "proposition2": {
+      "old": "2",
+      "new": "2",
+      "kind": "proposition"
+    },
+    "theorem6": {
+      "old": "6",
+      "new": "10",
+      "kind": "theorem"
+    },
+    "theorem7": {
+      "old": "7",
+      "new": "11",
+      "kind": "theorem"
+    },
+    "theorem8": {
+      "old": "8",
+      "new": "12",
+      "kind": "theorem"
+    },
+    "proposition3": {
+      "old": "3",
+      "new": "3",
+      "kind": "proposition"
+    },
+    "theorem9": {
+      "old": "9",
+      "new": "13",
+      "kind": "theorem"
+    },
+    "theorem10": {
+      "old": "10",
+      "new": "14",
+      "kind": "theorem"
+    },
+    "theorem11": {
+      "old": "11",
+      "new": "15",
+      "kind": "theorem"
+    },
+    "theorem11a": {
+      "old": "11a",
+      "new": "16",
+      "kind": "theorem"
+    },
+    "theorem12": {
+      "old": "12",
+      "new": "17",
+      "kind": "theorem"
+    },
+    "theorem12a": {
+      "old": "12a",
+      "new": "18",
+      "kind": "theorem"
+    },
+    "theorem13": {
+      "old": "13",
+      "new": "19",
+      "kind": "theorem"
+    },
+    "proposition5": {
+      "old": "5",
+      "new": "4",
+      "kind": "proposition"
+    },
+    "theorem13a": {
+      "old": "13a",
+      "new": "20",
+      "kind": "theorem"
+    },
+    "theorem14": {
+      "old": "14",
+      "new": "21",
+      "kind": "theorem"
+    },
+    "theorem15": {
+      "old": "15",
+      "new": "22",
+      "kind": "theorem"
+    },
+    "theorem15b": {
+      "old": "15b",
+      "new": "23",
+      "kind": "theorem"
+    },
+    "theorem16": {
+      "old": "16",
+      "new": "24",
+      "kind": "theorem"
+    },
+    "theorem16a": {
+      "old": "16a",
+      "new": "25",
+      "kind": "theorem"
+    },
+    "corollary16b": {
+      "old": "16b",
+      "new": "3",
+      "kind": "corollary"
+    },
+    "theorem17": {
+      "old": "17",
+      "new": "26",
+      "kind": "theorem"
+    },
+    "theorem17a": {
+      "old": "17a",
+      "new": "27",
+      "kind": "theorem"
+    },
+    "proposition6": {
+      "old": "6",
+      "new": "5",
+      "kind": "proposition"
+    },
+    "theorem18": {
+      "old": "18",
+      "new": "28",
+      "kind": "theorem"
+    },
+    "theorem18a": {
+      "old": "18a",
+      "new": "29",
+      "kind": "theorem"
+    },
+    "theorem18b": {
+      "old": "18b",
+      "new": "30",
+      "kind": "theorem"
+    },
+    "theorem18c": {
+      "old": "18c",
+      "new": "31",
+      "kind": "theorem"
+    },
+    "proposition4": {
+      "old": "4",
+      "new": "6",
+      "kind": "proposition"
+    }
+  },
+  "tables": {
+    "table2": {
+      "old": "2",
+      "new": "1"
+    },
+    "table42": {
+      "old": "42",
+      "new": "2"
+    },
+    "table44": {
+      "old": "44",
+      "new": "3"
+    },
+    "table3": {
+      "old": "3",
+      "new": "4"
+    },
+    "table4": {
+      "old": "4",
+      "new": "5"
+    },
+    "table5": {
+      "old": "5",
+      "new": "6"
+    },
+    "table6": {
+      "old": "6",
+      "new": "7"
+    },
+    "table7": {
+      "old": "7",
+      "new": "8"
+    },
+    "table8": {
+      "old": "8",
+      "new": "9"
+    },
+    "table9": {
+      "old": "9",
+      "new": "10"
+    },
+    "table10": {
+      "old": "10",
+      "new": "11"
+    },
+    "table11": {
+      "old": "11",
+      "new": "12"
+    },
+    "table12": {
+      "old": "12",
+      "new": "13"
+    },
+    "table13": {
+      "old": "13",
+      "new": "14"
+    },
+    "table14": {
+      "old": "14",
+      "new": "15"
+    },
+    "table15": {
+      "old": "15",
+      "new": "16"
+    },
+    "table16": {
+      "old": "16",
+      "new": "17"
+    },
+    "table17": {
+      "old": "17",
+      "new": "18"
+    },
+    "table18": {
+      "old": "18",
+      "new": "19"
+    },
+    "table19": {
+      "old": "19",
+      "new": "20"
+    },
+    "table20": {
+      "old": "20",
+      "new": "21"
+    },
+    "table21": {
+      "old": "21",
+      "new": "22"
+    },
+    "table22": {
+      "old": "22",
+      "new": "23"
+    },
+    "table23": {
+      "old": "23",
+      "new": "24"
+    },
+    "table24": {
+      "old": "24",
+      "new": "25"
+    },
+    "table25": {
+      "old": "25",
+      "new": "26"
+    },
+    "table27": {
+      "old": "27",
+      "new": "27"
+    },
+    "table28": {
+      "old": "28",
+      "new": "28"
+    },
+    "table28a": {
+      "old": "28a",
+      "new": "29"
+    },
+    "table29": {
+      "old": "29",
+      "new": "30"
+    },
+    "table30": {
+      "old": "30",
+      "new": "31"
+    },
+    "table31": {
+      "old": "31",
+      "new": "32"
+    },
+    "table33": {
+      "old": "33",
+      "new": "33"
+    },
+    "table34": {
+      "old": "34",
+      "new": "34"
+    },
+    "table35": {
+      "old": "35",
+      "new": "35"
+    },
+    "table36": {
+      "old": "36",
+      "new": "36"
+    },
+    "table37": {
+      "old": "37",
+      "new": "37"
+    },
+    "table39": {
+      "old": "39",
+      "new": "38"
+    },
+    "table40": {
+      "old": "40",
+      "new": "39"
+    },
+    "table40a": {
+      "old": "40a",
+      "new": "40"
+    },
+    "table41": {
+      "old": "41",
+      "new": "41"
+    },
+    "table43": {
+      "old": "43",
+      "new": "42"
+    },
+    "table32": {
+      "old": "32",
+      "new": "43"
+    },
+    "table26": {
+      "old": "26",
+      "new": "44"
+    },
+    "table38": {
+      "old": "38",
+      "new": "45"
+    },
+    "table45": {
+      "old": "45",
+      "new": "46"
+    }
+  },
+  "equations": {
+    "eqP1": {
+      "old": "P1",
+      "new": "1"
+    },
+    "eq1": {
+      "old": "1",
+      "new": "2"
+    },
+    "eq2": {
+      "old": "2",
+      "new": "3"
+    },
+    "eq3": {
+      "old": "3",
+      "new": "4"
+    },
+    "eq4": {
+      "old": "4",
+      "new": "5"
+    },
+    "eq5": {
+      "old": "5",
+      "new": "6"
+    },
+    "eq6": {
+      "old": "6",
+      "new": "7"
+    },
+    "eq7": {
+      "old": "7",
+      "new": "8"
+    },
+    "eqM1": {
+      "old": "M1",
+      "new": "9"
+    },
+    "eqM2": {
+      "old": "M2",
+      "new": "10"
+    },
+    "eqM3": {
+      "old": "M3",
+      "new": "11"
+    },
+    "eqV16": {
+      "old": "V16",
+      "new": "12"
+    },
+    "eqV17": {
+      "old": "V17",
+      "new": "13"
+    },
+    "eqV18": {
+      "old": "V18",
+      "new": "14"
+    },
+    "eqV19": {
+      "old": "V19",
+      "new": "15"
+    },
+    "eqV20": {
+      "old": "V20",
+      "new": "16"
+    },
+    "eqV21": {
+      "old": "V21",
+      "new": "17"
+    },
+    "eqV22": {
+      "old": "V22",
+      "new": "18"
+    },
+    "eq-service-range-inputs": {
+      "old": "C1",
+      "new": "19"
+    },
+    "eq-service-ranges": {
+      "old": "C2",
+      "new": "20"
+    },
+    "eq-service-range-split": {
+      "old": "C3",
+      "new": "21"
+    },
+    "eqV4": {
+      "old": "V4",
+      "new": "22"
+    },
+    "eqV5": {
+      "old": "V5",
+      "new": "23"
+    },
+    "eqV15": {
+      "old": "V15",
+      "new": "24"
+    },
+    "eqW1": {
+      "old": "W1",
+      "new": "25"
+    },
+    "eqW2": {
+      "old": "W2",
+      "new": "26"
+    },
+    "eqW3": {
+      "old": "W3",
+      "new": "27"
+    },
+    "eq8": {
+      "old": "8",
+      "new": "28"
+    },
+    "eq9": {
+      "old": "9",
+      "new": "29"
+    },
+    "eq10": {
+      "old": "10",
+      "new": "30"
+    },
+    "eq11": {
+      "old": "11",
+      "new": "31"
+    },
+    "eq12": {
+      "old": "12",
+      "new": "32"
+    },
+    "eq13": {
+      "old": "13",
+      "new": "33"
+    },
+    "eq14": {
+      "old": "14",
+      "new": "34"
+    },
+    "eq15": {
+      "old": "15",
+      "new": "35"
+    },
+    "eq17": {
+      "old": "17",
+      "new": "36"
+    },
+    "eq18": {
+      "old": "18",
+      "new": "37"
+    },
+    "eq19": {
+      "old": "19",
+      "new": "38"
+    },
+    "eq20": {
+      "old": "20",
+      "new": "39"
+    },
+    "eq21a": {
+      "old": "21a",
+      "new": "40"
+    },
+    "eq21b": {
+      "old": "21b",
+      "new": "41"
+    },
+    "eq22": {
+      "old": "22",
+      "new": "42"
+    },
+    "eqR1": {
+      "old": "R1",
+      "new": "43"
+    },
+    "eqR2": {
+      "old": "R2",
+      "new": "44"
+    },
+    "eqR3": {
+      "old": "R3",
+      "new": "45"
+    },
+    "eqR4": {
+      "old": "R4",
+      "new": "46"
+    },
+    "eq23": {
+      "old": "23",
+      "new": "47"
+    },
+    "eq24": {
+      "old": "24",
+      "new": "48"
+    },
+    "eq25": {
+      "old": "25",
+      "new": "49"
+    },
+    "eq26": {
+      "old": "26",
+      "new": "50"
+    },
+    "eq27": {
+      "old": "27",
+      "new": "51"
+    },
+    "eq28": {
+      "old": "28",
+      "new": "52"
+    },
+    "eq29": {
+      "old": "29",
+      "new": "53"
+    },
+    "eq30": {
+      "old": "30",
+      "new": "54"
+    },
+    "eq31": {
+      "old": "31",
+      "new": "55"
+    },
+    "eq32": {
+      "old": "32",
+      "new": "56"
+    },
+    "eq33": {
+      "old": "33",
+      "new": "57"
+    },
+    "eq34": {
+      "old": "34",
+      "new": "58"
+    },
+    "eq35": {
+      "old": "35",
+      "new": "59"
+    },
+    "eq36": {
+      "old": "36",
+      "new": "60"
+    },
+    "eq37": {
+      "old": "37",
+      "new": "61"
+    },
+    "eq38": {
+      "old": "38",
+      "new": "62"
+    },
+    "eq39": {
+      "old": "39",
+      "new": "63"
+    },
+    "eq40": {
+      "old": "40",
+      "new": "64"
+    },
+    "eq41": {
+      "old": "41",
+      "new": "65"
+    },
+    "eq42": {
+      "old": "42",
+      "new": "66"
+    },
+    "eq43": {
+      "old": "43",
+      "new": "67"
+    },
+    "eq44": {
+      "old": "44",
+      "new": "68"
+    },
+    "eq45": {
+      "old": "45",
+      "new": "69"
+    },
+    "eq46": {
+      "old": "46",
+      "new": "70"
+    },
+    "eqS1": {
+      "old": "S1",
+      "new": "71"
+    },
+    "eqS2": {
+      "old": "S2",
+      "new": "72"
+    },
+    "eqS3": {
+      "old": "S3",
+      "new": "73"
+    },
+    "eqS4": {
+      "old": "S4",
+      "new": "74"
+    },
+    "eqS5": {
+      "old": "S5",
+      "new": "75"
+    },
+    "eqS6": {
+      "old": "S6",
+      "new": "76"
+    },
+    "eqS7": {
+      "old": "S7",
+      "new": "77"
+    },
+    "eqR5": {
+      "old": "R5",
+      "new": "78"
+    },
+    "eqR7": {
+      "old": "R7",
+      "new": "79"
+    },
+    "eqR8": {
+      "old": "R8",
+      "new": "80"
+    },
+    "eqS8": {
+      "old": "S8",
+      "new": "81"
+    },
+    "eqS9": {
+      "old": "S9",
+      "new": "82"
+    },
+    "eqR9": {
+      "old": "R9",
+      "new": "83"
+    },
+    "eqS10": {
+      "old": "S10",
+      "new": "84"
+    },
+    "eqS11": {
+      "old": "S11",
+      "new": "85"
+    },
+    "eqS12": {
+      "old": "S12",
+      "new": "86"
+    },
+    "eqS13": {
+      "old": "S13",
+      "new": "87"
+    },
+    "eqR19": {
+      "old": "R19",
+      "new": "88"
+    },
+    "eqR20": {
+      "old": "R20",
+      "new": "89"
+    },
+    "eqR21": {
+      "old": "R21",
+      "new": "90"
+    },
+    "eqR22": {
+      "old": "R22",
+      "new": "91"
+    },
+    "eqR23": {
+      "old": "R23",
+      "new": "92"
+    },
+    "eqV1": {
+      "old": "V1",
+      "new": "93"
+    },
+    "eqV2": {
+      "old": "V2",
+      "new": "94"
+    },
+    "eqV3": {
+      "old": "V3",
+      "new": "95"
+    },
+    "eqS14": {
+      "old": "S14",
+      "new": "96"
+    },
+    "eqO1": {
+      "old": "O1",
+      "new": "97"
+    },
+    "eqO2": {
+      "old": "O2",
+      "new": "98"
+    },
+    "eqO3": {
+      "old": "O3",
+      "new": "99"
+    },
+    "eqO2a": {
+      "old": "O2a",
+      "new": "100"
+    },
+    "eqR24": {
+      "old": "R24",
+      "new": "101"
+    },
+    "eqV6": {
+      "old": "V6",
+      "new": "102"
+    },
+    "eqV7": {
+      "old": "V7",
+      "new": "103"
+    },
+    "eqV8": {
+      "old": "V8",
+      "new": "104"
+    },
+    "eqV9": {
+      "old": "V9",
+      "new": "105"
+    },
+    "eqO4": {
+      "old": "O4",
+      "new": "106"
+    },
+    "eqO5": {
+      "old": "O5",
+      "new": "107"
+    },
+    "eqO6": {
+      "old": "O6",
+      "new": "108"
+    },
+    "eqR10": {
+      "old": "R10",
+      "new": "109"
+    },
+    "eqR11": {
+      "old": "R11",
+      "new": "110"
+    },
+    "eqO7": {
+      "old": "O7",
+      "new": "111"
+    },
+    "eqO8": {
+      "old": "O8",
+      "new": "112"
+    },
+    "eqO9": {
+      "old": "O9",
+      "new": "113"
+    },
+    "eqR12": {
+      "old": "R12",
+      "new": "114"
+    },
+    "eqR13": {
+      "old": "R13",
+      "new": "115"
+    },
+    "eqR14": {
+      "old": "R14",
+      "new": "116"
+    },
+    "eqO10": {
+      "old": "O10",
+      "new": "117"
+    },
+    "eqO11": {
+      "old": "O11",
+      "new": "118"
+    },
+    "eqR15": {
+      "old": "R15",
+      "new": "119"
+    },
+    "eqR16": {
+      "old": "R16",
+      "new": "120"
+    },
+    "eqR17": {
+      "old": "R17",
+      "new": "121"
+    },
+    "eqR18": {
+      "old": "R18",
+      "new": "122"
+    },
+    "eqV10": {
+      "old": "V10",
+      "new": "123"
+    },
+    "eqV11": {
+      "old": "V11",
+      "new": "124"
+    },
+    "eqV23": {
+      "old": "V23",
+      "new": "125"
+    },
+    "eqO12": {
+      "old": "O12",
+      "new": "126"
+    },
+    "eqO13": {
+      "old": "O13",
+      "new": "127"
+    },
+    "eqO14": {
+      "old": "O14",
+      "new": "128"
+    },
+    "eq47": {
+      "old": "47",
+      "new": "129"
+    },
+    "eq48": {
+      "old": "48",
+      "new": "130"
+    },
+    "eq49": {
+      "old": "49",
+      "new": "131"
+    },
+    "eqN1": {
+      "old": "N1",
+      "new": "132"
+    },
+    "eqV12": {
+      "old": "V12",
+      "new": "133"
+    },
+    "eqV13": {
+      "old": "V13",
+      "new": "134"
+    },
+    "eqV14": {
+      "old": "V14",
+      "new": "135"
+    },
+    "eqA1": {
+      "old": "A1",
+      "new": "136"
+    },
+    "eqB1": {
+      "old": "B1",
+      "new": "137"
+    },
+    "eqC1": {
+      "old": "C1",
+      "new": "138"
+    },
+    "eqC2": {
+      "old": "C2",
+      "new": "139"
+    },
+    "eqD1": {
+      "old": "D1",
+      "new": "140"
+    },
+    "eqD2": {
+      "old": "D2",
+      "new": "141"
+    },
+    "eqD3": {
+      "old": "D3",
+      "new": "142"
+    },
+    "eqD4": {
+      "old": "D4",
+      "new": "143"
+    },
+    "eqD5": {
+      "old": "D5",
+      "new": "144"
+    },
+    "eqE1": {
+      "old": "E1",
+      "new": "145"
+    },
+    "eqE2": {
+      "old": "E2",
+      "new": "146"
+    },
+    "eqE3": {
+      "old": "E3",
+      "new": "147"
+    },
+    "eqE4": {
+      "old": "E4",
+      "new": "148"
+    },
+    "eqF1": {
+      "old": "F1",
+      "new": "149"
+    },
+    "eqF2": {
+      "old": "F2",
+      "new": "150"
+    },
+    "eqF3": {
+      "old": "F3",
+      "new": "151"
+    },
+    "eqG1": {
+      "old": "G1",
+      "new": "152"
+    },
+    "eqG2": {
+      "old": "G2",
+      "new": "153"
+    },
+    "eqG3": {
+      "old": "G3",
+      "new": "154"
+    },
+    "eqI1": {
+      "old": "I1",
+      "new": "155"
+    },
+    "eqV24": {
+      "old": "V24",
+      "new": "156"
+    },
+    "eqV25": {
+      "old": "V25",
+      "new": "157"
+    },
+    "eqV26": {
+      "old": "V26",
+      "new": "158"
+    },
+    "eqW4": {
+      "old": "W4",
+      "new": "159"
+    },
+    "eqW5": {
+      "old": "W5",
+      "new": "160"
+    },
+    "eqW6": {
+      "old": "W6",
+      "new": "161"
+    },
+    "eq16": {
+      "old": "16",
+      "new": "S16"
+    },
+    "eqS7a": {
+      "old": "S7a",
+      "new": "S7a"
+    },
+    "eqR6": {
+      "old": "R6",
+      "new": "R6"
+    },
+    "eqS18": {
+      "old": "S18",
+      "new": "S18"
+    },
+    "eq-adaptive-propagation": {
+      "old": null,
+      "new": "116a"
+    },
+    "eq-adaptive-cost": {
+      "old": null,
+      "new": "116b"
+    }
+  },
+  "figures": {
+    "figure28": {
+      "old": "28",
+      "new": "1"
+    },
+    "figure30": {
+      "old": "30",
+      "new": "2"
+    },
+    "figure1": {
+      "old": "1",
+      "new": "3"
+    },
+    "figure2": {
+      "old": "2",
+      "new": "4"
+    },
+    "figure3": {
+      "old": "3",
+      "new": "5"
+    },
+    "figure4": {
+      "old": "4",
+      "new": "6"
+    },
+    "figure5": {
+      "old": "5",
+      "new": "7"
+    },
+    "figure6": {
+      "old": "6",
+      "new": "8"
+    },
+    "figure7": {
+      "old": "7",
+      "new": "9"
+    },
+    "figure8": {
+      "old": "8",
+      "new": "10"
+    },
+    "figure9": {
+      "old": "9",
+      "new": "11"
+    },
+    "figure10": {
+      "old": "10",
+      "new": "12"
+    },
+    "figure11": {
+      "old": "11",
+      "new": "13"
+    },
+    "figure12": {
+      "old": "12",
+      "new": "14"
+    },
+    "figure13": {
+      "old": "13",
+      "new": "15"
+    },
+    "figure14": {
+      "old": "14",
+      "new": "16"
+    },
+    "figure15": {
+      "old": "15",
+      "new": "17"
+    },
+    "figure16": {
+      "old": "16",
+      "new": "18"
+    },
+    "figure17": {
+      "old": "17",
+      "new": "19"
+    },
+    "figure18": {
+      "old": "18",
+      "new": "20"
+    },
+    "figure19": {
+      "old": "19",
+      "new": "21"
+    },
+    "figure20": {
+      "old": "20",
+      "new": "22"
+    },
+    "figure22": {
+      "old": "22",
+      "new": "23"
+    },
+    "figure23": {
+      "old": "23",
+      "new": "24"
+    },
+    "figure24": {
+      "old": "24",
+      "new": "25"
+    },
+    "figure25": {
+      "old": "25",
+      "new": "26"
+    },
+    "figure26": {
+      "old": "26",
+      "new": "27"
+    },
+    "figure27": {
+      "old": "27",
+      "new": "28"
+    },
+    "figure29": {
+      "old": "29",
+      "new": "29"
+    },
+    "figure21": {
+      "old": "21",
+      "new": "30"
+    }
+  }
+}

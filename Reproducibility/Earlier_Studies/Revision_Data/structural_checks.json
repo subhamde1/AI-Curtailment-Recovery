@@ -1,0 +1,35 @@
+{
+  "cases": 240,
+  "maximum_objective_error": 4.440892098500626e-16,
+  "comparative_statics_checks": 960,
+  "edf_counterexample": {
+    "capacity": [
+      1,
+      1,
+      1
+    ],
+    "work": [
+      1,
+      1.5
+    ],
+    "rate": [
+      1,
+      0.5
+    ],
+    "deadlines": [
+      2,
+      3
+    ],
+    "EDF_missed_B": 0.5,
+    "feasible_A": [
+      0.5,
+      0.5,
+      0
+    ],
+    "feasible_B": [
+      0.5,
+      0.5,
+      0.5
+    ]
+  }
+}

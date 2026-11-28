@@ -1,0 +1,506 @@
+[
+  {
+    "T": 4,
+    "D": 2,
+    "initial_state": 0,
+    "z": 0.0,
+    "debt": [
+      0.0,
+      0.0
+    ],
+    "profile": "empty",
+    "zero_failure": 0.0,
+    "frontier": 0.0
+  },
+  {
+    "T": 4,
+    "D": 2,
+    "initial_state": 0,
+    "z": 0.0,
+    "debt": [
+      0.25,
+      0.0
+    ],
+    "profile": "due_now",
+    "zero_failure": 0.0,
+    "frontier": 0.0
+  },
+  {
+    "T": 4,
+    "D": 2,
+    "initial_state": 0,
+    "z": 0.0,
+    "debt": [
+      0.0,
+      0.25
+    ],
+    "profile": "due_end",
+    "zero_failure": 0.0,
+    "frontier": 0.0
+  },
+  {
+    "T": 4,
+    "D": 2,
+    "initial_state": 0,
+    "z": 0.1,
+    "debt": [
+      0.0,
+      0.0
+    ],
+    "profile": "empty",
+    "zero_failure": 0.0,
+    "frontier": 0.2
+  },
+  {
+    "T": 4,
+    "D": 2,
+    "initial_state": 0,
+    "z": 0.1,
+    "debt": [
+      0.25,
+      0.0
+    ],
+    "profile": "due_now",
+    "zero_failure": 0.0,
+    "frontier": 0.2
+  },
+  {
+    "T": 4,
+    "D": 2,
+    "initial_state": 0,
+    "z": 0.1,
+    "debt": [
+      0.0,
+      0.25
+    ],
+    "profile": "due_end",
+    "zero_failure": 0.0,
+    "frontier": 0.2
+  },
+  {
+    "T": 4,
+    "D": 2,
+    "initial_state": 0,
+    "z": 0.3,
+    "debt": [
+      0.0,
+      0.0
+    ],
+    "profile": "empty",
+    "zero_failure": 0.0,
+    "frontier": 0.6
+  },
+  {
+    "T": 4,
+    "D": 2,
+    "initial_state": 0,
+    "z": 0.3,
+    "debt": [
+      0.25,
+      0.0
+    ],
+    "profile": "due_now",
+    "zero_failure": 0.0,
+    "frontier": 0.6
+  },
+  {
+    "T": 4,
+    "D": 2,
+    "initial_state": 0,
+    "z": 0.3,
+    "debt": [
+      0.0,
+      0.25
+    ],
+    "profile": "due_end",
+    "zero_failure": 0.0,
+    "frontier": 0.6
+  },
+  {
+    "T": 4,
+    "D": 2,
+    "initial_state": 1,
+    "z": 0.0,
+    "debt": [
+      0.0,
+      0.0
+    ],
+    "profile": "empty",
+    "zero_failure": 0.0,
+    "frontier": 0.0
+  },
+  {
+    "T": 4,
+    "D": 2,
+    "initial_state": 1,
+    "z": 0.0,
+    "debt": [
+      0.25,
+      0.0
+    ],
+    "profile": "due_now",
+    "zero_failure": 0.9999999999999999,
+    "frontier": null
+  },
+  {
+    "T": 4,
+    "D": 2,
+    "initial_state": 1,
+    "z": 0.0,
+    "debt": [
+      0.0,
+      0.25
+    ],
+    "profile": "due_end",
+    "zero_failure": 0.6799999999999999,
+    "frontier": null
+  },
+  {
+    "T": 4,
+    "D": 2,
+    "initial_state": 1,
+    "z": 0.1,
+    "debt": [
+      0.0,
+      0.0
+    ],
+    "profile": "empty",
+    "zero_failure": 0.0,
+    "frontier": 0.125
+  },
+  {
+    "T": 4,
+    "D": 2,
+    "initial_state": 1,
+    "z": 0.1,
+    "debt": [
+      0.25,
+      0.0
+    ],
+    "profile": "due_now",
+    "zero_failure": 0.9999999999999999,
+    "frontier": null
+  },
+  {
+    "T": 4,
+    "D": 2,
+    "initial_state": 1,
+    "z": 0.1,
+    "debt": [
+      0.0,
+      0.25
+    ],
+    "profile": "due_end",
+    "zero_failure": 0.6799999999999999,
+    "frontier": null
+  },
+  {
+    "T": 4,
+    "D": 2,
+    "initial_state": 1,
+    "z": 0.3,
+    "debt": [
+      0.0,
+      0.0
+    ],
+    "profile": "empty",
+    "zero_failure": 0.0,
+    "frontier": 0.375
+  },
+  {
+    "T": 4,
+    "D": 2,
+    "initial_state": 1,
+    "z": 0.3,
+    "debt": [
+      0.25,
+      0.0
+    ],
+    "profile": "due_now",
+    "zero_failure": 0.0,
+    "frontier": 0.375
+  },
+  {
+    "T": 4,
+    "D": 2,
+    "initial_state": 1,
+    "z": 0.3,
+    "debt": [
+      0.0,
+      0.25
+    ],
+    "profile": "due_end",
+    "zero_failure": 0.0,
+    "frontier": 0.375
+  },
+  {
+    "T": 4,
+    "D": 4,
+    "initial_state": 0,
+    "z": 0.0,
+    "debt": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "profile": "empty",
+    "zero_failure": 0.0,
+    "frontier": 1.5
+  },
+  {
+    "T": 4,
+    "D": 4,
+    "initial_state": 0,
+    "z": 0.0,
+    "debt": [
+      0.25,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "profile": "due_now",
+    "zero_failure": 0.0,
+    "frontier": 1.5
+  },
+  {
+    "T": 4,
+    "D": 4,
+    "initial_state": 0,
+    "z": 0.0,
+    "debt": [
+      0.0,
+      0.0,
+      0.0,
+      0.25
+    ],
+    "profile": "due_end",
+    "zero_failure": 0.0,
+    "frontier": 1.5
+  },
+  {
+    "T": 4,
+    "D": 4,
+    "initial_state": 0,
+    "z": 0.1,
+    "debt": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "profile": "empty",
+    "zero_failure": 0.0,
+    "frontier": 1.75
+  },
+  {
+    "T": 4,
+    "D": 4,
+    "initial_state": 0,
+    "z": 0.1,
+    "debt": [
+      0.25,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "profile": "due_now",
+    "zero_failure": 0.0,
+    "frontier": 1.75
+  },
+  {
+    "T": 4,
+    "D": 4,
+    "initial_state": 0,
+    "z": 0.1,
+    "debt": [
+      0.0,
+      0.0,
+      0.0,
+      0.25
+    ],
+    "profile": "due_end",
+    "zero_failure": 0.0,
+    "frontier": 1.75
+  },
+  {
+    "T": 4,
+    "D": 4,
+    "initial_state": 0,
+    "z": 0.3,
+    "debt": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "profile": "empty",
+    "zero_failure": 0.0,
+    "frontier": 2.0
+  },
+  {
+    "T": 4,
+    "D": 4,
+    "initial_state": 0,
+    "z": 0.3,
+    "debt": [
+      0.25,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "profile": "due_now",
+    "zero_failure": 0.0,
+    "frontier": 2.0
+  },
+  {
+    "T": 4,
+    "D": 4,
+    "initial_state": 0,
+    "z": 0.3,
+    "debt": [
+      0.0,
+      0.0,
+      0.0,
+      0.25
+    ],
+    "profile": "due_end",
+    "zero_failure": 0.0,
+    "frontier": 2.0
+  },
+  {
+    "T": 4,
+    "D": 4,
+    "initial_state": 1,
+    "z": 0.0,
+    "debt": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "profile": "empty",
+    "zero_failure": 0.0,
+    "frontier": 0.0
+  },
+  {
+    "T": 4,
+    "D": 4,
+    "initial_state": 1,
+    "z": 0.0,
+    "debt": [
+      0.25,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "profile": "due_now",
+    "zero_failure": 0.9999999999999998,
+    "frontier": null
+  },
+  {
+    "T": 4,
+    "D": 4,
+    "initial_state": 1,
+    "z": 0.0,
+    "debt": [
+      0.0,
+      0.0,
+      0.0,
+      0.25
+    ],
+    "profile": "due_end",
+    "zero_failure": 0.31443199999999993,
+    "frontier": null
+  },
+  {
+    "T": 4,
+    "D": 4,
+    "initial_state": 1,
+    "z": 0.1,
+    "debt": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "profile": "empty",
+    "zero_failure": 0.0,
+    "frontier": 0.25
+  },
+  {
+    "T": 4,
+    "D": 4,
+    "initial_state": 1,
+    "z": 0.1,
+    "debt": [
+      0.25,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "profile": "due_now",
+    "zero_failure": 0.9999999999999998,
+    "frontier": null
+  },
+  {
+    "T": 4,
+    "D": 4,
+    "initial_state": 1,
+    "z": 0.1,
+    "debt": [
+      0.0,
+      0.0,
+      0.0,
+      0.25
+    ],
+    "profile": "due_end",
+    "zero_failure": 0.0,
+    "frontier": 0.17500000000000004
+  },
+  {
+    "T": 4,
+    "D": 4,
+    "initial_state": 1,
+    "z": 0.3,
+    "debt": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "profile": "empty",
+    "zero_failure": 0.0,
+    "frontier": 0.75
+  },
+  {
+    "T": 4,
+    "D": 4,
+    "initial_state": 1,
+    "z": 0.3,
+    "debt": [
+      0.25,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "profile": "due_now",
+    "zero_failure": 0.0,
+    "frontier": 0.75
+  },
+  {
+    "T": 4,
+    "D": 4,
+    "initial_state": 1,
+    "z": 0.3,
+    "debt": [
+      0.0,
+      0.0,
+      0.0,
+      0.25
+    ],
+    "profile": "due_end",
+    "zero_failure": 0.0,
+    "frontier": 0.75
+  }
+]

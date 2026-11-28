@@ -1,0 +1,3714 @@
+[
+  {
+    "path": 0,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.5577958676999204,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.3642193203747444,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 1,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.546675332478532,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.3642193203747444,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 2,
+    "events": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "policies": {
+      "0": {
+        "cost": 8.05244758558272,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 7.868187667651036,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 3,
+    "events": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 8.18113389351498,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 7.473178126732639,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 4,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.5577958676999204,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.3642193203747444,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 5,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.5577958676999204,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.3642193203747444,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 6,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.5577958676999204,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.3642193203747444,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 7,
+    "events": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 5.8824062792523595,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 5.3146712834703544,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 8,
+    "events": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 3.021538893403771,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.895642596108316,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 9,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.677342897824211,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.508034082981501,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 10,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.5577958676999204,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.3642193203747444,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 11,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 3.0695440196654094,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.6865921672488144,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 12,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 3.0695741537547083,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.7738934818229786,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 13,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 3.2507150808602305,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.9474419273343857,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 14,
+    "events": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 4.10975580919605,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 3.6642278203145273,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 15,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.5577958676999204,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.4011336766011855,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 16,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.5577958676999204,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.3642193203747444,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 17,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.5577958676999204,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.3642193203747444,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 18,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.5577958676999204,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.3642193203747444,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 19,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.5577958676999204,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.3642193203747444,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 20,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 3.0695741537547083,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.7738934818229786,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 21,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.5577958676999204,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.362196603201684,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 22,
+    "events": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 3.498163832257586,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 3.46748319600989,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 23,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.5577958676999204,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.3642193203747444,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 24,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.5577958676999204,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.3642193203747444,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 25,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.5577958676999204,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.3642193203747444,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 26,
+    "events": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 4.10975580919605,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 3.6642278203145273,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 27,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.5577958676999204,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.3642193203747444,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 28,
+    "events": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 3.6003301626301987,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 4.020628506456229,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 29,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.5577958676999204,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.3642193203747444,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 30,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.5577958676999204,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.3642193203747444,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 31,
+    "events": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 3.021538893403771,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.895642596108316,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 32,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.5577958676999204,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.3642193203747444,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 33,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.5577958676999204,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.3642193203747444,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 34,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.5577958676999204,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.47111972675506,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 35,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.5577958676999204,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.3642193203747444,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 36,
+    "events": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 5.486368411670153,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 4.9473591871769385,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 37,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.5577958676999204,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.3642193203747444,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 38,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.5577958676999204,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.3642193203747444,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 39,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.5577958676999204,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.3642193203747444,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 40,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.5577958676999204,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.3642193203747444,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 41,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 4.347153525518074,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 3.706332735361496,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 42,
+    "events": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 3.021538893403771,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.895642596108316,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 43,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.5577958676999204,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.3642193203747444,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 44,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.5577958676999204,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.508034082981501,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 45,
+    "events": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 11.523633044972657,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 11.928192781680819,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 46,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.5577958676999204,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.3642193203747444,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 47,
+    "events": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.821749803683635,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.7332068151106523,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 48,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.5577958676999204,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.4690970095819997,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 49,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.5577958676999204,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.3642193203747444,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 50,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.5577958676999204,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.3642193203747444,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 51,
+    "events": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.821749803683635,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.696292458884211,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 52,
+    "events": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.821749803683635,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.8031928652645264,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 53,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.5577958676999204,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.3642193203747444,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 54,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.5577958676999204,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.3642193203747444,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 55,
+    "events": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "policies": {
+      "0": {
+        "cost": 3.6177108623818763,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 3.611297958616647,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 56,
+    "events": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 5.8824062792523595,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 5.3146712834703544,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 57,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.5577958676999204,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.3642193203747444,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 58,
+    "events": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 5.661029851072903,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 4.634394227121244,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 59,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "policies": {
+      "0": {
+        "cost": 3.2507150808602305,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.9474419273343857,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 60,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.677342897824211,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.508034082981501,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 61,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.677342897824211,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.508034082981501,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 62,
+    "events": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 3.514669016843945,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 3.279515065843852,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 63,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.5577958676999204,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.3642193203747444,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 64,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.5577958676999204,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.3642193203747444,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 65,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.5577958676999204,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.3642193203747444,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 66,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.5577958676999204,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.3642193203747444,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 67,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.5577958676999204,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.3642193203747444,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 68,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.5577958676999204,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.3642193203747444,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 69,
+    "events": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.745123389156889,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 3.005610057500423,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 70,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.5577958676999204,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.3642193203747444,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 71,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.5577958676999204,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.3642193203747444,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 72,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.5577958676999204,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.3642193203747444,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 73,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.5577958676999204,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.3642193203747444,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 74,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.677342897824211,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.47111972675506,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 75,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.5577958676999204,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.3642193203747444,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 76,
+    "events": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 5.486368411670153,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 4.9473591871769385,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 77,
+    "events": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 3.021538893403771,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.895642596108316,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 78,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 3.2507150808602305,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.9474419273343857,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 79,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "policies": {
+      "0": {
+        "cost": 6.45676184144164,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 6.649443709819341,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 80,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.5577958676999204,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.3642193203747444,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 81,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.546675332478532,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.3642193203747444,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 82,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 6.45676184144164,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 6.434945225009506,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 83,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.5577958676999204,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.3642193203747444,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 84,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.5577958676999204,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.3642193203747444,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 85,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.5577958676999204,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.3642193203747444,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 86,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 6.45676184144164,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 6.155345225009507,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 87,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.5577958676999204,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.4690970095819997,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 88,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 3.0695440196654094,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.6865921672488144,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 89,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.5577958676999204,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.3642193203747444,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 90,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.5577958676999204,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.3642193203747444,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 91,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.5577958676999204,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.3642193203747444,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 92,
+    "events": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 6.780641972248756,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 6.171190961171401,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 93,
+    "events": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 3.498163832257586,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 3.46748319600989,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 94,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.5577958676999204,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.3642193203747444,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 95,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.5577958676999204,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.508034082981501,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 96,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.5577958676999204,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.3642193203747444,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 97,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.5577958676999204,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.3642193203747444,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 98,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.5577958676999204,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.3642193203747444,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 99,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.5577958676999204,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.3642193203747444,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 100,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.5577958676999204,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.508034082981501,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 101,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.5577958676999204,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.3642193203747444,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 102,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.5577958676999204,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.3642193203747444,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 103,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.5577958676999204,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.4690970095819997,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 104,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.5577958676999204,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.3642193203747444,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 105,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.5577958676999204,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.3642193203747444,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 106,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.5577958676999204,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.362196603201684,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 107,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.5577958676999204,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.3642193203747444,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 108,
+    "events": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 6.740824077130922,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 7.781032916174759,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 109,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.5577958676999204,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.3642193203747444,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 110,
+    "events": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 5.208354989563612,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 5.355515726014917,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 111,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.677342897824211,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.47111972675506,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 112,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 3.2507150808602305,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.9474419273343857,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 113,
+    "events": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    "policies": {
+      "0": {
+        "cost": 5.476893245760407,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 4.568800996737541,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 114,
+    "events": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "policies": {
+      "0": {
+        "cost": 5.208354989563612,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 5.355515726014917,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 115,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "policies": {
+      "0": {
+        "cost": 3.0695440196654094,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.6865921672488144,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 116,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 6.45676184144164,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 6.155345225009507,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 117,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "policies": {
+      "0": {
+        "cost": 3.2507150808602305,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.9474419273343857,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 118,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.5577958676999204,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.3642193203747444,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 119,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.5577958676999204,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.3642193203747444,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 120,
+    "events": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 4.963980955552098,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 4.7351259920550195,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 121,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 6.45676184144164,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 6.434945225009506,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 122,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.5577958676999204,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.3642193203747444,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 123,
+    "events": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 8.19433389351498,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 8.479560660878528,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 124,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.5577958676999204,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.3642193203747444,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 125,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.5577958676999204,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.3642193203747444,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 126,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "policies": {
+      "0": {
+        "cost": 2.5577958676999204,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 2.4011336766011855,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  },
+  {
+    "path": 127,
+    "events": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "policies": {
+      "0": {
+        "cost": 4.210517264244454,
+        "failures": 0,
+        "max_variables": 270
+      },
+      "1": {
+        "cost": 4.2826353447718235,
+        "failures": 0,
+        "max_variables": 506
+      }
+    }
+  }
+]

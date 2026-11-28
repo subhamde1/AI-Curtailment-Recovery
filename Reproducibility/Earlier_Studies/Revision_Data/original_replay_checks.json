@@ -1,0 +1,16 @@
+{
+  "baseline_replay": [
+    {
+      "file": "results.json",
+      "numeric_values": 735,
+      "maximum_difference": 0.0
+    },
+    {
+      "file": "extension_results.json",
+      "numeric_values": 1109,
+      "maximum_difference": 0.0
+    }
+  ],
+  "original_figures_preserved": 9,
+  "bibliography_bytes_preserved": true
+}

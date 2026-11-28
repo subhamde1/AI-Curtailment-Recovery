@@ -1,0 +1,29 @@
+[
+  {
+    "reveal_slot": 1,
+    "cases": 108,
+    "positive_premium": 0,
+    "zero_leaf_cases": 49,
+    "causal_conflicts": 0,
+    "mean_premium": -1.2849803525754126e-19,
+    "max_premium": 1.3877787807814457e-17
+  },
+  {
+    "reveal_slot": 2,
+    "cases": 108,
+    "positive_premium": 14,
+    "zero_leaf_cases": 49,
+    "causal_conflicts": 7,
+    "mean_premium": 0.004767416225749559,
+    "max_premium": 0.07142857142857142
+  },
+  {
+    "reveal_slot": 3,
+    "cases": 108,
+    "positive_premium": 14,
+    "zero_leaf_cases": 49,
+    "causal_conflicts": 7,
+    "mean_premium": 0.00636574074074074,
+    "max_premium": 0.08333333333333334
+  }
+]

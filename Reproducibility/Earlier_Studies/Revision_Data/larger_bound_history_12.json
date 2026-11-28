@@ -1,0 +1,433 @@
+{
+  "lower": 3.090065623379513,
+  "multipliers": [
+    [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ]
+  ],
+  "history": [
+    {
+      "iteration": 0,
+      "evaluated": 3.090065623379513,
+      "incumbent": 3.090065623379513
+    },
+    {
+      "iteration": 1,
+      "evaluated": 3.090065623379513,
+      "incumbent": 3.090065623379513
+    },
+    {
+      "iteration": 2,
+      "evaluated": 3.090065623379513,
+      "incumbent": 3.090065623379513
+    },
+    {
+      "iteration": 3,
+      "evaluated": 3.090065623379513,
+      "incumbent": 3.090065623379513
+    },
+    {
+      "iteration": 4,
+      "evaluated": 3.090065623379513,
+      "incumbent": 3.090065623379513
+    },
+    {
+      "iteration": 5,
+      "evaluated": 3.090065623379513,
+      "incumbent": 3.090065623379513
+    },
+    {
+      "iteration": 6,
+      "evaluated": 3.090065623379513,
+      "incumbent": 3.090065623379513
+    },
+    {
+      "iteration": 7,
+      "evaluated": 3.090065623379513,
+      "incumbent": 3.090065623379513
+    },
+    {
+      "iteration": 8,
+      "evaluated": 3.090065623379513,
+      "incumbent": 3.090065623379513
+    },
+    {
+      "iteration": 9,
+      "evaluated": 3.090065623379513,
+      "incumbent": 3.090065623379513
+    },
+    {
+      "iteration": 10,
+      "evaluated": 3.090065623379513,
+      "incumbent": 3.090065623379513
+    },
+    {
+      "iteration": 11,
+      "evaluated": 3.090065623379513,
+      "incumbent": 3.090065623379513
+    },
+    {
+      "iteration": 12,
+      "evaluated": 3.090065623379513,
+      "incumbent": 3.090065623379513
+    },
+    {
+      "iteration": 13,
+      "evaluated": 3.090065623379513,
+      "incumbent": 3.090065623379513
+    },
+    {
+      "iteration": 14,
+      "evaluated": 3.090065623379513,
+      "incumbent": 3.090065623379513
+    },
+    {
+      "iteration": 15,
+      "evaluated": 3.090065623379513,
+      "incumbent": 3.090065623379513
+    },
+    {
+      "iteration": 16,
+      "evaluated": 3.090065623379513,
+      "incumbent": 3.090065623379513
+    },
+    {
+      "iteration": 17,
+      "evaluated": 3.090065623379513,
+      "incumbent": 3.090065623379513
+    },
+    {
+      "iteration": 18,
+      "evaluated": 3.090065623379513,
+      "incumbent": 3.090065623379513
+    },
+    {
+      "iteration": 19,
+      "evaluated": 3.090065623379513,
+      "incumbent": 3.090065623379513
+    },
+    {
+      "iteration": 20,
+      "evaluated": 3.090065623379513,
+      "incumbent": 3.090065623379513
+    },
+    {
+      "iteration": 21,
+      "evaluated": 3.090065623379513,
+      "incumbent": 3.090065623379513
+    },
+    {
+      "iteration": 22,
+      "evaluated": 3.090065623379513,
+      "incumbent": 3.090065623379513
+    },
+    {
+      "iteration": 23,
+      "evaluated": 3.090065623379513,
+      "incumbent": 3.090065623379513
+    },
+    {
+      "iteration": 24,
+      "evaluated": 3.090065623379513,
+      "incumbent": 3.090065623379513
+    },
+    {
+      "iteration": 25,
+      "evaluated": 3.090065623379513,
+      "incumbent": 3.090065623379513
+    },
+    {
+      "iteration": 26,
+      "evaluated": 3.090065623379513,
+      "incumbent": 3.090065623379513
+    },
+    {
+      "iteration": 27,
+      "evaluated": 3.090065623379513,
+      "incumbent": 3.090065623379513
+    },
+    {
+      "iteration": 28,
+      "evaluated": 3.090065623379513,
+      "incumbent": 3.090065623379513
+    },
+    {
+      "iteration": 29,
+      "evaluated": 3.090065623379513,
+      "incumbent": 3.090065623379513
+    },
+    {
+      "iteration": 30,
+      "evaluated": 3.090065623379513,
+      "incumbent": 3.090065623379513
+    },
+    {
+      "iteration": 31,
+      "evaluated": 3.090065623379513,
+      "incumbent": 3.090065623379513
+    },
+    {
+      "iteration": 32,
+      "evaluated": 3.090065623379513,
+      "incumbent": 3.090065623379513
+    },
+    {
+      "iteration": 33,
+      "evaluated": 3.090065623379513,
+      "incumbent": 3.090065623379513
+    },
+    {
+      "iteration": 34,
+      "evaluated": 3.090065623379513,
+      "incumbent": 3.090065623379513
+    },
+    {
+      "iteration": 35,
+      "evaluated": 3.090065623379513,
+      "incumbent": 3.090065623379513
+    },
+    {
+      "iteration": 36,
+      "evaluated": 3.090065623379513,
+      "incumbent": 3.090065623379513
+    },
+    {
+      "iteration": 37,
+      "evaluated": 3.090065623379513,
+      "incumbent": 3.090065623379513
+    },
+    {
+      "iteration": 38,
+      "evaluated": 3.090065623379513,
+      "incumbent": 3.090065623379513
+    },
+    {
+      "iteration": 39,
+      "evaluated": 3.090065623379513,
+      "incumbent": 3.090065623379513
+    },
+    {
+      "iteration": 40,
+      "evaluated": 3.090065623379513,
+      "incumbent": 3.090065623379513
+    },
+    {
+      "iteration": 41,
+      "evaluated": 3.090065623379513,
+      "incumbent": 3.090065623379513
+    },
+    {
+      "iteration": 42,
+      "evaluated": 3.090065623379513,
+      "incumbent": 3.090065623379513
+    },
+    {
+      "iteration": 43,
+      "evaluated": 3.090065623379513,
+      "incumbent": 3.090065623379513
+    },
+    {
+      "iteration": 44,
+      "evaluated": 3.090065623379513,
+      "incumbent": 3.090065623379513
+    },
+    {
+      "iteration": 45,
+      "evaluated": 3.090065623379513,
+      "incumbent": 3.090065623379513
+    },
+    {
+      "iteration": 46,
+      "evaluated": 3.090065623379513,
+      "incumbent": 3.090065623379513
+    },
+    {
+      "iteration": 47,
+      "evaluated": 3.090065623379513,
+      "incumbent": 3.090065623379513
+    },
+    {
+      "iteration": 48,
+      "evaluated": 3.090065623379513,
+      "incumbent": 3.090065623379513
+    },
+    {
+      "iteration": 49,
+      "evaluated": 3.090065623379513,
+      "incumbent": 3.090065623379513
+    },
+    {
+      "iteration": 50,
+      "evaluated": 3.090065623379513,
+      "incumbent": 3.090065623379513
+    },
+    {
+      "iteration": 51,
+      "evaluated": 3.090065623379513,
+      "incumbent": 3.090065623379513
+    },
+    {
+      "iteration": 52,
+      "evaluated": 3.090065623379513,
+      "incumbent": 3.090065623379513
+    },
+    {
+      "iteration": 53,
+      "evaluated": 3.090065623379513,
+      "incumbent": 3.090065623379513
+    },
+    {
+      "iteration": 54,
+      "evaluated": 3.090065623379513,
+      "incumbent": 3.090065623379513
+    },
+    {
+      "iteration": 55,
+      "evaluated": 3.090065623379513,
+      "incumbent": 3.090065623379513
+    },
+    {
+      "iteration": 56,
+      "evaluated": 3.090065623379513,
+      "incumbent": 3.090065623379513
+    },
+    {
+      "iteration": 57,
+      "evaluated": 3.090065623379513,
+      "incumbent": 3.090065623379513
+    },
+    {
+      "iteration": 58,
+      "evaluated": 3.090065623379513,
+      "incumbent": 3.090065623379513
+    },
+    {
+      "iteration": 59,
+      "evaluated": 3.090065623379513,
+      "incumbent": 3.090065623379513
+    },
+    {
+      "iteration": 60,
+      "evaluated": 3.090065623379513,
+      "incumbent": 3.090065623379513
+    }
+  ],
+  "iterations": 60
+}

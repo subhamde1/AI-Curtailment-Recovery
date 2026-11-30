@@ -1,7 +1,7 @@
 # Numerical studies in Sections 6–12
 
 The input catalogs, solver programs and full-precision results in this
-directory support the Paper 3 master manuscript. The experiment specifications
+directory support the main manuscript. The experiment specifications
 use the original study identifiers. See the [repository guide](../../README.md)
 for the current numbering.
 
